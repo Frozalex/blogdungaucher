@@ -6,7 +6,7 @@ excerpt: >-
   Jogar muitas partidas sem analisá-las é treinar para repetir seus erros. A análise pós-partida é a tarefa mais
   rentável para progredir no xadrez, e a mais mal executada. Método, ferramentas, armadilhas a evitar.
 seoTitle: "Analisar suas partidas de xadrez: método prático para progredir"
-seoDescription: "Como analisar suas partidas de xadrez para progredir? Método sem motor primeiro, erros recorrentes, uso inteligente do Stockfish. Guia prático."
+seoDescription: "Veja como analisar sua partida de xadrez de graça no Lichess. Importe o PGN, escolha um lance crítico e compare sua ideia com a resposta do adversário."
 frSlug: analyser-ses-parties
 faq:
   - question: Quanto tempo é preciso dedicar à análise pós-partida ?
@@ -45,11 +45,9 @@ faq:
       pergunta 'qual era o lance certo ?'
 ---
 
-[Você acabou de perder uma partida](/pt-br/blog/xadrez-e-o-fracasso/). Seu adversário jogou algo inesperado no lance 15, você entrou em pânico, e a posição deteriorou-se rapidamente. Você abre uma nova partida.
+Para analisar uma partida de xadrez de graça, copie o PGN da partida já encerrada e abra a [página de importação do Lichess](https://lichess.org/paste). Cole os lances e importe a partida para percorrê-la no tabuleiro. O PGN importado por essa página fica público. Para solicitar a análise automática da partida inteira, é preciso entrar em uma conta gratuita.
 
-É a decisão mais comum, e a menos produtiva.
-
-Rejogar uma partida sem analisá-la é treinar para rejogar os mesmos erros em posições ligeiramente diferentes. A análise pós-partida é a tarefa mais rentável para progredir no xadrez. É também, de longe, a mais negligenciada.
+Comece por um lance em que você hesitou. Volte à posição anterior, anote a alternativa que considerou e procure a melhor resposta do adversário. Se a partida [terminou em derrota](/pt-br/blog/xadrez-e-o-fracasso/), vale conferir também um momento anterior em que sua ideia funcionou. Assim, você consegue comparar as decisões sem usar o placar como único critério.
 
 ## Por que a análise pós-partida é insubstituível
 

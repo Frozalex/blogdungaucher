@@ -1,86 +1,68 @@
 ---
-title: "Nash-evenwicht en schaakopeningen: waarom de Ruy Lopez 200 jaar meegaat"
+title: "De Berlijnse verdediging en het Nash-evenwicht bij schaken"
 excerpt: >-
-  Waarom worden sommige openingen tientallen jaren lang niet weerlegd? Het Nash-evenwicht verklaart
-  de stabiliteit van theoretische varianten en de diepe logica achter schaakopeningen.
-seoTitle: "Nash-evenwicht en openingen: waarom de Ruy Lopez 200 jaar standhoudt"
-seoDescription: "Siciliaans, Berlijnse verdediging, Selten-verfijningen: hoe het Nash-evenwicht de stabiliteit van schaakopeningen verklaart en hun beroemdste doorbraken."
+  Na 3...Pf6 valt zwart de witte e-pion aan. Speel de opening van Kasparov en Kramnik na en onderzoek wat de uitslag vertelt over de keuzes van beide spelers.
+seoTitle: "De Berlijnse verdediging bij schaken: zetten en Nash-evenwicht"
+seoDescription: "Zo herken je de Berlijnse verdediging na 3...Pf6. Volg Kasparov en Kramnik tot de dameruil en ontdek welke vraag een Nash-evenwicht over de opening stelt."
 frSlug: graphes-de-nash-equilibre-ouvertures
 draft: false
 faq:
-  - question: "Houdt een 'weerlegd' opening op te bestaan?"
+  - question: "Is een hele opening weerlegd als één variant verliest?"
     answer: >-
-      Niet echt. Een lokale weerlegging bewijst dat <strong>één</strong> pad in de variant leidt tot
-      een duidelijk voordeel voor een kant. De rest van de graaf (zettenvolgorden, transpositie,
-      zijlijnen) kan speelbare lokale evenwichten bewaren. Daarom zijn historische 'weerleggingen'
-      vaak gedeeltelijk: de variant overleeft met een andere zettenorde of een tussentijdse zet. Het
-      Siciliaans Sveshnikov, 'weerlegd' eind jaren negentig, keerde sterk terug in de jaren 2010 op
-      nieuwe evenwichten.
+      Een concrete weerlegging betreft de zetten tot aan de fout. Onderzoek het laatste moment waarop de speler kon afwijken. Een andere zettenvolgorde, tussenzet of zijvariant kan nog speelbaar zijn.
   - question: "Waarom 'lossen' engines niet alle openingen op?"
     answer: >-
-      Omdat oplossen betekent: de <strong>Zermelo-waarde</strong> bereiken (winst, verlies of remise
-      bij perfect spel tot mat). Engines produceren een <strong>heuristische evaluatie</strong> op
-      eindige diepte (doorgaans 40-60 halfzetten); daarmee kunnen ze openingen <strong>rangschikken</strong>,
-      <strong>lokale evenwichten vinden</strong> en <strong>zwakke evenwichten breken</strong>, maar
-      geen absolute waarheid bewijzen. Het onderscheid is fundamenteel: Stockfish zegt 'deze variant
-      lijkt +0,2'; het zegt nooit 'deze variant is remise in de Zermelo-zin'.
+      Om een opening op te lossen moet vaststaan wat beide partijen bij optimaal tegenspel kunnen bereiken. Een engine kan een sterke voortzetting vinden en een eerder oordeel corrigeren. Een evaluatie rond nul na een eindige zoekopdracht bewijst geen geforceerde remise.
   - question: "Garandeert een Nash-evenwicht het beste collectieve resultaat?"
     answer: >-
       Nee, en dat is wezenlijk. Het gevangenendilemmaprisma toont het: het evenwicht kan
       Pareto-gedomineerd zijn (beiden zouden er beter van af zijn door te coördineren, maar niemand
-      heeft afzonderlijk belang bij afwijken). In schaken zou het 'collectieve Nash' het wederzijdse
-      remise-akkoord zijn; het 'competitieve Nash' duwt naar onevenwichtige standen waarbij iedereen
-      een fout probeert te exploiteren. Het toernooiformat (must-win, ranglijst, prijzengeld)
-      vervormt de nutsfunctie en daarmee het gekozen evenwicht.
+      heeft afzonderlijk belang bij afwijken). In een gewone schaakpartij tellen de punten op tot één. Een hogere score voor wit betekent dan een lagere score voor zwart. Een toernooispeler kan behalve de partijscore ook de kans op de toernooizege willen vergroten.
   - question: "Wat is een 'gemengd evenwicht' in de praktijk voor een amateur?"
     answer: >-
-      Voor een amateur betekent het: <strong>twee of drie verschillende openingen</strong> spelen
-      met stabiele kansen (bijv. 50% Italiaans, 30% Spaans, 20% Schots). Het verdedigende voordeel:
-      een vaste tegenstander kan zich niet specifiek op je voorbereiden. Het offensieve nadeel: je
-      kent elke lijn minder diep. De juiste repertoireomvang hangt af van je wekelijkse studietijd;
-      onder de 5 uur per week is een puur repertoire vaak doeltreffender dan een slecht onderhouden
-      gemengd repertoire.
+      Stel dat je voor een vaste tegenstander zowel het Italiaans als het Spaans voorbereidt. Je kunt loten welke opening je kiest. Of die verdeling een evenwicht is, hangt af van de antwoorden van de tegenstander en de verwachte scores in het gekozen model. De enkele vaststelling dat je beide openingen speelt, bepaalt geen optimale mengverhouding.
   - question: "Waarom spreken we van 'grafen' en niet van 'bomen' van openingen?"
     answer: >-
       Omdat openingen <strong>transponeren</strong>: verschillende zettenreeksen leiden naar dezelfde
-      stelling. Een pion naar c4 op zet 1 of zet 3 kan in bepaalde lijnen dezelfde Réti-stelling
-      opleveren. Een boom veronderstelt een uniek pad naar elk blad; een gerichte acyclische graaf
-      laat meerdere paden toe. Professionele openingsdatabases (ChessBase, Lichess Masters) zijn in
-      werkelijkheid gecomprimeerde grafen met miljoenen voorberekende transpositie.
+      stelling. Vergelijk 1.Pf3 d5 2.d4 met 1.d4 d5 2.Pf3. Een boom geeft beide zettenreeksen een eigen tak. Een graaf van openingsstellingen kan ze in één knoop laten samenkomen. Voor een beoordeling van een partij kunnen ook de voorgeschiedenis en de remiseclaims tellen.
 heroImageAlt: Twee schaakstukken die tegen elkaar leunen en elkaar in evenwicht houden.
 ---
 
-Waarom wordt de Siciliaanse verdediging op elk niveau al honderd jaar gespeeld? Waarom is de Ruy Lopez ondanks eeuwen van analyse niet "weerlegd"? Waarom storten sommige theoretische varianten in enkele jaren in, terwijl andere onverwoestbaar lijken? Het antwoord ligt in een wiskundig begrip dat [John Nash](https://nl.wikipedia.org/wiki/John_Forbes_Nash) in 1950 ontwikkelde: het Nash-evenwicht.
+## Met welke zetten begint de Berlijnse verdediging?
+
+De **Berlijnse verdediging** ontstaat uit het Spaans na **1.e4 e5 2.Pf3 Pc6 3.Lb5 Pf6**. De witte loper op b5 valt het paard op c6 aan. Zwart antwoordt door met het andere paard de pion op e4 aan te vallen. Wit is aan zet. Met 4.d3 kan wit die pion dekken, terwijl 4.0-0 eerst de koning in veiligheid brengt. De keuze bepaalt welke stelling je verder moet onderzoeken.
+
+Deze opening keerde in de wereldtitelmatch van 2000 terug op het hoogste podium. De interessante vraag voor de speltheorie is wat elke speler had kunnen winnen door van zijn gekozen plan af te wijken. De gespeelde zetten vertellen welk pad de spelers kozen. Ze laten niet alle antwoorden zien die ze op een afwijking hadden kunnen geven.
 
 ## John Nash en het evenwicht dat zijn naam draagt
 
-[John Forbes Nash jr.](https://nl.wikipedia.org/wiki/John_Forbes_Nash) ontving in 1994 de Nobelprijs voor Economie voor zijn bijdragen aan de niet-coöperatieve speltheorie. Zijn evenwichtsconcept, gepubliceerd in een artikel van twee pagina's in 1951, behoort tot de invloedrijkste ideeën van de twintigste eeuw.
+[John Forbes Nash jr.](https://nl.wikipedia.org/wiki/John_Forbes_Nash) ontving in 1994 de Nobelprijs voor Economie voor zijn bijdragen aan de niet-coöperatieve speltheorie. Zijn evenwichtsconcept, gepubliceerd in [een artikel van twee pagina's in 1950](https://www.pnas.org/doi/10.1073/pnas.36.1.48), behoort tot de invloedrijkste ideeën van de twintigste eeuw.
 
 Een Nash-evenwicht is een strategieprofiel (één strategie per speler) waarbij geen enkele speler zijn uitkomst kan verbeteren door eenzijdig zijn eigen strategie te wijzigen, ervan uitgaande dat de anderen bij hun strategie blijven. Het is een toestand van wederzijdse stabiliteit.
 
 Om de intuïtie te begrijpen kan het gevangenisdilemma helpen. Twee handlangers worden afzonderlijk verhoord. Als beiden zwijgen, krijgen ze elk één jaar. Als de één praat en de ander niet, wordt de eerste vrijgelaten en krijgt de ander tien jaar. Als beiden praten, krijgen ze elk vijf jaar. Het Nash-evenwicht is dat beiden praten: hoewel dit collectief suboptimaal is, kan niemand zijn situatie verbeteren door van gedrag te veranderen zolang de ander zijn strategie handhaaft.
 
-## Openingen als dynamische evenwichten
+## Wanneer houdt een opening stand?
 
-In schaken kunnen theoretische openingen worden geanalyseerd als lokale Nash-evenwichten. Wanneer een variant "theoretisch gelijk" wordt genoemd, betekent dat dat noch Wit noch Zwart een afwijking heeft gevonden die het eigen resultaat aantoonbaar verbetert.
+Wanneer een variant ‘theoretisch gelijk’ heet, is dat een oordeel over de stelling op basis van de bekende analyses. Voor een Nash-evenwicht moet voor beide spelers een volledige strategie vastliggen, ook voor zetten die in de gespeelde partij nooit op het bord kwamen. Vervolgens moet vaststaan dat geen van beiden eenzijdig zijn resultaat kan verbeteren. Een gunstige partijstatistiek alleen geeft die informatie niet.
 
-Neem de [Siciliaanse verdediging](https://nl.wikipedia.org/wiki/Siciliaanse_verdediging), het populairste antwoord op 1.e4. Waarom houdt deze opening al eeuwen stand?
+Neem de [Siciliaanse verdediging](https://nl.wikipedia.org/wiki/Siciliaanse_verdediging), een veelgespeeld antwoord op 1.e4. Waarom houdt deze opening al eeuwen stand?
 
-Omdat ze overeenkomt met een diep evenwicht. Zwart accepteert een licht asymmetrische pionnenstructuur voor tegenkansen. Als Wit agressief probeert te exploiteren, beschikt Zwart over solide defensieve middelen. Als Wit te passief speelt, kan Zwart actief tegenspel ontwikkelen. Geen van beide partijen kan het resultaat eenzijdig verbeteren binnen het theoretische kader: dat is een Nash-evenwicht.
+Na 1.e4 c5 kan zwart in het open Siciliaans zijn c-pion tegen de witte d-pion ruilen. Er ontstaan twee verschillende halfopen lijnen, met andere aanknopingspunten voor de torens. Zwart kan tegenspel krijgen waar wit juist ruimte heeft gewonnen. Zulke concrete afwegingen helpen verklaren waarom beide spelers verder willen analyseren. Ze vertellen ons nog niet welke uitkomst vanuit de beginstelling kan worden afgedwongen.
 
-### Wanneer het evenwicht breekt
+### Wanneer een variant aan herziening toe is
 
-Het Nash-evenwicht van een opening breekt wanneer een speler of onderzoeker een afwijking vindt die het resultaat daadwerkelijk verbetert. Dat kan een theoretische noviteit zijn, een andere zettenorde of een nieuw conceptueel idee.
+Het oordeel over een opening verandert wanneer een speler of onderzoeker een afwijking vindt die het resultaat daadwerkelijk verbetert. Dat kan een theoretische noviteit zijn, een andere zettenorde of een nieuw conceptueel idee.
 
-De schaakgeschiedenis is doorzaaid met zulke evenwichtsbreuken. In de jaren zeventig ontwikkelden [Viktor Kortchnoi](https://nl.wikipedia.org/wiki/Viktor_Kortsjnoj) en anderen nieuwe ideeën in varianten die al decennialang als "opgelost" golden, wat leidde tot een volledige herziening van bepaalde structuren. Meer recentelijk hebben schaakengines diverse theoretische evenwichten gebroken door contra-intuïtieve zetten te identificeren die beter zijn dan de gevestigde menselijke praktijk.
+De schaakgeschiedenis is doorzaaid met zulke herzieningen. In de jaren zeventig ontwikkelden [Viktor Kortchnoi](https://nl.wikipedia.org/wiki/Viktor_Kortsjnoj) en anderen nieuwe ideeën in varianten die al decennialang als "opgelost" golden, wat leidde tot een volledige herziening van bepaalde structuren. Meer recentelijk hebben schaakengines gevestigde beoordelingen onderuitgehaald door contra-intuïtieve zetten te identificeren die beter zijn dan de gevestigde menselijke praktijk.
 
-Wanneer een evenwicht breekt, moet de theorie zich aanpassen. Spelers laten de aangetaste variant varen, analisten zoeken nieuwe lijnen, en uiteindelijk vestigt zich een nieuw evenwicht, soms na jaren van aftasten.
+Wanneer een bekende variant tekortschiet, moet de theorie zich aanpassen. Spelers laten de aangetaste variant varen, analisten zoeken nieuwe lijnen, en uiteindelijk ontstaat er een nieuw oordeel over de stelling, soms na jaren van aftasten.
 
 ### Casestudie: de Berlijnse verdediging na Kramnik 2000
 
-De beroemdste illustratie van een herontdekt Nash-evenwicht is de **Berlijnse verdediging** (1.e4 e5 2.Pf3 Pc6 3.Lb5 Pf6) van de Ruy Lopez. Bijna een eeuw lang gold de Berlijnse lijn als licht inferieur aan het klassieke 3...a6: de stelling na de damedivisie op zet 8 leek dor, het voordeel van Wit solide. [Vladimir Kramnik](https://nl.wikipedia.org/wiki/Vladimir_Kramnik) haalde het tevoorschijn tegen [Garry Kasparov](https://nl.wikipedia.org/wiki/Garry_Kasparov) in de wereldkampioenschapsmatch van 2000 in Londen: hij hield **alle partijen met Zwart** zonder concessies, wat rechtstreeks bijdroeg aan het winnen van de titel.
+In de [eerste partij van de WK-match in Londen](https://historicchessgames.com/games/world-championship-2000-kasparov-kramnik-1/) speelde Vladimir Kramnik met zwart 3...Pf6 tegen Garry Kasparov. Na **4.0-0 Pxe4 5.d4 Pd6 6.Lxc6 dxc6 7.dxe5 Pf5 8.Dxd8+ Kxd8** waren de dames geruild. Zwart had zijn rokaderecht verloren, maar beschikte over het loperpaar. Wie alleen de kwetsbare positie van de zwarte koning ziet, mist dus iets wezenlijks aan de materiaalverdeling.
 
-Vanuit Nash-perspectief: Kramnik toonde aan dat een alternatief evenwicht bestond in een variant die de theorie als "Pareto-gedomineerd" door 3...a6 had geclassificeerd. Eenmaal aangetoond op het hoogste niveau adopteerden tientallen grootmeesters de Berlijnse lijn in de jaren daarna, en **de kaart van evenwichten** in de Ruy Lopez werd blijvend hertekend. Dit is het archetype van een evenwichtsbreuk via een verandering van overtuiging: geen magische nieuwe zet, enkel empirisch bewijs dat een ander evenwicht houdbaar was.
+Zet de stelling na 8...Kxd8 op. De pion die op d2 begon, staat nu op e5. De oorspronkelijke e-pionnen van beide spelers zijn van het bord. Voor de zwarte witveldige loper op c8 is d7 vrijgekomen, doordat de d-pion op c6 heeft teruggeslagen. Zo verandert één ruil tegelijk de pionnenstructuur en de ontwikkeling. De partij eindigde in remise. Dat is één antwoord van de praktijk op de vraag hoe houdbaar het zwarte spel was. Een bewijs van de waarde van 3...Pf6 zou ook rekening moeten houden met witte alternatieven, te beginnen met 4.d3.
 
 ## De graafrepresentatie van schaakstellingen
 
@@ -88,21 +70,21 @@ Het begrip graaf is voor schaken vanzelfsprekend. Een [gerichte graaf](https://n
 
 Deze graaf is immens: hij bevat ongeveer $10^{44}$ knopen (schattingen van het aantal onderscheiden legale stellingen) en nog meer bogen. Maar zijn structuur is veelzeggend.
 
-Vanuit de beginpositie vertakt de spelboom zich exponentieel. Maar veel verschillende varianten convergeren naar dezelfde stellingen (transpositie). De structuur is dus geen zuivere boom maar een gerichte acyclische graaf: bepaalde knopen kunnen via meerdere paden worden bereikt.
+Vanuit de beginpositie vertakt de spelboom zich exponentieel. Maar veel verschillende varianten convergeren naar dezelfde stellingen (transpositie). De structuur is dus geen zuivere boom maar een gerichte graaf: bepaalde knopen kunnen via meerdere paden worden bereikt.
 
-### Attractoren in de graaf
+### Meerdere routes naar dezelfde stelling
 
-In deze reusachtige graaf komen evenwichtsstellingen overeen met attractoren. Dat zijn knopen waarnaar veel paden convergeren en vanwaaruit beide spelers hun strategie liever handhaven. Populaire theoretische openingen corresponderen met dichte gebieden van de graaf, zones die door veel partijen worden bezocht.
+Een populaire stelling is in een verzameling partijen langs meer dan één route te bereiken. Je kunt in een database nagaan of de keuze van de volgende zet verandert met de route waarlangs spelers daar kwamen. Dat kan bijvoorbeeld gebeuren als de ene zettenvolgorde vooral in het repertoire van een kleine groep specialisten voorkomt. Een hoge frequentie is dan een aanwijzing over die spelersgroep.
 
-Stellingen die "remise door herhaling" geven, zijn een extreem voorbeeld van een attractor: knopen waarbij het spel in een cyclus stabiliseert. De drievoudige-herhalingsregel is precies de formele vastlegging van de erkenning dat sommige Nash-evenwichten cycli zijn.
+Als je alleen de bordstelling met dezelfde speler aan zet en dezelfde zetrechten opslaat, kunnen stukken naar een vroeger knooppunt terugkeren. Het aantal eerdere herhalingen staat niet op het bord. Wil je beslissen of iemand remise kan claimen, dan heb je ook de partijgeschiedenis nodig. Een cyclus in zo’n graaf zegt op zichzelf niets over wat de spelers winnen door een andere zet te kiezen.
 
 ## Nash-evenwichten in eindspelen
 
 Eindspelen bieden nauwkeuriger analyseterrein voor het Nash-evenwicht, omdat het aantal stellingen klein genoeg is voor uitputtende analyse.
 
-In een eindspel met Koning en Pion tegen Koning is de stelling bij perfect spel van beide kanten ofwel winnend voor de partij met de pion, ofwel remise. Die toestand "bij perfect spel" is precies het Nash-evenwicht van het eindspel: beide spelers spelen hun wederzijds optimale strategie en niemand kan zijn resultaat verbeteren door af te wijken.
+In een eindspel met Koning en Pion tegen Koning is de stelling bij perfect spel van beide kanten ofwel winnend voor de partij met de pion, ofwel remise. De waarde is de uitkomst. Een strategie vertelt de speler op welke manier hij die uitkomst ook tegen de sterkste verdediging kan bereiken.
 
-[Tablebases](https://nl.wikipedia.org/wiki/Eindspeldatabase) zijn de volledige documentatie van deze evenwichten voor eindspelen met weinig stukken. Elke stelling heeft een vastgestelde waarde: winst in n zetten of remise. Deze waarden zijn de exacte Nash-evenwichten van die deelspellen.
+[Tablebases](https://nl.wikipedia.org/wiki/Eindspeldatabase) geven voor de stellingen die ze bestrijken de uitslag bij optimaal spel, onder de regels en telwijze van de database. Vergelijk de waarden na twee verschillende legale zetten. Gaan beide over in een verloren stelling voor de tegenstander, dan bewaren beide de winst, ook als één vervolg korter duurt. Uit een waarde volgt dus niet dat er voor beide spelers maar één goede strategie is.
 
 ## Openingsvoorbereiding als herhaald Nash-spel
 
@@ -110,56 +92,52 @@ Op het hoogste niveau is openingsvoorbereiding in schaken niet enkel theorielere
 
 Twee spelers die elkaar regelmatig in toernooien ontmoeten, passen zich wederzijds aan. Als A altijd Siciliaans speelt en B een agressieve lijn voorbereidt tegen Siciliaans, kan A zich aanpassen door van opening te wisselen. Maar als A te vaak van opening wisselt, verliest hij aan voorbereidingsdiepte. Als B te veel verschillende lijnen voorbereidt, mist hij diepte in elk ervan.
 
-Het Nash-evenwicht van dit metaspel is een verdeling over openingen: elke variant met een bepaalde frequentie spelen om de globale strategie onvoorspelbaar te maken terwijl een voldoende voorbereiding wordt gehandhaafd. Moderne topspelers, vaak bijgestaan door analyseteams en engines, beheren deze strategische dimensie expliciet.
+Een denkbare aanpak bij zulke tegenstanders is spreiding: elke variant met een bepaalde frequentie spelen om de globale strategie onvoorspelbaar te maken terwijl een voldoende voorbereiding wordt gehandhaafd. Moderne topspelers, vaak bijgestaan door analyseteams en engines, beheren deze strategische dimensie expliciet.
 
-[Magnus Carlsen](https://nl.wikipedia.org/wiki/Magnus_Carlsen) staat bekend om een bijzonder gesofisticeerde benadering van dit metaspel. Hij speelt een breed openingsrepertoire, inclusief ongewone of als inferieur beschouwde varianten, precies om de voorbereiding van de tegenstander te verstoren. Het is een gemengde strategie in de zin van Nash: diversifiëren om uitbuiting te vermijden.
+[Magnus Carlsen](https://nl.wikipedia.org/wiki/Magnus_Carlsen) staat bekend om een bijzonder gesofisticeerde benadering van dit metaspel. Hij speelt een breed openingsrepertoire, inclusief ongewone of als inferieur beschouwde varianten, precies om de voorbereiding van de tegenstander te verstoren. Een breed repertoire zegt echter niets over de kans waarmee een speler tegen één bepaalde tegenstander voor een variant zal kiezen.
 
 Anish Giri, vertegenwoordiger van de Nederlandse schaaktraditie bij Tata Steel Wijk aan Zee, heeft in interviews beschreven hoe het beheer van zijn openingsrepertoire een voortdurend strategisch metaspel is. Zijn repertoire verandert van toernooi tot toernooi, gedeeltelijk afhankelijk van de tegenstanders die hij verwacht.
 
 ### De verfijning van Selten: het "trillende hand"-evenwicht
 
-Het standaard Nash-evenwicht veronderstelt perfect rationele spelers. Maar wat als de tegenstander met kans ε een fout maakt? [Reinhard Selten](https://nl.wikipedia.org/wiki/Reinhard_Selten) (Nobelprijs 1994 samen met Nash) introduceerde het concept van het **trembling-hand perfect equilibrium**: een zet is "robuust" als hij optimaal blijft zelfs wanneer de tegenstander licht afwijkt van de pure strategie.
+Het standaard Nash-evenwicht veronderstelt perfect rationele spelers. Maar wat als de tegenstander met kans ε een fout maakt? [Reinhard Selten](https://nl.wikipedia.org/wiki/Reinhard_Selten) (Nobelprijs 1994 samen met Nash) introduceerde het concept van het **trembling-hand perfect equilibrium**. Daarbij onderzoekt men of strategieën beste antwoorden blijven langs een reeks kleine verstoringen waarin elke actie een positieve kans krijgt.
 
-Dit heeft een directe vertaling in schaken. Een zet kan theoretisch *perfect zijn onder strikt Nash* terwijl hij **broos** is: hij hangt af van de precisie van de tegenstander tot de laatste zet. Een andere zet, licht suboptimaal in evaluatie, kan **robuuster** zijn omdat hij het voordeel behoudt zelfs als de tegenstander drie of vier onnauwkeurige zetten speelt. Goede voorbereiders (Carlsen, [Fabiano Caruana](https://nl.wikipedia.org/wiki/Fabiano_Caruana)) optimaliseren minder voor de absolute evaluatie dan voor *robuustheid bij trillende hand*: ze streven naar stellingen waarin **op koers blijven** voor hen gemakkelijker is dan voor de tegenstander.
+Voor de voorbereiding is het zinvol om gevoeligheid voor fouten te bekijken. Zet bijvoorbeeld naast een enginevariant de eerste aannemelijke afwijking waarop je zelf geen goed antwoord hebt. Vergelijk dat met een tweede lijn waarin je het plan goed begrijpt. Die oefening zegt iets over jouw uitvoerbaarheid aan het bord. Seltens verfijning vraagt om een formeel model van de keuzes van alle spelers en de bijbehorende opbrengsten.
 
-## Geweigerde varianten: suboptimale evenwichten
+## Wat verandert er als je móét winnen?
 
-Een contra-intuïtief resultaat van [speltheorie](/nl/blog/speltheorie-schaken/) is dat er Nash-evenwichten kunnen bestaan die niet de best mogelijke uitkomsten zijn voor beide spelers. Deze suboptimale evenwichten (of Pareto-gedomineerde evenwichten) bestaan ook in schaken.
+Een contra-intuïtief resultaat van [speltheorie](/nl/blog/speltheorie-schaken/) is dat er Nash-evenwichten kunnen bestaan die niet de best mogelijke uitkomsten zijn voor beide spelers. Dat kon in het gevangenisdilemma omdat beide gevangenen tegelijk een kortere straf konden krijgen. Bij punten voor één schaakpartij kan een verbetering voor de ene speler alleen ten koste van de andere gaan.
 
-Sommige openingsvarianten leiden naar stellingen die "remise maar saai" zijn en die beide spelers om sportieve redenen liever vermijden. In een wereldkampioenschapsmatch waar remise onvoldoende is, hebben beide spelers belang bij het kiezen van meer onevenwichtige varianten, zelfs als die theoretisch minder solide zijn. De sportieve context verandert de nutsfuncties en daarmee de evenwichten.
+Sommige openingsvarianten leiden naar stellingen die "remise maar saai" zijn en die beide spelers om sportieve redenen liever vermijden. In een wereldkampioenschapsmatch waar remise onvoldoende is, kan juist de achtervolger belang hebben bij het kiezen van meer onevenwichtige varianten, zelfs als die theoretisch minder solide zijn. De sportieve context verandert de nutsfuncties waarmee je de keuze tussen twee varianten beoordeelt.
 
-Daarom zie je in belangrijke matches vaak ongebruikelijke varianten ten opzichte van de standaardpraktijk. Spelers wijken bewust af van de "theoretisch correcte" evenwichten om stellingen te zoeken waar onnauwkeurig spel van de tegenstander meer kan worden benut.
+Daarom zie je in belangrijke matches vaak ongebruikelijke varianten ten opzichte van de standaardpraktijk. Spelers wijken bewust af van vertrouwde varianten om stellingen te zoeken waar onnauwkeurig spel van de tegenstander meer kan worden benut.
 
-## De Nash-grafen en de correctietheorie
+## Hoe controleer je een openingscorrectie?
 
-Een formele toepassing van Nash-grafen in schaken is de theorie van openingscorrecties. Wanneer een variant "weerlegd" wordt, betekent dit dat een speler een strategie heeft gevonden die het bestaande Nash-evenwicht breekt. De spelergemeenschap moet dan een nieuw evenwicht zoeken, dat wil zeggen een correctie die de wederzijdse stabiliteit herstelt.
+Wanneer een variant ‘weerlegd’ wordt genoemd, zoek dan eerst de stelling waarin de oude voortzetting tekortschiet. Leg op het bord vast welke verdediging werd aangenomen en waar de nieuwe analyse afwijkt. Zo voorkom je dat een probleem met één voortzetting wordt aangezien voor een probleem met de hele opening.
 
-Dit proces van breuk en herstel van evenwicht is gedocumenteerd in de theoretische openingsliteratuur. De encyclopedieën van schaakopeningen, zoals de [ECO](https://nl.wikipedia.org/wiki/Encyclopedie_van_Schaakopeningen), zijn in werkelijkheid catalogi van bekende Nash-evenwichten voor de openingsfasen van het spel.
+De [Encyclopedie van Schaakopeningen](https://nl.wikipedia.org/wiki/Encyclopedie_van_Schaakopeningen) geeft je een indeling om de juiste varianten terug te vinden. Zoek ook dezelfde bordstelling bij andere zettenvolgorden. Een verbetering kan daar al bekend zijn, ook al is ze nieuw in de variant die je aan het bestuderen was.
 
-De verfijning van moderne computeranalyse heeft dit proces versneld. Engines vinden in seconden afwijkingen die theoretische evenwichten breken, wat een continue aanpassing van de menselijke theorie dwingt. De kaart van Nash-evenwichten in de ruimte van openingen wordt voortdurend hertekend.
+Gebruik daarna de engine om je eigen bezwaar te toetsen. Schrijf bij een verandering in de evaluatie op welke zet de eerdere analyse miste. Als de witte stelling na één zwarte verdediging gunstig blijft maar na een andere verdediging omslaat, weet je welke variant je moet bijwerken.
 
 ## Wat Nash onthult over de aard van schaakvooruitgang
 
 Het Nash-perspectief biedt een andere manier om vooruitgang in schaken te begrijpen dan de Elo-progressie of het aantal gememoriseerde tactische patronen.
 
-Vooruitgaan in schaken betekent vooruitgaan in het vermogen om strategische evenwichten te handhaven en te exploiteren. Een sterke speler is niet eenvoudigweg iemand die sneller berekent of meer theorie kent. Het is een speler die het evenwicht van elke stelling fijner aanvoelt, die herkent wanneer de tegenstander ervan afwijkt en weet hoe dat te exploiteren.
+Vooruitgaan in schaken betekent vooruitgaan in het vermogen om de sterkste tegenzet te vinden en je oorspronkelijke plan opnieuw te beoordelen. Een sterke speler is niet eenvoudigweg iemand die sneller berekent of meer theorie kent. Het is een speler die concrete alternatieven voor beide kleuren onderzoekt, ook als een eerdere partij de gewenste uitslag opleverde.
 
-De "evenwichtszet" van een stelling is niet altijd de meest zichtbare of spectaculairste zet. Het is vaak een rustige, profylactische zet die de strategische structuur consolideert. Dat is Nash eerder dan Tal: het stille evenwicht eerder dan het knallende offer.
+Een rustige zet kan een dreiging voorkómen die na een direct offer beslissend zou zijn. Omgekeerd kan een offer juist de enige manier zijn om een verdediging uit te schakelen. De vraag naar een beste antwoord schrijft geen voorkeur voor een van beide speelstijlen voor.
 
-Beide benaderingen coëxisteren in het topschaak. Onevenwichtige stellingen, nagestreefd door bepaalde speelstijlen, zijn bewuste pogingen om de tegenstander uit zijn comfortabele evenwichten te halen en hem te plaatsen in territorium waar zijn instinct voor evenwicht minder betrouwbaar is.
-
-**Na het lezen:** noteer voor **één opening** die je vaak speelt of je primair de val zoekt of het stabiele evenwicht; pas aan op basis van het format (must-win versus remise aanvaardbaar).
+**Na het lezen:** noteer voor **één opening** die je vaak speelt welk antwoord op je voorkeurszet je nog niet hebt onderzocht; pas aan op basis van het format (must-win versus remise aanvaardbaar).
 
 ---
 
 ## Kernpunten
 
 - Een Nash-evenwicht is een situatie waarbij geen enkele speler zijn resultaat kan verbeteren door eenzijdig van strategie te veranderen
-- Openingen die "theoretisch gelijk" worden geacht, zijn **lokale Nash-evenwichten**
-- Een variant die een reëel voordeel biedt, breekt het evenwicht en dwingt tot theoretische correctie (voorbeeld: Berlijnse verdediging na Kramnik 2000)
-- De **Selten-verfijning** (trillende hand) verklaart waarom een "robuuste" zet een "theoretisch optimale" zet kan verslaan in de praktijk
-- Stellingsgrafen maken het mogelijk deze evenwichten te visualiseren als **attractoren** in de ruimte van mogelijke partijen
-- Een gemengd repertoire is een **gemengde strategie in de Nash-zin**: diversifiëren om uitbuiting te vermijden
+- De Berlijnse verdediging begint met 1.e4 e5 2.Pf3 Pc6 3.Lb5 Pf6. Een dameruil is één mogelijke voortzetting.
+- Partijresultaten en engineoordelen helpen kandidaten vergelijken. Een bewijs vereist dat ook de alternatieven van beide partijen zijn afgedekt.
+- Een openingsgraaf maakt zichtbaar wanneer verschillende zettenvolgorden dezelfde stelling opleveren. Een vaak bereikte stelling kan een nuttig vertrekpunt zijn voor je voorbereiding.
 
 ### Bronnen en referenties
 
@@ -167,6 +145,6 @@ Beide benaderingen coëxisteren in het topschaak. Onevenwichtige stellingen, nag
 - **Nash, J. F.** *Equilibrium Points in n-Person Games.* Proceedings of the National Academy of Sciences, 36(1), 48-49, 1950. (De initiële publicatie van het evenwichtsconcept.)
 - **Selten, R.** *Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games.* International Journal of Game Theory, 4(1), 25-55, 1975. (De "trillende hand"-verfijning die evenwichten robuust maakt ten opzichte van tegenstrandersfouten.)
 - **Osborne, M. J., & Rubinstein, A.** [*A Course in Game Theory.*](https://theory.economics.utoronto.ca/books/gametheory.pdf) MIT Press, 1994. (Toegankelijke inleiding tot speltheorie inclusief het Nash-evenwicht en zijn verfijningen.)
-- **Kramnik, V., & Damsky, I.** *My Life and Games.* Everyman Chess, 2000. (Kramnik's analyse van de Berlijnse verdediging, toegepast tegen Kasparov in de wereldkampioenschapsmatch van 2000.)
+- [Kasparov – Kramnik, Londen 2000, partij 1](https://historicchessgames.com/games/world-championship-2000-kasparov-kramnik-1/). De partijnotatie voor het voorbeeld van de Berlijnse verdediging.
 - **de Groot, A. D.** *Thought and Choice in Chess.* Mouton, 1965. (De psychologie van het schaakdenken en patroonherkenning - het standaardwerk van de Nederlandse schaakpsycholoog.)
 - **Lasker, E.** *Manual of Chess.* Dover Publications, 1947. (De fundamentele strategische principes van openingen en positioneel evenwicht.)

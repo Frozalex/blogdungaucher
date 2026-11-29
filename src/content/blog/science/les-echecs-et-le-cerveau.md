@@ -26,9 +26,9 @@ keyTakeaways:
   - "Ramos, Arán Filippetti et Krumm (2018) comparent 65 enfants dans une étude transversale, sans intervention randomisée."
   - "Le transfert vers les résultats scolaires reste incertain quand les contrôles expérimentaux sont rigoureux."
   - "Jouer aux échecs ne constitue pas une prévention démontrée de la maladie d'Alzheimer."
-seoTitle: "Échecs et cerveau : ce que l'IRMf révèle sur les joueurs experts"
+seoTitle: "Le cerveau du joueur d’échecs : que mesurent les études ?"
 seoDescription: >-
-  Échecs et cerveau : IRM structurelle, fonctions exécutives, neuroplasticité. Comment le cerveau d'un joueur expert diffère neurologiquement, avec les études clés.
+  Pourquoi un expert repère-t-il certaines pièces plus vite ? Suivi du regard, imagerie cérébrale et comparaisons entre joueurs éclairent cette question.
 ogImage: /images/og/les-echecs-et-le-cerveau-v2-og.webp
 heroImage:
   src: /images/blog/les-echecs-et-le-cerveau-v2-hero.webp
@@ -45,7 +45,9 @@ faq:
     answer: "Le transfert lointain vers les compétences scolaires ou cognitives générales n'est pas solidement établi. Les résultats dépendent notamment des groupes de contrôle utilisés."
 ---
 
-Un grand maître reconnaît une position que tu dois encore décortiquer. C'est tentant d'imaginer qu'un scanner montrerait immédiatement ce qui fait sa force. La recherche sur le cerveau des joueurs existe, mais elle ne permet pas de raconter aussi simplement l'origine de leur expertise.
+Combien y a-t-il de fous et de cavaliers sur un échiquier ? Dans [une expérience de Bilalić et de ses collègues](https://cognition.aau.at/download/Publikationen/Bilalic/Bilalic_etal_2010a.pdf), les joueurs experts répondaient plus vite que les novices lorsqu’il fallait compter ces deux types de pièces. Sur les mêmes échiquiers, leur avance disparaissait quand la consigne demandait simplement de vérifier s’il y avait quinze pièces en tout. L’avantage dépendait donc de ce que les joueurs devaient chercher.
+
+Pour comprendre le cerveau du joueur d’échecs, cette distinction compte jusque dans le choix de l’instrument. Le suivi du regard indique où les yeux se posent pendant la recherche. L’imagerie fonctionnelle permet de comparer l’activité cérébrale associée aux tâches. Pour savoir comment un joueur acquiert cette expertise au fil des années, il faut encore un autre protocole.
 
 ## Observer une différence, comprendre sa cause
 
@@ -85,7 +87,7 @@ Il serait donc prématuré de promettre un gain général d'intelligence, une me
 
 Jouer peut te donner une activité stimulante et une occasion de rencontrer d'autres personnes. Cela ne prouve pas que les échecs préviennent la maladie d'Alzheimer.
 
-La fiche de l'OMS sur la démence présente plusieurs facteurs de risque modifiables et rappelle qu'il n'existe pas de traitement curatif de la démence. Elle ne permet pas d'attribuer aux échecs une réduction individuelle chiffrée du risque. Confondre une association entre activités de loisir et santé avec une prescription préventive serait trompeur.
+Le [dossier sur les échecs et la maladie d’Alzheimer](/fr/blog/echecs-alzheimer-prevention-declin-cognitif/) détaille les travaux sur les activités de loisir. La fiche de l'OMS sur la démence présente plusieurs facteurs de risque modifiables et rappelle qu'il n'existe pas de traitement curatif de la démence. Elle ne permet pas d'attribuer aux échecs une réduction individuelle chiffrée du risque. Confondre une association entre activités de loisir et santé avec une prescription préventive serait trompeur.
 
 ## Comment lire la prochaine étude
 

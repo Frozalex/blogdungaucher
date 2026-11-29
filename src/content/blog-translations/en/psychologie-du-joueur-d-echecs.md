@@ -24,7 +24,7 @@ You may have a rating to defend and catch yourself avoiding a playable complicat
 
 “I am a 1600” can become a narrow way of describing yourself. A more precise account helps you work: in this game, you overlooked a defence or mishandled an exchange. A defeat can then become a working document rather than a judgement on your intelligence.
 
-This connection is a proposed approach to analysis. It is not enough to attribute a mindset or psychological vulnerability to you from a single decision.
+Would you exchange queens for an equal ending? In [the team-match example below](#two-players-make-the-same-quiet-move), two players choose the same exchange while pursuing different results. Before you attribute either choice to ego, ask what each player needed from the game and which alternatives were available on the board.
 
 ## Out of preparation: returning to a concrete question
 

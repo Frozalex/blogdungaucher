@@ -3060,8 +3060,8 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/science/les-echecs-et-le-cerveau.md",
-      "sourceSha256": "fd50701f1457369e140f19a5723da58a93ff1ed664a8d8ebce9baa7d28323d21",
-      "summarySha256": "d6ebf296f3e8eca4ea71bb7a5d91aa77017aeac1b27ebd0b5a3324982610e79a",
+      "sourceSha256": "58a45f5516975273a93251bd9122d2348a7148b454281ee445456ce44d892274",
+      "summarySha256": "ac9d9450888703332859ea5cb2c71599e55c82b420464d80f1cd4bacb1e721d4",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
         "regular": "6038a160b491e121c1f12c7bccb4a9c8730296e3adc1086a059404ed84b7451c",
@@ -3078,8 +3078,8 @@
       "codec": "h264",
       "sha256": "d9fbb0e87108e2233210705873269247a27a6511c13438ba7459cd8c1b1b8514",
       "posterSha256": "05e3bf582cd8d2024af5b8b4d891753b7b11e9736bcaebabb4ed15df0c3bd54b",
-      "htmlSha256": "12562bbbd4ef2fa58cfaab1f0d2e0e5b4c4766561ed8df4969f3e6cf3d908d17",
-      "renderSignature": "608bc2d1354824da68f8af54567a41b9b28eeaa1e509043bf71cefdbe585f58e",
+      "htmlSha256": "c86071eb048a99c691f78bff00bfba246032a546ba1a707981efe5a2cae551fe",
+      "renderSignature": "325086566589c84019b9a38c31ba5add25e04635b7da4336cac1d582fb926cf0",
       "hero": {
         "src": "/images/blog/les-echecs-et-le-cerveau-v2-hero.webp",
         "sha256": "d06ee5ce7b3a3ebd82a0009228e08f54ce2521f434fac97d7152f0169525951a",
@@ -3158,6 +3158,49 @@
           "renderSignature": {
             "before": "1b9aa169a2385f4a3b8dda2e4408bb14fe171bea985e20e4a8c7f256c73697c5",
             "after": "608bc2d1354824da68f8af54567a41b9b28eeaa1e509043bf71cefdbe585f58e"
+          },
+          "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
+          "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
+          "studioSha256": "c9fda8c5e172f01495a8fe64edaeb1635d5cb7514bff15ca0c22ab85b4072be0",
+          "preservedMedia": {
+            "videoSha256": "d9fbb0e87108e2233210705873269247a27a6511c13438ba7459cd8c1b1b8514",
+            "posterSha256": "05e3bf582cd8d2024af5b8b4d891753b7b11e9736bcaebabb4ed15df0c3bd54b",
+            "renderedAt": "2026-10-29T21:27:14.490Z"
+          },
+          "visualValidation": "No new frame or sound review performed by this tool.",
+          "binaryValidation": "Binary bytes unchanged by this tool; existing verify.mjs remains required."
+        },
+        {
+          "kind": "editorial-metadata-only",
+          "reconciledAt": "2026-11-29T22:19:01.606Z",
+          "report": {
+            "path": "docs/audits-editoriaux/relecture-videos-clics-lot-2.md",
+            "sha256": "2d5dab143e3b311f25e25be7b789c6dd10dae2c4383e4f425387855181594f7d"
+          },
+          "source": {
+            "path": "src/content/blog/science/les-echecs-et-le-cerveau.md",
+            "before": "fd50701f1457369e140f19a5723da58a93ff1ed664a8d8ebce9baa7d28323d21",
+            "after": "58a45f5516975273a93251bd9122d2348a7148b454281ee445456ce44d892274"
+          },
+          "summary": {
+            "before": "d6ebf296f3e8eca4ea71bb7a5d91aa77017aeac1b27ebd0b5a3324982610e79a",
+            "after": "ac9d9450888703332859ea5cb2c71599e55c82b420464d80f1cd4bacb1e721d4"
+          },
+          "title": {
+            "before": "Les échecs et le cerveau : ce que la science révèle vraiment",
+            "after": "Les échecs et le cerveau : ce que la science révèle vraiment"
+          },
+          "visualInputs": {
+            "before": "d1ccaac4005f0c7ba3c4d37ac03fb957e27153ef392b9f07cf4f381e65faa76b",
+            "after": "d1ccaac4005f0c7ba3c4d37ac03fb957e27153ef392b9f07cf4f381e65faa76b"
+          },
+          "html": {
+            "before": "12562bbbd4ef2fa58cfaab1f0d2e0e5b4c4766561ed8df4969f3e6cf3d908d17",
+            "after": "c86071eb048a99c691f78bff00bfba246032a546ba1a707981efe5a2cae551fe"
+          },
+          "renderSignature": {
+            "before": "608bc2d1354824da68f8af54567a41b9b28eeaa1e509043bf71cefdbe585f58e",
+            "after": "325086566589c84019b9a38c31ba5add25e04635b7da4336cac1d582fb926cf0"
           },
           "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
           "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
@@ -3600,8 +3643,8 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/science/paradoxe-de-zermelo.md",
-      "sourceSha256": "cd11916f8dcafba494d168a99730ead2c20a1ef80394e99592d6d82bc4fdcbf1",
-      "summarySha256": "afdcf6a5679d6c60257b90d85cf4a6a965d8b778b8bc742b1df2fd3346e8f0aa",
+      "sourceSha256": "f1f0a34348c6a640ee1b757b1fa7dc729ce63af6e66284e9b11473ea84e0f1c8",
+      "summarySha256": "5898ab6a27852aa9d5ec8a1a290c4bfc99d38045e101fb0b0fd3d47282edaf1f",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
         "regular": "6038a160b491e121c1f12c7bccb4a9c8730296e3adc1086a059404ed84b7451c",
@@ -3618,8 +3661,8 @@
       "codec": "h264",
       "sha256": "67f5a09c73839aac68f42797ec4505a1f0fdac75a7ad21a6eb2869ce4e2bc4ab",
       "posterSha256": "ded57106248b6cd6028a06baf460c46877daa751a1c9b0176326ad913bc8fbfd",
-      "htmlSha256": "f5258c29ca231fefa0671af21fa0a9eefd56ab6f625ae4268dd84e45540f26f1",
-      "renderSignature": "3b3523d93cd5733de2794fec74144e1ee847cbadf77ff299387319d065bf84a1",
+      "htmlSha256": "96ee34216219c0a1e25f00ebd7b4c1f1c71c1981f1cbf549c8268779db791e8e",
+      "renderSignature": "4af5d713fdc6c464766389bd505b9c58f512237674aa405f5dc05d474fabdf71",
       "hero": {
         "src": "/images/blog/paradoxe-de-zermelo-hero.webp",
         "sha256": "b0dfc93a843ba53d5c8185c90019d1dc9834d1a690906d2fe103661ad59760b9",
@@ -3698,6 +3741,49 @@
           "renderSignature": {
             "before": "98d1fb8ac44cd993f21b06b17b6e7ee4cda9232568237f30c5fc347532f3db98",
             "after": "3b3523d93cd5733de2794fec74144e1ee847cbadf77ff299387319d065bf84a1"
+          },
+          "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
+          "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
+          "studioSha256": "c9fda8c5e172f01495a8fe64edaeb1635d5cb7514bff15ca0c22ab85b4072be0",
+          "preservedMedia": {
+            "videoSha256": "67f5a09c73839aac68f42797ec4505a1f0fdac75a7ad21a6eb2869ce4e2bc4ab",
+            "posterSha256": "ded57106248b6cd6028a06baf460c46877daa751a1c9b0176326ad913bc8fbfd",
+            "renderedAt": "2026-10-29T21:32:46.496Z"
+          },
+          "visualValidation": "No new frame or sound review performed by this tool.",
+          "binaryValidation": "Binary bytes unchanged by this tool; existing verify.mjs remains required."
+        },
+        {
+          "kind": "editorial-metadata-only",
+          "reconciledAt": "2026-11-29T22:19:01.606Z",
+          "report": {
+            "path": "docs/audits-editoriaux/relecture-videos-clics-lot-2.md",
+            "sha256": "2d5dab143e3b311f25e25be7b789c6dd10dae2c4383e4f425387855181594f7d"
+          },
+          "source": {
+            "path": "src/content/blog/science/paradoxe-de-zermelo.md",
+            "before": "cd11916f8dcafba494d168a99730ead2c20a1ef80394e99592d6d82bc4fdcbf1",
+            "after": "f1f0a34348c6a640ee1b757b1fa7dc729ce63af6e66284e9b11473ea84e0f1c8"
+          },
+          "summary": {
+            "before": "afdcf6a5679d6c60257b90d85cf4a6a965d8b778b8bc742b1df2fd3346e8f0aa",
+            "after": "5898ab6a27852aa9d5ec8a1a290c4bfc99d38045e101fb0b0fd3d47282edaf1f"
+          },
+          "title": {
+            "before": "Paradoxe de Zermelo : l'imperfection du jeu parfait",
+            "after": "Paradoxe de Zermelo : l'imperfection du jeu parfait"
+          },
+          "visualInputs": {
+            "before": "b50c68da589323b4a487101e1a5d263a4d7ec93bdba73d59f977a166e19b53da",
+            "after": "b50c68da589323b4a487101e1a5d263a4d7ec93bdba73d59f977a166e19b53da"
+          },
+          "html": {
+            "before": "f5258c29ca231fefa0671af21fa0a9eefd56ab6f625ae4268dd84e45540f26f1",
+            "after": "96ee34216219c0a1e25f00ebd7b4c1f1c71c1981f1cbf549c8268779db791e8e"
+          },
+          "renderSignature": {
+            "before": "3b3523d93cd5733de2794fec74144e1ee847cbadf77ff299387319d065bf84a1",
+            "after": "4af5d713fdc6c464766389bd505b9c58f512237674aa405f5dc05d474fabdf71"
           },
           "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
           "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",

@@ -889,7 +889,7 @@
     "category": "science",
     "pinId": "paradoxe-de-zermelo--angle-01",
     "title": "Échecs : Ernst Zermelo et la théorie des ensembles",
-    "description": "Avant de parler des échecs, il faut comprendre qui était Zermelo. Il est principalement connu pour ses contributions fondamentales à la théorie des ensembles, en particulier l'axiome du choix et les axiomes de Zermelo-Fraenkel qui constituent encore aujourd'hui les fondements standard des mathématiques.",
+    "description": "Au congrès international de mathématiques de Cambridge en 1912, Ernst Zermelo a présenté son travail sur les échecs.",
     "layout": "focus",
     "source": {
       "file": "src/content/blog/science/paradoxe-de-zermelo.md",

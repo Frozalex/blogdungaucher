@@ -9,7 +9,7 @@ frSlug: "theorie-des-jeux-aux-echecs"
 faq: [{"question": "O xadrez é um jogo de soma zero?", "answer": "Sim, atribuindo +1 ao vencedor, −1 ao perdedor e zero a cada um no empate. A pontuação habitual de 1–0 ou ½–½ é de soma constante e pode ser transformada em soma zero."}, {"question": "Conhecemos o resultado do xadrez com jogo perfeito?", "answer": "Não. A existência de um valor teórico não indica se as brancas ganham, se as pretas ganham ou se ambos conseguem garantir o empate desde a posição inicial."}, {"question": "É preciso misturar suas aberturas?", "answer": "Isso pode tornar sua preparação menos previsível, mas nenhum teorema impõe uma distribuição específica. Em um jogo finito de informação perfeita como o xadrez, existem estratégias ótimas puras."}]
 ---
 
-Rodada nove. Lance quatorze. Você jogou os treze anteriores sem pensar: conhece todos de cor. O adversário também. Uma variante familiar levou vocês à mesma posição. Isso não basta para provar que estão jogando um equilíbrio de Nash.
+Na abertura espanhola, a teoria das aberturas estuda as continuações conhecidas depois de 1.e4 e5 2.Cf3 Cc6 3.Bb5. Já a teoria dos jogos faz outra pergunta: se as pretas encontrarem a melhor defesa, que resultado as brancas ainda conseguem garantir? Mais adiante, você pode fazer essa conta com o minimax numa árvore de apenas quatro resultados.
 
 A teoria dos jogos ajuda a distinguir o que um resultado matemático garante, o que um motor estima e o que você escolhe contra uma pessoa real.
 

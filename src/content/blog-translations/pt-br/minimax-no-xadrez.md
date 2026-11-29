@@ -102,6 +102,8 @@ Em uma posição de treinamento, escolha dois lances candidatos e examine uma re
 
 Imagine uma árvore inventada com três lances das brancas. Ao final das linhas consideradas, A oferece resultados de mais três ou menos dois; B oferece mais um ou zero; C oferece mais dois ou menos quatro. Todos os números estão expressos do ponto de vista das brancas. Em cada ramo as pretas escolhem o menor resultado disponível. Restam, portanto, menos dois para A, zero para B e menos quatro para C. As brancas escolhem B.
 
+Como fica o ramo A em negamax? Os resultados +3 e −2 para as brancas valem −3 e +2 para as pretas. Na vez das pretas, o maior desses dois valores é +2. Ao voltar à raiz, trocamos o sinal mais uma vez e obtemos −2 para as brancas. Essa é a mesma defesa que encontramos ao tomar o mínimo no cálculo anterior.
+
 Agora acrescente, apenas em B, uma defesa das pretas que produz menos três. A escolha inicial muda para A. Nenhum valor antigo precisou mudar: foi o conjunto de respostas examinadas que mudou. No tabuleiro, esse é um bom motivo para anotar a defesa adversária que você descartou cedo demais, além do próprio lance errado. A regra minimax pode estar impecável mesmo quando a árvore desenhada pelo jogador está incompleta.
 
 ### O mesmo exemplo com empate aceitável
