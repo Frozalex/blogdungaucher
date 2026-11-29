@@ -89,7 +89,7 @@ No mesmo ano, em *Current Directions in Psychological Science*, ampliam a análi
 
 A ausência de diferença estatisticamente significativa não demonstra ausência absoluta de efeito. Mas também não permite prometer o benefício anunciado.
 
-Nosso artigo [o xadrez torna você mais inteligente?, em francês](/fr/blog/les-echecs-rendent-ils-plus-intelligent/) desenvolve esse tema pelo lado dos resultados escolares. Aqui, o ponto é mais limitado e claro: **a imagem cerebral não substitui um teste comportamental do benefício anunciado**. A imagem não basta se o benefício não é medido nos resultados.
+Nosso artigo [o xadrez torna você mais inteligente?](/pt-br/blog/les-echecs-rendent-ils-plus-intelligent/) desenvolve esse tema pelo lado dos resultados escolares. Aqui, o ponto é mais limitado e claro: **a imagem cerebral não substitui um teste comportamental do benefício anunciado**. A imagem não basta se o benefício não é medido nos resultados.
 
 ## O que continua verdadeiro
 
