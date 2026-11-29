@@ -62,11 +62,18 @@ try {
   await page.waitForSelector('#search-results li');
 
   // On the search page the overlay changes only the fragment (same-document navigation).
+  await page.evaluate(() => {
+    window.addEventListener('keydown', event => {
+      if (event.ctrlKey && event.key.toLowerCase() === 'k') {
+        window.searchFocusAtOpen = document.activeElement?.id;
+      }
+    });
+  });
   await page.keyboard.down('Control');
   await page.keyboard.press('k');
   await page.keyboard.up('Control');
-  await page.waitForSelector('#searchOverlayInput', { visible: true });
-  await page.type('#searchOverlayInput', 'Elo');
+  assert.equal(await page.evaluate(() => window.searchFocusAtOpen), 'searchOverlayInput');
+  await page.keyboard.type('Elo');
   await page.keyboard.press('Enter');
   await expectTerm('Elo');
   await page.evaluate(() => history.back());

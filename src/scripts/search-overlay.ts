@@ -44,7 +44,9 @@ function initSearchOverlay(){
     returnFocus=trigger??(document.activeElement instanceof HTMLElement?document.activeElement:null);
     previousOverflow=document.documentElement.style.overflow;
     overlay!.hidden=false;document.documentElement.style.overflow='hidden';
-    requestAnimationFrame(()=>{if(!isOpen()||signal.aborted)return;overlay!.classList.add('is-open');input.focus();input.select();});
+    input.focus({preventScroll:true});
+    input.select();
+    requestAnimationFrame(()=>{if(!isOpen()||signal.aborted)return;overlay!.classList.add('is-open');});
     void getIndex().catch(()=>{});
     void loadPagefind(lang).catch(()=>{});
     void search(input.value);
