@@ -9,8 +9,8 @@ featuredRank: 99
 readingTime: "11 min"
 pillar: "Intelligence artificielle"
 tags: ["minimax", "alpha-bêta", "negamax", "null-move", "intelligence artificielle", "échecs", "informatique", "Stockfish", "calcul"]
-seoTitle: "Algorithme minimax aux échecs : alpha-bêta, negamax et calcul des moteurs"
-seoDescription: "Minimax, négamax, alpha-bêta et MCTS : comprendre la recherche des moteurs, ses garanties et ses limites, sans en faire un modèle démontré du cerveau humain."
+seoTitle: "Algorithme minimax aux échecs : un exemple calculé coup par coup"
+seoDescription: "Remonte un arbre de décision depuis ses feuilles, compare deux coups, puis découvre comment negamax et l’élagage alpha-bêta reprennent ce calcul."
 faq:
   - question: Minimax donne-t-il toujours le meilleur coup ?
     answer: >-
@@ -39,7 +39,9 @@ ogImage: /images/og/minimax-aux-echecs-og.webp
 
 Il y a quelque chose d'étrange dans le fait que la stratégie aux échecs, ce jeu millénaire d'intuition et d'art, puisse être réduite à un algorithme de quelques lignes. L'algorithme minimax fait exactement cela : il formalise le coeur du raisonnement stratégique dans un jeu à somme nulle en une récurrence mathématique élégante. Et ce n'est pas seulement l'âme des moteurs d'échecs modernes : c’est aussi une analogie utile pour organiser ton calcul, sans constituer une description démontrée de ton cerveau. (Pour le cadre théorique général dont minimax est l'algorithme central, voir [théorie des jeux aux échecs](/fr/blog/theorie-des-jeux-aux-echecs/) ; pour le théorème qui garantit l'existence d'une valeur à toute position, [le paradoxe de Zermelo](/fr/blog/paradoxe-de-zermelo/).)
 
-## L'intuition derrière minimax
+## Comment calculer la valeur minimax de deux coups ?
+
+Exemple fictif, avec des scores vus du côté des Blancs. Après le coup A, les deux réponses possibles des Noirs donnent +6 ou −2. Après le coup B, elles donnent +3 ou +1. Les Noirs choisissent le score le plus bas dans chaque branche, soit −2 pour A et +1 pour B. Les Blancs comparent ensuite ces deux valeurs et jouent B. Le meilleur score isolé, +6, dépendait d’une réponse que les Noirs pouvaient éviter.
 
 Imagine que tu joues les Blancs et que tu veux choisir le meilleur coup possible. Comment le définir ? Le meilleur coup est celui qui, en supposant que ton adversaire joue aussi parfaitement, te donne le meilleur résultat final.
 
