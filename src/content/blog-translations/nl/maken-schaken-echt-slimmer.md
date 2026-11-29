@@ -65,7 +65,7 @@ Met andere woorden: wat schaken ontwikkelt, zijn vaardigheden die *specifiek* zi
 
 ## Het placebo-effect en de verwachtingsbias
 
-Een andere verklaring voor de gepubliceerde positieve resultaten is wat men het **verwachtingseffect** noemt: wanneer onderzoekers, leraren of kinderen zelf geloven dat een activiteit een effect zal opleveren, treedt dat effect deels op *omdat het verwacht wordt*.
+Een andere verklaring voor de gepubliceerde positieve resultaten is wat men het **[verwachtingseffect](/nl/blog/placebo-effect-schaken/#en-bij-schaken-het-slechte-nieuws)** noemt: wanneer onderzoekers, leraren of kinderen zelf geloven dat een activiteit een effect zal opleveren, treedt dat effect deels op *omdat het verwacht wordt*.
 
 In goed gecontroleerde studies (met een groep die iets anders doet, maar met dezelfde intensiteit en begeleiding), wordt het specifieke effect van schaken op algemene cognitie ononderscheidbaar van statistische ruis.
 
