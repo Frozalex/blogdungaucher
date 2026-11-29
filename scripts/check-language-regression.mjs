@@ -10,6 +10,8 @@ const pages = walk('dist').filter(f => f.endsWith('.html')).map(f => {
   const $ = load(fs.readFileSync(f,'utf8'));
   return {
     path:f.slice(4).replace(/index\.html$/,''), lang:$('html').attr('lang'),
+    translationPending:$('.translation-notice').length > 0,
+    articleLinks:$('main a[href], aside a[href]').map((_,node)=>$(node).attr('href')).get(),
     title:$('title').text(), canonical:$('link[rel=canonical]').attr('href'),
     description:$('meta[name=description]').attr('content'), robots:$('meta[name=robots]').attr('content'),
     h1:$('h1').map((_,e)=>$(e).text()).get(),
@@ -26,6 +28,17 @@ for (const [lang,htmlLang] of languages) {
   assert.ok(home, `Missing ${lang} homepage`);
   assert.equal(home.lang.toLowerCase(),htmlLang.toLowerCase());
   assert.equal(home.h1.length,1);
+  if (lang !== 'fr') {
+    const fallbacks = new Set(pages.filter(p => p.translationPending && p.path.startsWith(`/${lang}/blog/`)).map(p => p.path));
+    for (const page of pages.filter(p => p.path.startsWith(`/${lang}/`) && !p.body)) {
+      for (const href of page.articleLinks) {
+        const target = new URL(href, `https://blogdungaucher.com${page.path}`);
+        if (target.origin === 'https://blogdungaucher.com') {
+          assert.ok(!fallbacks.has(target.pathname), `Untranslated article promoted on ${page.path}: ${href}`);
+        }
+      }
+    }
+  }
   const articles=pages.filter(p=>p.path.startsWith(`/${lang}/blog/`)&&p.body);
   assert.ok(articles.length>0, `Missing ${lang} articles`);
   for(const p of articles){assert.equal(p.lang.toLowerCase(),htmlLang.toLowerCase(),p.path);assert.equal(p.h1.length,1,p.path);assert.ok(p.title&&p.description&&p.canonical,p.path);}

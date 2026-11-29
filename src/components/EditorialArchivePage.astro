@@ -1,7 +1,7 @@
 ---
 import type { Page } from "astro";
 import type { BlogEntry } from "../utils/blog";
-import {filterPostsForLang,getAllPosts,getBlogIndexPagePath} from "../utils/blog";
+import {getAllPosts,getBlogIndexPagePath} from "../utils/blog";
 import type { SiteLang } from "../utils/lang-paths";
 import { getGaucherSelection } from "../data/home-editorial";
 import { editorialUi } from "../data/editorial-ui";
@@ -17,7 +17,7 @@ import "../styles/editorial-resources.css";
 interface Props {page:Page<BlogEntry>;lang:SiteLang;}
 const {page,lang}=Astro.props;
 const L=editorialUi(lang),isFirstPage=page.currentPage===1;
-const allPosts=filterPostsForLang(await getAllPosts(),lang);
+const allPosts=await getAllPosts(lang);
 const categories=categorySlugs.filter(slug=>lang==="fr"||slug!=="grand-oral");
 const counts=Object.fromEntries(categories.map(slug=>[slug,allPosts.filter(post=>post.data.category===slug).length]));
 const range=`${page.start+1}–${page.end+1} ${L.of} ${allPosts.length} ${L.articles}`;

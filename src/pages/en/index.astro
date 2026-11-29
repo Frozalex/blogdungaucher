@@ -2,10 +2,10 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import HomePortal from "../../components/HomePortal.astro";
 
-import { buildWebsiteJsonLd, getAllPosts, filterPostsForLang, getPostHeroSrc } from "../../utils/blog";
+import { buildWebsiteJsonLd, getAllPosts, getPostHeroSrc } from "../../utils/blog";
 import { getHomeEditorialPosts, homeTitles } from "../../data/home-editorial";
 import { buildSrcset } from "../../utils/image-variants";
-const { lead } = getHomeEditorialPosts(filterPostsForLang(await getAllPosts(), "en"));
+const { lead } = getHomeEditorialPosts((await getAllPosts("en")));
 const leadImage = lead ? getPostHeroSrc(lead) : null;
 
 ---

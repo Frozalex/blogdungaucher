@@ -1,13 +1,13 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import EditorialArticle from "../../../components/EditorialArticle.astro";
-import { buildBreadcrumbJsonLd, buildPersonJsonLd, filterPostsForLang, getAllPosts, getPostSlug } from "../../../utils/blog";
+import { buildBreadcrumbJsonLd, buildPersonJsonLd, getAllPosts, getPostSlug } from "../../../utils/blog";
 import "../../../styles/editorial-resources.css";
 import "../../../styles/editorial-about.css";
 import { PT_BR_LAUNCH_DATE } from "../../../data/site";
 if (new Date() < PT_BR_LAUNCH_DATE) return Astro.redirect("/fr/about/", 302);
 const lang = "pt-br";
-const posts = filterPostsForLang(await getAllPosts(), lang).filter(post => !post.data.noindex);
+const posts = (await getAllPosts(lang)).filter(post => !post.data.noindex);
 const starts = ["echecs-et-memoire", "echecs-et-concentration", "echecs-et-la-triche"].flatMap(slug => {
   const post = posts.find(p => getPostSlug(p) === slug);
   return post ? [post] : [];

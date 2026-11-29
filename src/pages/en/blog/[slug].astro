@@ -109,7 +109,7 @@ const readingTime =
   post.data.readingTime ??
   (englishMarkdown ? calculateReadingTime(englishMarkdown) : calculateReadingTime(post.body ?? ""));
 
-const allPosts = await getAllPosts();
+const allPosts = await getAllPosts("en");
 const related = getRelatedPosts(allPosts, post, "en");
 
 // Titres EN des articles liés (repli sur le titre FR si pas de traduction publiée).

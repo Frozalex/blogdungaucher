@@ -111,7 +111,7 @@ const readingTime =
   post.data.readingTime ??
   (nlMarkdown ? calculateReadingTime(nlMarkdown) : calculateReadingTime(post.body ?? ""));
 
-const allPosts = await getAllPosts();
+const allPosts = await getAllPosts("nl");
 const related = getRelatedPosts(allPosts, post, "nl");
 
 // Titres nl des articles liés (repli sur le titre FR si pas de traduction publiée).

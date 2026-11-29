@@ -8,14 +8,13 @@ import { PT_BR_LAUNCH_DATE } from "../../../data/site";
 import {
   buildBreadcrumbJsonLd,
   buildWebsiteJsonLd,
-  filterPostsForLang,
   getAllPosts,
   getBlogIndexPagePath,
 } from "../../../utils/blog";
 
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
   if (new Date() < PT_BR_LAUNCH_DATE) return [];
-  const posts = filterPostsForLang(await getAllPosts(), "pt-br");
+  const posts = await getAllPosts("pt-br");
   return paginate(posts, { pageSize: 9 });
 }
 

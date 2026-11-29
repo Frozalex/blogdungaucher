@@ -112,7 +112,7 @@ const readingTime =
   post.data.readingTime ??
   (ptBrMarkdown ? calculateReadingTime(ptBrMarkdown) : calculateReadingTime(post.body ?? ""));
 
-const allPosts = await getAllPosts();
+const allPosts = await getAllPosts("pt-br");
 const related = getRelatedPosts(allPosts, post, "pt-br");
 
 // Titres pt-br des articles liés (repli sur le titre FR si pas de traduction publiée).
