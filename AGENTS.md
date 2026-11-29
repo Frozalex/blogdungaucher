@@ -1,5 +1,9 @@
 # Consignes du projet
 
+## Attribution des commits
+
+Préserver les auteurs et coauteurs humains. Pour les commits de ce dépôt, utiliser l’identité Git configurée par le mainteneur et omettre les signatures de coauteur de Claude, Cursor et Codex. Si une opération automatisée doit porter une identité distincte, utiliser l’identité technique du projet, sans l’associer au compte d’un assistant.
+
 ## Exigence éditoriale et profondeur des articles
 
 Consigne utilisateur du 19 octobre 2026 : le site est spécialisé et vise des

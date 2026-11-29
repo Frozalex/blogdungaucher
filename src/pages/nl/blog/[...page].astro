@@ -8,14 +8,13 @@ import { NL_LAUNCH_DATE } from "../../../data/site";
 import {
   buildBreadcrumbJsonLd,
   buildWebsiteJsonLd,
-  filterPostsForLang,
   getAllPosts,
   getBlogIndexPagePath,
 } from "../../../utils/blog";
 
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
   if (new Date() < NL_LAUNCH_DATE) return [];
-  const posts = filterPostsForLang(await getAllPosts(), "nl");
+  const posts = await getAllPosts("nl");
   return paginate(posts, { pageSize: 9 });
 }
 

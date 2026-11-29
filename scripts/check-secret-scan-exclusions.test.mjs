@@ -20,6 +20,10 @@ test('only reviewed blobs are excluded, including history before a revert', asyn
     assert.equal(await checkedExclusions(root, files), '^media/article-videos/html/test\\.html$\n');
     await fs.writeFile(path.join(root, file), 'unexpected new credentials');
     await assert.rejects(checkedExclusions(root, files), /changed in working tree/);
+    const reviewedPair = {[file]: [files[file], createHash('sha256').update('unexpected new credentials').digest('hex')]};
+    assert.equal(await checkedExclusions(root, reviewedPair), '^media/article-videos/html/test\\.html$\n');
+    await assert.rejects(checkedExclusions(root, {[file]: []}), /Invalid generated-image exception/);
+    await assert.rejects(checkedExclusions(root, {[file]: [files[file], '.*']}), /Invalid generated-image exception/);
     commit('Unreviewed change');
     await fs.writeFile(path.join(root, file), original); commit('Revert change');
     await assert.rejects(checkedExclusions(root, files), /changed in Git history/);

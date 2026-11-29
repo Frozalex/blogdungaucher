@@ -1,0 +1,45 @@
+---
+import { load } from "cheerio";
+import { isAffiliateHref } from "../utils/rehype-affiliate-links";
+
+interface Props {
+  lang: "fr" | "en" | "pt-br" | "nl";
+}
+
+const messages = {
+  fr: "Cet article contient des liens affiliés Amazon. Si vous achetez via l’un d’eux, je peux toucher une commission, sans surcoût pour vous.",
+  en: "This article contains Amazon affiliate links. If you buy through one, I may earn a commission at no extra cost to you.",
+  "pt-br": "Este artigo contém links de afiliado da Amazon. Se você comprar por um deles, posso receber uma comissão sem custo adicional para você.",
+  nl: "Dit artikel bevat affiliatelinks naar Amazon. Als je via zo’n link iets koopt, kan ik een commissie ontvangen zonder extra kosten voor jou.",
+};
+
+let article = await Astro.slots.render("default");
+let hasAffiliateLinks = false;
+if (/amazon\.|amzn\.to/i.test(article)) {
+  const $ = load(article, {}, false);
+  for (const element of $("a[href]").toArray()) {
+    const link = $(element);
+    if (!isAffiliateHref(link.attr("href")!)) continue;
+    hasAffiliateLinks = true;
+    const rel = new Set((link.attr("rel") || "").split(/\s+/).filter(Boolean));
+    for (const value of ["sponsored", "nofollow", "noopener"]) rel.add(value);
+    link.attr("rel", [...rel].join(" ")).addClass("affiliate-link");
+  }
+  if (hasAffiliateLinks) article = $.html();
+}
+---
+{hasAffiliateLinks && <p class="affiliate-note">{messages[Astro.props.lang]}</p>}
+<Fragment set:html={article} />
+
+<style>
+  .affiliate-note {
+    margin: 0 0 1.5rem;
+    padding: 0.55rem 0.85rem;
+    border-left: 3px solid var(--border-strong, var(--border-soft));
+    background: var(--bg-warm);
+    border-radius: 0 var(--radius-md, 8px) var(--radius-md, 8px) 0;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--text-dim);
+  }
+</style>

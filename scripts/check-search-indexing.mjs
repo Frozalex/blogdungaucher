@@ -58,6 +58,17 @@ for (const file of pages) {
       fail('formulaire GET qui crée une URL de résultats');
     }
   });
+  if ($('form.archive-search').length) {
+    const lang = page.pathname.split('/')[1];
+    const links = $('#category-chips a[data-archive-category]');
+    if (!links.length) fail('filtres des archives sans lien de recherche');
+    links.each((_, el) => {
+      const link = $(el);
+      const category = link.attr('data-archive-category');
+      const expected = '/' + lang + '/recherche/' + searchFragment({ format: 'article', category });
+      if (link.attr('href') !== expected) fail('lien de filtre des archives incorrect ' + category);
+    });
+  }
   $('script[type="application/ld+json"]').each((_, el) => {
     const data = $(el).text();
     if (!data.includes('SearchAction')) return;
