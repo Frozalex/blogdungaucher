@@ -43,7 +43,7 @@ faq:
       was the right move?'
 ---
 
-You just lost a game. Your opponent played something unexpected at move 15, you panicked, and the position deteriorated quickly. You open a new game.
+[You just lost a game](/en/blog/learning-to-lose-at-chess/). Your opponent played something unexpected at move 15, you panicked, and the position deteriorated quickly. You open a new game.
 
 It's the most common decision, and the least productive.
 

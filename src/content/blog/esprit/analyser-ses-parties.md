@@ -37,7 +37,7 @@ faq:
     answer: "Choisis une question que tu peux réellement travailler. Aucune durée optimale universelle n'est établie ici."
 ---
 
-Analyser une partie consiste à confronter les décisions prises aux possibilités de la position. Le résultat constitue un point de départ insuffisant : une victoire peut masquer une erreur, tandis qu'une défaite ne rend pas tous les choix précédents mauvais.
+Analyser une partie consiste à confronter les décisions prises aux possibilités de la position. Le résultat constitue un point de départ insuffisant : une victoire peut masquer une erreur, tandis qu'[une défaite ne rend pas tous les choix précédents mauvais](/fr/blog/echecs-et-l-echec/).
 
 Pour que cette analyse serve l'entraînement, il faut distinguer ce que tu pensais pendant la partie, ce que les variantes permettent d'établir et ce que tu souhaites travailler ensuite. Conserver une trace de ton raisonnement avant de consulter un moteur aide à organiser cette comparaison.
 
