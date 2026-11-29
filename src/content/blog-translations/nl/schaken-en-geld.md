@@ -1,14 +1,8 @@
 ---
-title: "Schaken en geld: waarom de beste spelers ter wereld niet rijk zijn"
-excerpt: >-
-  Magnus Carlsen is de beste speler uit de geschiedenis. Hij heeft ongeveer 2 miljoen dollar aan
-  prijzengeld verdiend over zijn hele carrière. Een gemiddelde tennisser uit de Top 100 verdient dat
-  in een jaar. Wat speelt er zich werkelijk af in de economie van het schaken?
-seoTitle: "Hoeveel verdient Magnus Carlsen? Vermogen, salaris en prijzengeld bij schaken"
-seoDescription: >-
-  Vermogen van Magnus Carlsen: 83 miljoen dollar via de verkoop van Play Magnus, maar slechts 2,4
-  miljoen dollar prijzengeld in zijn carrière. Echt salaris van professionele schakers en waarom de
-  besten ter wereld niet zo rijk zijn.
+title: "Hoeveel verdient een schaker en wat weten we over het vermogen van Carlsen?"
+excerpt: "Prijzengeld van toernooien is openbaar. Wat vertellen de uitslagen en de overname van Play Magnus Group over het inkomen van schakers?"
+seoTitle: "Magnus Carlsens vermogen: wat laten de openbare cijfers zien?"
+seoDescription: "Lees wat toernooiprijzen en de overname van Play Magnus Group zeggen over Carlsens inkomsten en welke gegevens ontbreken om zijn privévermogen te berekenen."
 frSlug: echecs-et-argent
 draft: false
 faq:
@@ -27,11 +21,7 @@ faq:
       klein is.
   - question: "Is Chess.com echt winstgevend?"
     answer: >-
-      Chess.com is een privébedrijf en publiceert zijn cijfers niet. Maar de overname van Play Magnus
-      voor 83 miljoen dollar en de acquisities van Chessable en andere platforms suggereren een
-      waardering van meerdere honderden miljoenen dollars. Het Premium-abonnement (ongeveer 15
-      euro/maand) op 100 miljoen leden, zelfs met een conversiepercentage van 5%, vertegenwoordigt
-      aanzienlijke inkomsten.
+      De overnameaankondiging beschrijft een transactie. Om winst te berekenen heb je ook inkomsten en kosten over hetzelfde boekjaar nodig.
   - question: "Kunnen schaken ooit deel uitmaken van de Olympische Spelen?"
     answer: >-
       De vraag wordt regelmatig gesteld. Het Internationaal Olympisch Comité erkende de FIDE in 1999
@@ -46,7 +36,7 @@ In 2023 speelden Ding Liren en Ian Nepomniachtchi het Wereldkampioenschap schake
 
 Datzelfde jaar verdeelde het Formule 1-wereldkampioenschap ongeveer 1,2 miljard dollar onder de teams. Het herenwereldkampioenschap tennis (ATP Finals) bood in totaal 15 miljoen dollar. De winnaar van de Super Bowl kreeg persoonlijk een premie van 150.000 dollar, maar de sterquarterback verdiende 50 miljoen per jaar.
 
-Magnus Carlsen, volgens vrijwel alle indicatoren de beste schaakspeler uit de geschiedenis, heeft over zijn hele toernooicarrière ongeveer 2,4 miljoen dollar aan prijzengeld opgestapeld. Niet per seizoen. Over zijn hele carrière.
+Hoe groot is het vermogen van Magnus Carlsen? Uit openbare prijzentabellen en het overnamebericht over Play Magnus Group valt geen betrouwbaar totaal af te leiden. Voor een vermogensberekening heb je naast inkomsten ook bezittingen en schulden op een bepaalde datum nodig.
 
 Dat is geen populariteitsprobleem: schaken telt wereldwijd 600 tot 800 miljoen spelers volgens schattingen. Het is een probleem van economische structuur. En die structuur is interessanter om aan te tonen dan de cijfers laten vermoeden. (Voor de sociologische context waarop dit probleem aansluit, met name de ondervertegenwoordiging van vrouwen in betaalde circuits, zie [schaken en vrouwen](/nl/blog/schaken-en-vrouwen/).)
 
@@ -89,7 +79,7 @@ De logische conclusie is dat voor vrijwel alle GM's **prijzengeld geen inkomen i
 
 Een woord van voorzichtigheid over online vermelde vermogens. Wanneer een site het "vermogen" van [Alireza Firouzja](https://www.esportsearnings.com/players/76174-firouzja2003-alireza-firouzja) aankondigt, moet je twee dingen onderscheiden: zijn verifieerbare toernooiwinsten (ongeveer 600.000 dollar cumulatief over zijn carrière volgens publieke databases) enerzijds, en zijn werkelijke vermogen anderzijds, dat afhangt van sponsors, contracten en privévermogens die door geen enkele publieke bron serieus zijn vast te stellen. De vermogenscijfers van schakers zijn bijna allemaal onverifieerbare schattingen; deze redenering houdt zich bewust aan wat gedocumenteerd is.
 
-Het geval van Magnus Carlsen vat alles samen: zelfs in 2025, zijn beste jaar qua winsten, overschreed hij geen 1,5 miljoen dollar aan toernooiwinsten, een fractie van het jaarsalaris van een tennisser uit de top 100. Zijn vermogen komt niet van het schaakbord maar van het bedrijf dat hij eromheen heeft gebouwd, zoals verderop blijkt.
+De jaarcijfers voor prijzengeld beschrijven één inkomstenbron. Kosten, contracten en inkomsten uit andere jaren vallen buiten dat overzicht.
 
 ### Vergelijking met andere competitieve spellen
 
@@ -158,11 +148,11 @@ Deze toernooien hebben schaken toegankelijker en spectaculairder gemaakt, de bli
 
 ## Vermogen van Magnus Carlsen: salaris, prijzengeld en echt vermogen
 
-**Het vermogen van Magnus Carlsen komt bijna niet uit het schaken zelf.** Over zijn hele toernooicarrière heeft hij ongeveer 2,4 miljoen dollar aan prijzengeld opgestapeld. Het grootste deel van zijn vermogen, geschat op tientallen miljoenen dollars, komt van **Play Magnus**: zijn bedrijf, verkocht aan Chess.com in 2022 voor 83 miljoen dollar. De rest komt van zijn sponsorcontracten, optredens en zijn activiteit als contentmaker, niet van zijn winsten aan het bord.
+**Welke bedragen zijn aan Carlsen persoonlijk toe te schrijven?** Een toernooiuitslag kan aantonen welke brutoprijs een speler kreeg. Voor een aandelentransactie moet je weten hoeveel aandelen iemand bezat, tegen welke voorwaarden hij verkocht en welke kosten daarop drukten. Zelfs een gedocumenteerde verkoopopbrengst zou maar één onderdeel van zijn financiële situatie beschrijven.
 
 Magnus Carlsen is de speler die het best door dit beperkte economische landschap is genavigeerd. Zijn geval illustreert hoe een topspeler financiële veerkracht kan opbouwen voorbij toernooien.
 
-**Play Magnus AS**, zijn bedrijf opgericht in 2013, ontwikkelde spel- en trainingsapps die in 2022 door Chess.com werden overgenomen voor 83 miljoen dollar. Dat cijfer, niet zijn toernooiwinsten, maakt van hem een financieel comfortabele speler.
+[Chess.com bevestigde de overname van Play Magnus Group in 2022](https://www.chess.com/news/view/chesscom-acquires-pmg). De overname betrof de ondernemingsgroep met haar activiteiten en aandeelhouders. De groepsprijs aan één persoon toeschrijven zou de belangen van de overige aandeelhouders buiten beschouwing laten.
 
 **Chessable**, een leerplatform overgenomen door Chess.com, heeft meerdere Grootmeesters in staat gesteld hun pedagogische expertise op grote schaal te gelde te maken. De cursussen van sommige GM's op Chessable genereren aanzienlijke passieve inkomsten.
 
