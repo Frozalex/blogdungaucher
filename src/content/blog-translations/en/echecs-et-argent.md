@@ -9,10 +9,8 @@ title: "Chess and Money: Players' Prizes, Income and Wealth"
 excerpt: >-
   Tournament prizes, net income, business value and personal wealth tell different stories. A reading of 2025
   winnings and the limits of public information about chess economics.
-seoTitle: "Chess Money: 2025 Prizes and Carlsen's Wealth"
-seoDescription: >-
-  Tournament prizes in 2025, Grandmasters' income and the Play Magnus acquisition: dated sources to distinguish
-  prizes, salaries, net income and private wealth without invented estimates.
+seoTitle: "How Much Does Magnus Carlsen Make? Chess Earnings Explained"
+seoDescription: "See what the 2025 tournament prize figures cover, how professional players earn outside competition and why a company sale cannot establish personal net worth."
 faq:
   - question: How can a Grandmaster make a living?
     answer: >-
