@@ -108,6 +108,8 @@ Dit is het centrale geval, beschreven in de inleiding. Een verrassende zet krijg
 
 De kost is niet theoretisch: ze wordt betaald in **verdeling van de denktijd**. Je wijst zes minuten of veertig seconden toe op basis van een getal, niet op basis van de stelling.
 
+Probeer dit eens [na een verloren partij](/nl/blog/omgaan-met-verlies-schaken/). Dek de naam van de winnaar en de uitslag af en zoek een antwoord op de zet die de meeste indruk op je maakte. Welke variant laat zien hoe sterk die zet werkelijk was?
+
 ### De voorbereiding
 
 De halo werkt al voor de partij. Tegenover een veel hoger geklasseerde speler passen veel spelers hun openingskeuze aan, kiezen ze een solidere lijn, proberen ze te "overleven". Tegenover een lager geklasseerde speler nemen ze risico's die ze anders niet zouden nemen.
