@@ -18,10 +18,8 @@ tags:
   - économie des échecs
   - chess.com
   - professionnalisme
-seoTitle: "Argent aux échecs : gains 2025 et fortune de Carlsen"
-seoDescription: >-
-  Gains de tournoi 2025, revenus des Grands Maîtres et acquisition de Play Magnus : des sources datées pour distinguer
-  prix, salaire, revenu net et fortune privée, sans estimation inventée.
+seoTitle: "Fortune de Magnus Carlsen : que sait-on de ses gains aux échecs ?"
+seoDescription: "Gains en tournoi en 2025, contrats et vente de Play Magnus Group : quels chiffres sont publics, et pourquoi ne suffisent-ils pas à calculer sa fortune ?"
 ogImage: /images/og/echecs-et-argent-og.webp
 heroImage:
   src: /images/blog/echecs-et-argent-hero.webp
@@ -48,7 +46,7 @@ faq:
       questions distinctes. Aucun revenu supplémentaire ne devrait être budgété sur une hypothèse d'intégration future.
 ---
 
-En 2025, les gains en tournoi recensés par Chess.com pour Magnus Carlsen dépassent **1,45 million de dollars**. C’est un montant important. Pourtant, il ne dit ni combien un Grand Maître peut espérer gagner, ni combien Carlsen conserve après ses frais, ni quelle est sa fortune.
+**La fortune personnelle de Magnus Carlsen ne se déduit pas des chiffres publics réunis ici.** En 2025, Chess.com a recensé plus de 1,45 million de dollars de prix à son nom dans les tournois suivis. Ce montant brut porte sur une année. Pour connaître son patrimoine à une date donnée, il faudrait aussi connaître ses biens, ses participations et ses dettes.
 
 L’économie des échecs devient plus lisible dès que l’on sépare quatre choses : **la dotation d’un événement, les prix remportés par un joueur, son revenu net et son patrimoine**. Mélanger ces catégories produit des comparaisons spectaculaires, mais trompeuses.
 

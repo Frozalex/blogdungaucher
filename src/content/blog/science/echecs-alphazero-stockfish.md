@@ -36,9 +36,8 @@ keyTakeaways:
     Dans la version publiée en 2018, AlphaZero a battu Stockfish depuis chacune des 12 ouvertures humaines les plus
     jouées, et il avait lui-même redécouvert ces ouvertures pendant son auto-apprentissage, sans jamais voir une partie
     humaine.
-seoTitle: "AlphaZero contre Stockfish : la révolution de l'IA aux échecs"
-seoDescription: >-
-  AlphaZero vs Stockfish 2017 : apprentissage par renforcement, réseau de neurones, style de jeu révolutionnaire. Comment l'IA a changé la compréhension des échecs.
+seoTitle: "AlphaZero de DeepMind : quels jeux maîtrise-t-il et comment joue-t-il aux échecs ?"
+seoDescription: "Échecs, shogi et go : comment AlphaZero apprend en jouant contre lui-même. Suis l’ouverture d’une partie publiée contre Stockfish et examine le choix au 13e coup."
 ogImage: /images/og/echecs-alphazero-stockfish-og.webp
 heroImage:
   src: /images/blog/echecs-alphazero-stockfish-hero.webp
@@ -74,6 +73,8 @@ faq:
       exigences de la version choisie ; cela ne garantit pas qu’il soit plus pédagogique pour chaque position.
 
 ---
+
+AlphaZero est le programme que DeepMind a entraîné séparément aux échecs, au shogi et au go avec la même méthode d’apprentissage par le jeu contre soi-même. Aux échecs, comment voir ce que ce travail produit sur l’échiquier ? Dans la partie commentée plus bas, suis la tour blanche jusqu’en g1 au 13e coup et examine l’activité des pièces blanches. [Présentation et parties de DeepMind](https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/).
 
 La comparaison entre AlphaZero et Stockfish permet d'examiner différentes manières d'associer recherche, évaluation et apprentissage dans un programme d'échecs. L'intérêt ne se réduit pas au résultat d'un match : il porte aussi sur les méthodes employées et les conditions de la comparaison.
 

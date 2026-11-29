@@ -2,8 +2,8 @@
 heroImageAlt: A stone step blending into a continuous ramp that flattens the ground.
 title: "Chess and Disability: Practical Adaptations for Participation"
 excerpt: "Tactile boards, assistance, accessible communication and venue access: adaptations that support play, their conditions and the barriers to check with each person."
-seoTitle: "Chess and Disability: Rules, Equipment and Accessibility"
-seoDescription: "Tactile boards, assistants, IBCA, IPCA and ICCD: understand chess adaptations without promising universal access or therapeutic effects."
+seoTitle: "How to Play Chess with a Disability: Boards, Clocks and Support"
+seoDescription: "Find practical options for reading the position, moving pieces and receiving tournament announcements. See which arrangements to discuss with the organiser before play."
 enSlug: "chess-and-disability"
 draft: false
 faq:
@@ -18,6 +18,8 @@ faq:
   - question: "Is chess a form of rehabilitation?"
     answer: "Using chess as recreation or education does not establish clinical improvement or transfer to everyday life. A programme claiming rehabilitation effects needs an appropriate evaluation; it does not replace necessary support."
 ---
+
+Start with the part of a game you want to make accessible. To read a position by touch, go to the tactile-board section. For help physically making a move you have chosen, see the section on motor disabilities. For a start signal or an arbiter’s announcement you might miss, see the section on deafness. Before a tournament, describe that specific task to the organiser so you can try the arrangement together.
 
 Making a game accessible may require another board, help moving pieces, a written announcement or a table someone can reach. These are participation arrangements to prepare with the player. Saying that “the board erases disability” can obscure that work.
 

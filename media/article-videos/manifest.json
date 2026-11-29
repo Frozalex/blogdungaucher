@@ -291,7 +291,7 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/science/echecs-alphazero-stockfish.md",
-      "sourceSha256": "d65ae6f93c3f10348fa050ee01102e9e962ed949d0e4f9b8a422a99c430a6571",
+      "sourceSha256": "38d00fa443fe511893d95cc9a348a4fe7ee6b1f6702c68b89ac6e7cd48696400",
       "summarySha256": "b110e6cf088b3dc435a0e5bc080c95171a4ddc23108973c048e9c0832ac54e83",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
@@ -529,7 +529,7 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/societe/echecs-et-argent.md",
-      "sourceSha256": "fcf269e308338bd01d69f6abe8764298ad4c4ec879e72b6f36ed6f8bbe3dd80d",
+      "sourceSha256": "769cf9560176b58f5576f388e6789d8ec8457078ae8ced1fed3476b76ba5d70b",
       "summarySha256": "453d98ac091ff906cbd3e1e13521607460b98c6a379767affb830d98b1775b53",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
@@ -3300,7 +3300,7 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/science/minimax-aux-echecs.md",
-      "sourceSha256": "08bf6642b5dfb2680c9da12001b1b85e086865af3a35782d6ca2a9966d1f23d5",
+      "sourceSha256": "e18a8aa90a9709bfca2f2759ee71c6eebd963bbcca4d69e6da817d86902cfc23",
       "summarySha256": "49c4a4dd251bda7b65c90d717ee65d21b39f489ce334c22468b0a247257053f7",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {

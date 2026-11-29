@@ -4,18 +4,14 @@ excerpt: >-
   Het aantal mogelijke schaakpartijen overstijgt het aantal atomen in het waarneembare heelal. De algoritmische
   complexiteit van schaken begrijpen betekent begrijpen waarom Deep Blue in 1997 een prestatie was, en waarom
   AlphaZero in 2017 een revolutie van een geheel andere aard was.
-seoTitle: "Algoritmische complexiteit van schaken: waarom AI 50 jaar nodig had"
-seoDescription: "Getal van Shannon, alpha-beta snoei, Deep Blue, AlphaZero: de algoritmische complexiteit van schaken uitgelegd, en waarom het zo moeilijk was de mens te verslaan."
+seoTitle: "Hoeveel schaakposities zijn er? Shannons schatting uitgelegd"
+seoDescription: "Waarom één schaakstelling via verschillende zettenreeksen kan ontstaan. Lees wat Shannon telde en wat de grootte van de zoekboom betekent voor schaakcomputers."
 frSlug: echecs-et-complexite-algorithmique
 draft: false
 faq:
   - question: "Wat is het 'getal van Shannon'?"
     answer: >-
-      Het is een schatting van het aantal legale schaakposities, voorgesteld door Claude Shannon in 1950. Hij
-      schatte het op circa 10^43. Later werk verfijnde dit tot tussen 10^44 en 10^47. Ter referentie: het
-      waarneembare heelal bevat ongeveer 10^80 atomen, en één seconde telt 10^43 femtoseconden. Het getal van
-      Shannon illustreert waarom een uitputtende zoektocht door alle posities fysiek onmogelijk is, zelfs met
-      oneindig snelle computers.
+      Het getal van Shannon verwijst naar een ruwe schatting van het aantal mogelijke zettenreeksen, van de orde van 10^120. Verschillende reeksen kunnen dezelfde stelling bereiken.
   - question: "Hoe versloeg Deep Blue Kasparov als het niet alles kon berekenen?"
     answer: >-
       Via twee gecombineerde technieken. De <strong>alpha-beta snoei</strong> snoeit intelligent de zoekboom:
@@ -49,7 +45,7 @@ faq:
 
 In 1950 publiceerde Claude Shannon (de grondlegger van de informatietheorie) een artikel getiteld "Programming a Computer for Playing Chess." Hij had de programma's nog niet geschreven. Hij berekende of het überhaupt *mogelijk* was.
 
-Zijn conclusie: het aantal legale schaakposities bedraagt ongeveer 10^43. Het aantal mogelijke afzonderlijke partijen is nog groter. Een uitputtende zoektocht door de volledige spelenboom zou de capaciteiten van elke fysiek realiseerbare computer te boven gaan: niet door gebrek aan snelheid, maar omdat de benodigde tijd de leeftijd van het heelal zou overstijgen.
+Hoeveel schaakposities zijn er? Shannon kwam in 1950 met een grove combinatorische schatting van ongeveer 10^43 voor de stellingen. Zijn veel bekendere orde van grootte van 10^120 betreft mogelijke spelverlopen. Neem 1.Pf3 Pf6 2.Pc3 Pc6 en 1.Pc3 Pc6 2.Pf3 Pf6. Na beide reeksen staan precies dezelfde stukken op dezelfde velden en is wit aan zet. Wie de zettenreeksen telt, komt hier op twee uit. Wie de eindstellingen telt, op één. [Shannons oorspronkelijke artikel](https://d1yx3ys82bpsa0.cloudfront.net/chess/programming-a-computer-for-playing-chess.shannon.062303002.pdf).
 
 Er moest dus iets anders worden gevonden.
 
@@ -74,7 +70,7 @@ Stel u de spelenboom van een schaakpartij voor. Aan de wortel, de beginpositie. 
 
 De gemiddelde vertakkingsfactor van een schaakpartij is ongeveer 35 (het aantal legale zetten in een typische positie). De gemiddelde lengte van een partij is ongeveer 40 zetten per speler. De volledige boom telt dus bij benadering 35^80 ≈ 10^123 knopen.
 
-Dit is het **aantal mogelijke afzonderlijke partijen**. Het overtreft verre het aantal atomen in het waarneembare heelal (10^80). Zelfs als elk atoom van het heelal een computer was die een miljard posities per seconde analyseerde sinds de Oerknal, zou slechts een infinitesimaal klein deel van deze ruimte zijn verkend.
+Deze berekening schat het aantal paden in een vereenvoudigd model met een vaste vertakkingsfactor en diepte. In een echte partij wisselt het aantal legale zetten na elke beslissing en kan de partij eerder eindigen.
 
 Deze combinatorische explosie verklaart waarom de eerste schaakprogramma's, in de jaren 1950 tot 1970, zo zwak waren ondanks steeds krachtigere computers. Brute kracht alleen kon niet werken. Er waren heuristieken nodig: intelligente snelkoppelingen die de garantie van optimaliteit opofferen voor praktische uitvoerbaarheid.
 
@@ -207,7 +203,7 @@ De algoritmische complexiteit van schaken, ooit gezien als een barrière die ove
 
 ## Kernpunten
 
-- Het aantal legale schaakposities wordt geschat op **10^44 tot 10^47** (getal van Shannon). Het waarneembare heelal bevat ongeveer 10^80 atomen
+- Shannons schattingen beantwoorden twee verschillende vragen: hoeveel stellingen kun je onderscheiden en hoeveel zettenreeksen kun je spelen?
 - **Deep Blue** versloeg Kasparov in 1997 door versterkte brute kracht: 200 miljoen posities per seconde + alpha-beta snoeiheuristieken
 - **AlphaZero** (2017) ontving alleen de regels en speelde 44 miljoen partijen tegen zichzelf in 9 uur, waarbij het concepten ontwikkelde die theoretici niet kenden
 - Schaakcomplexiteit is **EXPTIME-volledig** in de gegeneraliseerde versie (n×n bord): geen polynomiaal algoritme kan schaken in het algemeen oplossen

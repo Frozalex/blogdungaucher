@@ -19,8 +19,8 @@ tags:
   - Elo
   - suite récurrente
   - convergence
-seoTitle: "Grand Oral Maths : Elo, probabilités et limites du modèle"
-seoDescription: "Loi binomiale, score attendu Elo et suites récurrentes : refais les calculs, précise les hypothèses et explique les limites du modèle au Grand Oral Maths."
+seoTitle: "Sujet de Grand Oral maths : probabilités, classement Elo et échecs"
+seoDescription: "Un sujet rédigé avec un calcul à présenter au tableau, un match de dix parties et une fiche PDF pour expliquer les limites du modèle Elo."
 ogImage: /images/og/sujet-grand-oral-maths-elo-probabilites-watermarked-og.webp
 heroImage:
   src: /images/blog/sujet-grand-oral-maths-elo-probabilites-watermarked-hero.webp
@@ -33,6 +33,10 @@ heroImage:
 ---
 
 Dans quelle mesure les probabilités permettent-elles de modéliser la performance aux échecs ? Tu peux partir d'un match fictif, puis montrer pourquoi le classement Elo demande un modèle différent. Cela aide aussi à préciser [ce que le classement dit des résultats d’un joueur](/fr/blog/echecs-estime-de-soi-elo/). Cette distinction évite de confondre probabilité de victoire et score attendu.
+
+**Au tableau**, écris trois issues possibles pour une partie fictive : 10 % de victoires, 30 % de nulles et 60 % de défaites. Sur cent parties suivant ce modèle, les victoires apporteraient en moyenne dix points et les nulles quinze. Le score attendu est donc de 0,25 point par partie. Demande ensuite ce qui changerait avec 25 % de victoires et 75 % de défaites : le score attendu serait encore de 0,25, alors que les victoires seraient deux fois et demie plus fréquentes. Ce calcul explique pourquoi une prévision de score Elo laisse ouverte la question « Quelles sont mes chances de gagner ? ».
+
+[Télécharger la fiche de révision sur les probabilités et le classement Elo (PDF)](/pdfs/sujet-grand-oral-maths-elo-probabilites.pdf)
 
 ## Un modèle binomial volontairement simplifié
 
