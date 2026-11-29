@@ -126,7 +126,7 @@ Datzelfde jaar breiden ze, in *Current Directions in Psychological Science*, de 
 
 Dat is de typische signatuur van een effect dat niet bestaat. Wanneer een fenomeen reëel is, maakt een betere meting het scherper. Wanneer het verdwijnt naarmate je beter kijkt, keek je verkeerd.
 
-Ons artikel over [worden schakers slimmer](/fr/blog/les-echecs-rendent-ils-plus-intelligent/) behandelt dit dossier uitgebreider vanuit de kant van schoolresultaten. Hier is het punt beperkter en scherper: **het neuroplastische argument overleeft de gedragstest niet**. Het maakt niet uit wat beeldvorming toont als het beloofde voordeel niet meetbaar is in de feiten.
+Ons artikel over [worden schakers slimmer](/nl/blog/maken-schaken-echt-slimmer/) behandelt dit dossier uitgebreider vanuit de kant van schoolresultaten. Hier is het punt beperkter en scherper: **het neuroplastische argument overleeft de gedragstest niet**. Het maakt niet uit wat beeldvorming toont als het beloofde voordeel niet meetbaar is in de feiten.
 
 ## Wat waar blijft
 

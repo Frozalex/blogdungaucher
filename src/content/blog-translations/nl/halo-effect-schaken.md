@@ -128,7 +128,7 @@ Er bestaat ook een versie die je direct aangaat: die welke van toepassing is op 
 
 Je staat in werkelijkheid iets beter. Maar het ratingverschil produceert een ongunstige globale indruk, en die indruk besmet je evaluatie. Je zoekt naar wat er mis is met je stelling in plaats van te zoeken hoe je hem kunt uitbuiten. Je objectieve oordeel wordt herschreven door een getal.
 
-Dit mechanisme lijkt op wat beschreven wordt in ons artikel over het [placebo-effect bij schaken](https://blogdungaucher.com/fr/blog/effet-placebo-aux-echecs/), in het hoofdstuk over het nocebo-effect: de negatieve verwachting, die bijt echt.
+Dit mechanisme lijkt op wat beschreven wordt in ons artikel over het [placebo-effect bij schaken](/nl/blog/placebo-effect-schaken/), in het hoofdstuk over het nocebo-effect: de negatieve verwachting, die bijt echt.
 
 ### De halo in de club en het team
 
