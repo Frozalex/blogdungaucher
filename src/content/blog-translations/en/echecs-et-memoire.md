@@ -2,8 +2,8 @@
 heroImageAlt: Chess pieces grouped in the open drawers of a blue cabinet on cream paper.
 title: "Chess and Memory: Working Memory, Chunks and Learning"
 excerpt: "Working memory, chunks and long-term knowledge help explain chess expertise. What the models show, how to check what you learn and why general transfer remains uncertain."
-seoTitle: "Chess and Memory: Working Memory, Chunks and Learning"
-seoDescription: "Memory and chess expertise: chunks, templates, working memory and learning suggestions. What these models explain and the limits of broader transfer."
+seoTitle: "Chess and Memory: The Chase and Simon Chess Experiment"
+seoDescription: "How did a master and less experienced players reconstruct a chessboard after five seconds? Explore the recall experiment, chess chunks and a way to test your own recall."
 enSlug: "chess-and-memory"
 faq:
   - question: "Does chess improve memory in general?"
@@ -18,9 +18,9 @@ faq:
 
 Sometimes you recognise a position before you can explain what it contains. A pawn structure or piece arrangement reminds you of a plan. This familiarity is a useful starting point for understanding memory and chess expertise.
 
-## Specialised memory
+## How did Chase and Simon test chess memory?
 
-Chase and Simon (1973) study how players of different strengths perceive and reconstruct positions. Their work highlights organising information into meaningful groupings, or “chunks”.
+William Chase and Herbert Simon gave three players of different strengths two reconstruction tasks. In one, the original board stayed in view while the player copied it. In the other, the player saw a position for five seconds and then rebuilt it from memory. In the copying task, the researchers tracked when a player looked back at the board. In the recall task, they examined pauses between placements. Pieces placed together between pauses gave them a way to investigate which relationships a player might have perceived as a unit, or “chunk”. With three participants, the observations are best read as evidence about a possible mechanism. [Read the original experiment](https://gwern.net/doc/psychology/chess/1973-chase.pdf).
 
 The finding should not become a law that every grandmaster replaces 28 pieces and every beginner four, or that experts lose precisely all advantage on random positions. Protocol, participants and position structure matter.
 
