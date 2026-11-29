@@ -60,6 +60,7 @@ services:
       LOW_INTERACTIVE: "false"
       ALLOWED_HOSTS: "https://blogdungaucher.com,https://www.blogdungaucher.com"
     labels:
+      - traefik.docker.network=n8n_default
       - traefik.enable=true
       - traefik.http.routers.remark42.rule=Host(`remark42.blogdungaucher.com`)
       - traefik.http.routers.remark42.entrypoints=web,websecure
