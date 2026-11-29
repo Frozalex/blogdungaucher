@@ -54,6 +54,8 @@ Devant une surprise, regarde d’abord les menaces et les réponses possibles. T
 
 Dans une analyse de partie célèbre, essaie de cacher les noms et le résultat. Choisis un coup, justifie-le, puis découvre le commentaire. Cet exercice peut révéler tes attentes ; il ne constitue pas à lui seul une mesure scientifique de ton effet de halo.
 
+Tu peux refaire l’exercice avec [une partie que tu as perdue](/fr/blog/echecs-et-l-echec/). Cache le nom du vainqueur et le score, puis cherche une réponse au coup qui t’avait le plus impressionné. Que vaut ce coup une fois la réputation de son auteur mise de côté ?
+
 ## Pourquoi trente parties ne suffisent pas à établir une cause
 
 Tu peux masquer les classements en ligne si l’interface le permet et si tu apprécies cette manière de jouer. Mais comparer ton score avant et après ce changement ne permet pas d’isoler un mécanisme psychologique.

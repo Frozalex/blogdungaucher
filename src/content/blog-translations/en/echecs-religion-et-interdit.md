@@ -82,7 +82,7 @@ From this point, chess becomes more acceptable in the Christian West. Money stak
 
 ## Islam: from suspicion to conditional tolerance
 
-In the Muslim world, the history is older and more nuanced. Chess, or *shatranj*, reaches the Islamic world from Sasanian Persia, where it is called *chatrang*, after the seventh-century conquests. It soon attracts Baghdad’s educated elites, and leading players, the *aliyat*, enjoy considerable reputations.
+In the Muslim world, the history is older and more nuanced. Chess, or *shatranj*, [reaches the Islamic world from Sasanian Persia](/en/blog/histoire-et-origines-des-echecs/), where it is called *chatrang*, after the seventh-century conquests. It soon attracts Baghdad’s educated elites, and leading players, the *aliyat*, enjoy considerable reputations.
 
 The game immediately raises a question of religious law. **Aniconism**, reluctance to depict living figures, also helps explain why shatranj pieces become abstract and geometric, a form that travels to Europe and influences piece design. Above all, jurists ask whether play is permissible.
 

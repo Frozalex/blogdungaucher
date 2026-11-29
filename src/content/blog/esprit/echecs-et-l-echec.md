@@ -76,6 +76,8 @@ Pour lire une défaite, sépare donc trois objets : le résultat réglementaire,
 
 Cette distinction permet d'éviter deux extrêmes : tout expliquer par la dernière gaffe, ou relativiser tellement la défaite qu'aucune erreur ne mérite d'être travaillée. Une analyse honnête reconnaît à la fois ce qui a fonctionné et ce qui doit changer.
 
+Si tu as écarté une défense en te disant « un joueur aussi fort a forcément vu la suite », rejoue-la sur l’échiquier. [L’effet de halo](/fr/blog/effet-de-halo-aux-echecs/) aide à comprendre pourquoi le nom de l’adversaire a pu te convaincre avant même que tu aies vérifié sa menace.
+
 ## Une grille d'après-partie qui ne devient pas un procès
 
 Choisis un moment où la décision t'intéresse encore. Écris d'abord la position et les candidats que tu crois avoir examinés, puis la question technique : quelle défense existait, quelle finale résultait de l'échange, quel contre-jeu était disponible ? L'émotion peut être notée séparément : colère, fatigue perçue, inquiétude, ou souvenir trop vague.

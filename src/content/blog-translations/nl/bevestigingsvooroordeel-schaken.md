@@ -87,6 +87,8 @@ Twee mechanismen maken dit bijzonder hardnekkig bij het schaken.
 
 **De schoonheid.** Een combinatie is esthetisch bevredigend. Het genoegen dat ze verschaft, is een beloning die je ontvangt **voordat** je weet of ze werkt, en die beloning vertekent het daaropvolgende onderzoek. Lelijke ideeën worden eerlijker onderzocht dan mooie.
 
+Zou je even grondig naar een weerlegging zoeken als een grootmeester het offer had voorgesteld? Dat je de zet op voorhand vertrouwt vanwege de naam van de speler, is een voorbeeld van [het halo-effect bij schaken](/nl/blog/halo-effect-schaken/). Bevestigingsvooroordeel speelt mee wanneer je vervolgens alleen varianten bekijkt waarin het offer werkt.
+
 ## Het resultaat dat alles verandert
 
 Hier komt nu het punt dat dit artikel alleen al rechtvaardigt, en het komt uit een onderzoek dat direct is uitgevoerd op schakers.

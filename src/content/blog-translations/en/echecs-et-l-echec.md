@@ -49,6 +49,8 @@ In a team match a player finds a saving exchange sacrifice, reaches a defensible
 
 Try the complementary test after a win. If a missed defence would have refuted your attack, mark it with the same care you would give it after a loss. This makes the notebook more trustworthy. A player whose wins contain only exclamation marks and whose losses contain only questions is letting the result edit the evidence. Compare one critical position from each game before telling yourself that you play well only on the days you score.
 
+Did you dismiss a defence because you assumed a higher-rated opponent must have seen it? That is a good place to look for the [halo effect](/en/blog/halo-effect-in-chess/). Put the defence back on the board and see what your opponent actually had in reply.
+
 ## Help someone else find a useful question
 
 Suppose a child leaves the playing hall and says, “I always lose against older players.” A parent can acknowledge that this game mattered without agreeing with the explanation. “Do you want to show me the move you found difficult, or would you rather get some lunch first?” gives the child a real choice. If they want to show the board, ask which move they expected. If they choose lunch, there is no need to make eating conditional on listening to an improvised lesson about perseverance.

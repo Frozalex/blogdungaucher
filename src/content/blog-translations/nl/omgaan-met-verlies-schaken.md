@@ -140,6 +140,8 @@ Het verschil is subtiel maar meetbaar in de resultaten op lange termijn. Een spe
 
 **4. Formuleer een overdraagbare conclusie.** Iets wat je op de volgende partij kunt toepassen.
 
+Heb je een verdediging verworpen omdat je dacht dat een tegenstander met zo’n hoge rating het antwoord wel moest kennen? Dat is een moment om op [het halo-effect](/nl/blog/halo-effect-schaken/) te letten. Zet de stelling opnieuw op en probeer dat antwoord zelf te vinden.
+
 ## Overdracht naar het echte leven: wees voorzichtig met beloften
 
 "Schaken leert je omgaan met falen in het echte leven." Deze bewering circuleert veel. Ze verdient een nauwkeuriger onderzoek dan ze doorgaans krijgt.

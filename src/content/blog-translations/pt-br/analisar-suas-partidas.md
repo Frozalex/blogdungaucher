@@ -45,7 +45,7 @@ faq:
       pergunta 'qual era o lance certo ?'
 ---
 
-Você acabou de perder uma partida. Seu adversário jogou algo inesperado no lance 15, você entrou em pânico, e a posição deteriorou-se rapidamente. Você abre uma nova partida.
+[Você acabou de perder uma partida](/pt-br/blog/xadrez-e-o-fracasso/). Seu adversário jogou algo inesperado no lance 15, você entrou em pânico, e a posição deteriorou-se rapidamente. Você abre uma nova partida.
 
 É a decisão mais comum, e a menos produtiva.
 

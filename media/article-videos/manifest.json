@@ -10,8 +10,8 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/esprit/analyser-ses-parties.md",
-      "sourceSha256": "d0b7be4563eee9ec32dd189bf876a4d926b880044e420194cedd6dea56b74e3c",
-      "summarySha256": "18eb03ba8c6a62ab84f4abcdcc5493d1731497f2dd2591035bc3b29e18618fa4",
+      "sourceSha256": "d7499ea3c091f16b1cca9d575ff8fe7c7641414122822ceb5ed61223d2cc7c77",
+      "summarySha256": "fe910fe2faeeedb69e9c1e832ce890bb36e0215befe402eb823a6ea906120245",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
         "regular": "6038a160b491e121c1f12c7bccb4a9c8730296e3adc1086a059404ed84b7451c",
@@ -28,8 +28,8 @@
       "codec": "h264",
       "sha256": "d489ab16f1bf262264cd6cf824386a8e6021e29230f943e599f3179871c1dfbc",
       "posterSha256": "12f55d28fc69e5768f1a77f55e1cd13d4255ab84390f37786cdd6279ec17d47c",
-      "htmlSha256": "ed2f61f418cbd39e4733462ffccf6506659316731de414ac8c9de14356d4d74c",
-      "renderSignature": "d24b495708dcb75f9c1fce90e26a36ca0439df2258add3ab720d5bc2730021b8",
+      "htmlSha256": "ae1a0a355fcafc0faeb6414babaaf0b1c6400a2be71f063d44a8adbeaa7ba6a6",
+      "renderSignature": "6f9e07f30c64c5ce9c66e7279f14911dffcce5d3eae7f3d16b3540e1695e8aaf",
       "hero": {
         "src": "/images/blog/analyser-ses-parties-hero.webp",
         "sha256": "70990d6de7a8d98d26073adc214b7b03f7dbb4e075ab3d0a7740be82135dfd57",
@@ -151,6 +151,49 @@
           "renderSignature": {
             "before": "ded9a51765d9eda95853019834a30942665db12f352ad8c416064d67b31de781",
             "after": "d24b495708dcb75f9c1fce90e26a36ca0439df2258add3ab720d5bc2730021b8"
+          },
+          "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
+          "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
+          "studioSha256": "c9fda8c5e172f01495a8fe64edaeb1635d5cb7514bff15ca0c22ab85b4072be0",
+          "preservedMedia": {
+            "videoSha256": "d489ab16f1bf262264cd6cf824386a8e6021e29230f943e599f3179871c1dfbc",
+            "posterSha256": "12f55d28fc69e5768f1a77f55e1cd13d4255ab84390f37786cdd6279ec17d47c",
+            "renderedAt": "2026-10-29T20:50:55.271Z"
+          },
+          "visualValidation": "No new frame or sound review performed by this tool.",
+          "binaryValidation": "Binary bytes unchanged by this tool; existing verify.mjs remains required."
+        },
+        {
+          "kind": "editorial-metadata-only",
+          "reconciledAt": "2026-11-29T20:15:36.844Z",
+          "report": {
+            "path": "docs/audits-editoriaux/video-analyser-ses-parties-2026-11-29.md",
+            "sha256": "c95e0575b536372356b04c6ba33da69912ae811eaee1cf69d588d5524cd4ba6d"
+          },
+          "source": {
+            "path": "src/content/blog/esprit/analyser-ses-parties.md",
+            "before": "d0b7be4563eee9ec32dd189bf876a4d926b880044e420194cedd6dea56b74e3c",
+            "after": "d7499ea3c091f16b1cca9d575ff8fe7c7641414122822ceb5ed61223d2cc7c77"
+          },
+          "summary": {
+            "before": "18eb03ba8c6a62ab84f4abcdcc5493d1731497f2dd2591035bc3b29e18618fa4",
+            "after": "fe910fe2faeeedb69e9c1e832ce890bb36e0215befe402eb823a6ea906120245"
+          },
+          "title": {
+            "before": "Analyser ses parties d'échecs : le guide pratique pour progresser vraiment",
+            "after": "Analyser ses parties d'échecs : le guide pratique pour progresser vraiment"
+          },
+          "visualInputs": {
+            "before": "a8767af343d46de059328b7094597f7e67cadf17728eeafaef6d180f66a9a783",
+            "after": "a8767af343d46de059328b7094597f7e67cadf17728eeafaef6d180f66a9a783"
+          },
+          "html": {
+            "before": "ed2f61f418cbd39e4733462ffccf6506659316731de414ac8c9de14356d4d74c",
+            "after": "ae1a0a355fcafc0faeb6414babaaf0b1c6400a2be71f063d44a8adbeaa7ba6a6"
+          },
+          "renderSignature": {
+            "before": "d24b495708dcb75f9c1fce90e26a36ca0439df2258add3ab720d5bc2730021b8",
+            "after": "6f9e07f30c64c5ce9c66e7279f14911dffcce5d3eae7f3d16b3540e1695e8aaf"
           },
           "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
           "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",

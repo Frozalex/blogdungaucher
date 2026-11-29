@@ -142,6 +142,8 @@ A prática que melhor concretiza essa distinção não é uma atitude mental. É
 
 Esse protocolo transforma a derrota de um evento emocional em uma ferramenta pedagógica. É o que fazem os jogadores que progridem, frequentemente intuitivamente. Explicitado, torna-se ensinável.
 
+Ao rever a partida, procure uma defesa que você descartou porque achou que alguém com aquele rating já tinha visto tudo. O [efeito halo](/pt-br/blog/efeito-halo-no-xadrez/) ajuda a explicar essa impressão. Recoloque a posição no tabuleiro e tente encontrar a resposta que você atribuiu ao adversário.
+
 ## A transferência para a vida real: atenção às promessas
 
 "O xadrez ensina a gerir o fracasso na vida real." Essa afirmação circula muito. Ela merece ser examinada com mais rigor do que habitualmente.

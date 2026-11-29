@@ -97,7 +97,7 @@ The same year, their *Current Directions in Psychological Science* review broade
 
 A nonsignificant difference does not prove absolute absence of an effect. It still does not justify promising the advertised benefit.
 
-The article on [whether chess makes you more intelligent (French)](/fr/blog/les-echecs-rendent-ils-plus-intelligent/) develops the school-performance discussion. The narrower point here is that **imaging does not replace a behavioural test of the promised benefit**.
+The article on [whether chess makes you more intelligent](/en/blog/les-echecs-rendent-ils-plus-intelligent/) develops the school-performance discussion. The narrower point here is that **imaging does not replace a behavioural test of the promised benefit**.
 
 ## What remains true
 

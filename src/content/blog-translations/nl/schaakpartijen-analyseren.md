@@ -50,7 +50,7 @@ faq:
       orakel aan wie je vraagt "wat was de goede zet?"
 ---
 
-Je hebt net een partij verloren. Je tegenstander speelde iets onverwachts bij zet 15, je raakte in paniek, en de stelling verslechterde snel. Je opent een nieuwe partij.
+[Je hebt net een partij verloren](/nl/blog/omgaan-met-verlies-schaken/). Je tegenstander speelde iets onverwachts bij zet 15, je raakte in paniek, en de stelling verslechterde snel. Je opent een nieuwe partij.
 
 Dat is de meest voorkomende beslissing, en de minst productieve.
 

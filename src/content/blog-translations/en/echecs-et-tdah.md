@@ -16,7 +16,7 @@ Chess can be an enjoyable leisure activity and a place to meet others for some p
 
 Attention-deficit/hyperactivity disorder is a developmental disorder that can involve inattention, hyperactivity and impulsivity. According to the [NIMH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know), diagnosis requires persistent symptoms that interfere with functioning in more than one setting, assessed through an appropriate evaluation.
 
-Being absorbed in a game therefore does not rule out ADHD. Conversely, fidgeting, playing quickly or overlooking a piece cannot diagnose it. A coach can describe observations; they do not replace a clinical assessment.
+[Being absorbed in a game](/en/blog/hyperfocus-attention-soutenue-aux-echecs/) therefore does not rule out ADHD. Conversely, fidgeting, playing quickly or overlooking a piece cannot diagnose it. A coach can describe observations; they do not replace a clinical assessment.
 
 Chess calls on working memory, planning and the ability to interrupt an action to examine a threat. But using a function during a game does not demonstrate lasting improvement or show that progress transfers to homework, employment or everyday life.
 

@@ -111,6 +111,8 @@ This is the central case, described at the top. A surprising move gets two oppos
 
 The cost isn't theoretical: it's paid in **allocation of thinking time**. You allocate six minutes or forty seconds according to a number, not according to the position.
 
+Try this when [reviewing a game you lost](/en/blog/learning-to-lose-at-chess/). Cover the winner’s name and the result, then look for a reply to the move that impressed you most. Can you still show what made it good?
+
 ### Preparation
 
 The halo acts before the game. Facing a much higher-rated player, many players change their opening choice, take a more solid line, try to "survive." Facing a lower-rated player, they take risks they wouldn't otherwise take.

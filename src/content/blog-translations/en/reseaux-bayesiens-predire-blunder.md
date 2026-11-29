@@ -69,7 +69,7 @@ This provides an empirical basis for investigating error prediction. It does not
 
 If you could estimate how complications change both players’ error risks, that information might affect a practical choice, including from a position judged slightly worse.
 
-The decision compares expected outcomes: a complicated line with greater error opportunities against a simpler line with different risks. “Objectively” here must be qualified when only a limited engine estimate is available.
+The decision [compares expected outcomes](/en/blog/decision-sous-incertitude-aux-echecs/): a complicated line with greater error opportunities against a simpler line with different risks. “Objectively” here must be qualified when only a limited engine estimate is available.
 
 A notation such as $P(\text{blunder}\mid\text{complication})\gt\text{threshold}$ can illustrate the idea, but a probability alone is insufficient. You also need the value of resulting outcomes and other possibilities. Tournament circumstances matter: needing a win differs from being content with a draw.
 

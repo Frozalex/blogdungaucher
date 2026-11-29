@@ -109,7 +109,7 @@
     "category": "esprit",
     "title": "Analyser ses parties d'échecs : le guide pratique pour progresser vraiment",
     "sourceFile": "src/content/blog/esprit/analyser-ses-parties.md",
-    "sourceSha256": "d0b7be4563eee9ec32dd189bf876a4d926b880044e420194cedd6dea56b74e3c",
+    "sourceSha256": "d7499ea3c091f16b1cca9d575ff8fe7c7641414122822ceb5ed61223d2cc7c77",
     "scenes": [
       {
         "role": "hook",
@@ -179,7 +179,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "18eb03ba8c6a62ab84f4abcdcc5493d1731497f2dd2591035bc3b29e18618fa4",
+    "summarySha256": "fe910fe2faeeedb69e9c1e832ce890bb36e0215befe402eb823a6ea906120245",
     "duration": 100.5,
     "wordCount": 173,
     "compositionSeed": 3312257269,
@@ -203,7 +203,7 @@
       "license": null
     },
     "html": "html/analyser-ses-parties.html",
-    "htmlSha256": "ed2f61f418cbd39e4733462ffccf6506659316731de414ac8c9de14356d4d74c",
+    "htmlSha256": "ae1a0a355fcafc0faeb6414babaaf0b1c6400a2be71f063d44a8adbeaa7ba6a6",
     "video": "video/analyser-ses-parties.mp4",
     "poster": "posters/analyser-ses-parties.jpg",
     "status": "animation-prepared",
