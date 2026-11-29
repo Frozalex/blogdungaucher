@@ -22,3 +22,11 @@ Les onze sections de développement qui revenaient deux fois sur la mémoire, le
 | Article | Ancienne source | Nouvelle source relue |
 |---|---|---|
 | `les-echecs-rendent-ils-plus-intelligent` | `b70bb8ec98f0ba98a08ef706092840c3793fd11ca71f92c7a30a43f055946d3e` | `6ba41063cf80650cf323ab8f70b05fb44a3d637c7e0294c6eafc5741cd9b1830` |
+
+### Intégration du lien interne du commit 89de2e69
+
+Le paragraphe sur l’expérience de Chase et Simon renvoie désormais à la section sur les relations entre pièces du dossier consacré à la mémoire. Le texte des six scènes, les intertitres de référence et leur ordre sont inchangés. La version néerlandaise est reprise à l’identique du commit parallèle pour préserver son renvoi à l’article sur le placebo.
+
+| Article | Source avant ajout du lien | Source après ajout du lien |
+|---|---|---|
+| `les-echecs-rendent-ils-plus-intelligent` | `6ba41063cf80650cf323ab8f70b05fb44a3d637c7e0294c6eafc5741cd9b1830` | `67a326ab7e023f50d02edb7560da41fe0987174ce9d73f5b741bc87252e9c0b2` |

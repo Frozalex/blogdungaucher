@@ -10189,7 +10189,7 @@
     "category": "science",
     "title": "Les échecs rendent-ils vraiment plus intelligent ? Ce que dit la science",
     "sourceFile": "src/content/blog/science/les-echecs-rendent-ils-plus-intelligent.md",
-    "sourceSha256": "6ba41063cf80650cf323ab8f70b05fb44a3d637c7e0294c6eafc5741cd9b1830",
+    "sourceSha256": "67a326ab7e023f50d02edb7560da41fe0987174ce9d73f5b741bc87252e9c0b2",
     "scenes": [
       {
         "role": "hook",
@@ -10259,7 +10259,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "6343116b0844212ce37e612d618f71ae49b849a338cb2e3cfe24499682ab3806",
+    "summarySha256": "b90c37a2a702a45871b53e9644949140bb4ec7ccc0ed007146cc33fdfeed3767",
     "duration": 104.99999999999999,
     "wordCount": 180,
     "compositionSeed": 1657014522,
@@ -10283,7 +10283,7 @@
       "license": null
     },
     "html": "html/les-echecs-rendent-ils-plus-intelligent.html",
-    "htmlSha256": "baf252d8fb80a78cb93d3b03ce879c0ce6e6a445c5f5cbc7c8ba4b2a87c4810e",
+    "htmlSha256": "7d6a93d533388657f537ba110c9880072bbd85397e2139cac2211e4a714051d5",
     "video": "video/les-echecs-rendent-ils-plus-intelligent.mp4",
     "poster": "posters/les-echecs-rendent-ils-plus-intelligent.jpg",
     "status": "animation-prepared",
