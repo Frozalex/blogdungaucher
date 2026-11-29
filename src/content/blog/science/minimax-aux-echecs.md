@@ -39,11 +39,13 @@ ogImage: /images/og/minimax-aux-echecs-og.webp
 
 Il y a quelque chose d'étrange dans le fait que la stratégie aux échecs, ce jeu millénaire d'intuition et d'art, puisse être réduite à un algorithme de quelques lignes. L'algorithme minimax fait exactement cela : il formalise le coeur du raisonnement stratégique dans un jeu à somme nulle en une récurrence mathématique élégante. Et ce n'est pas seulement l'âme des moteurs d'échecs modernes : c’est aussi une analogie utile pour organiser ton calcul, sans constituer une description démontrée de ton cerveau. (Pour le cadre théorique général dont minimax est l'algorithme central, voir [théorie des jeux aux échecs](/fr/blog/theorie-des-jeux-aux-echecs/) ; pour le théorème qui garantit l'existence d'une valeur à toute position, [le paradoxe de Zermelo](/fr/blog/paradoxe-de-zermelo/).)
 
-## Comment calculer la valeur minimax de deux coups ?
-
-Exemple fictif, avec des scores vus du côté des Blancs. Après le coup A, les deux réponses possibles des Noirs donnent +6 ou −2. Après le coup B, elles donnent +3 ou +1. Les Noirs choisissent le score le plus bas dans chaque branche, soit −2 pour A et +1 pour B. Les Blancs comparent ensuite ces deux valeurs et jouent B. Le meilleur score isolé, +6, dépendait d’une réponse que les Noirs pouvaient éviter.
+## L'intuition derrière minimax
 
 Imagine que tu joues les Blancs et que tu veux choisir le meilleur coup possible. Comment le définir ? Le meilleur coup est celui qui, en supposant que ton adversaire joue aussi parfaitement, te donne le meilleur résultat final.
+
+### Comment calculer la valeur minimax de deux coups ?
+
+Exemple fictif, avec des scores vus du côté des Blancs. Après le coup A, les deux réponses possibles des Noirs donnent +6 ou −2. Après le coup B, elles donnent +3 ou +1. Les Noirs choisissent le score le plus bas dans chaque branche, soit −2 pour A et +1 pour B. Les Blancs comparent ensuite ces deux valeurs et jouent B. Le meilleur score isolé, +6, dépendait d’une réponse que les Noirs pouvaient éviter.
 
 Cette définition récursive est l'essence de minimax. Blanc veut maximiser le résultat (du point de vue des Blancs). Noir veut minimiser le résultat (du point de vue des Blancs, ou symétriquement maximiser du sien). Les deux joueurs alternent, et à chaque niveau de l'arbre, c'est l'un ou l'autre qui joue.
 
