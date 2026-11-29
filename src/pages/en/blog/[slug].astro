@@ -5,6 +5,8 @@ import { render, getEntry, getCollection } from "astro:content";
 import "katex/dist/katex.min.css";
 import "../../../styles/editorial-articles.css";
 
+import { searchFragment } from "../../../utils/search-url";
+import ArticleAffiliateDisclosure from "../../../components/ArticleAffiliateDisclosure.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import TableOfContents from "../../../components/TableOfContents.astro";
 import ShareButtons from "../../../components/ShareButtons.astro";
@@ -281,7 +283,7 @@ const structuredData = [
           {/* rel="nofollow" : ces liens de tags pointent vers la recherche interne (noindex) —
               évite que Google découvre/crawle une URL ?q= par tag et par article. */}
           {displayTags.slice(0, 6).map((tag) => (
-            <a href={`/en/recherche/?q=${encodeURIComponent(tag)}`} class="article-tag" rel="nofollow">{tag}</a>
+            <a href={`/en/recherche/${searchFragment({ q: tag })}`} class="article-tag" rel="nofollow">{tag}</a>
           ))}
         </nav>
       </div>
@@ -327,13 +329,15 @@ const structuredData = [
           </div>
         )}
 
-        <div class="article-body fade-up" style="--motion-delay: 100ms;" data-pagefind-body>
-          {englishHtml ? (
-            <div class="md-chunk" set:html={englishHtml} />
-          ) : (
-            Content && <Content />
-          )}
-        </div>
+        <ArticleAffiliateDisclosure lang="en">
+          <div class="article-body fade-up" style="--motion-delay: 100ms;" data-pagefind-body>
+            {englishHtml ? (
+              <div class="md-chunk" set:html={englishHtml} />
+            ) : (
+              Content && <Content />
+            )}
+          </div>
+        </ArticleAffiliateDisclosure>
 
         {/* Pas de KeyTakeaways ici : le composant a un en-tête « L'essentiel » en
             dur et recevrait les puces FR de l'article source, alors que la

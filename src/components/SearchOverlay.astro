@@ -42,7 +42,7 @@ const searchPageHref = `/${lang}/recherche/`;
     <p id="searchOverlayState" class="search-overlay__state" data-search-state aria-live="polite">{c.start}</p>
     <ul id="searchOverlayResults" class="search-overlay__results" data-search-results role="list"></ul>
     <p class="search-overlay__state" data-search-partial aria-live="polite" hidden></p>
-    <a class="search-overlay__all" href={searchPageHref} data-search-all>{c.allLink} →</a>
+    <a class="search-overlay__all" href={searchPageHref} data-search-all data-astro-reload>{c.allLink} →</a>
   </div>
 </div>
 
