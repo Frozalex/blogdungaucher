@@ -112,6 +112,8 @@ Vejamos onde ele opera.
 
 O custo não é teórico: ele é pago em **distribuição do tempo de reflexão**. Você aloca seis minutos ou quarenta segundos conforme um número, não conforme a posição.
 
+Experimente fazer isso ao [rever uma partida que você perdeu](/pt-br/blog/xadrez-e-o-fracasso/). Cubra o nome de quem venceu e o resultado. Procure uma resposta ao lance que mais impressionou você. Que variante explica a força desse lance?
+
 ### A preparação
 
 O halo age antes da partida. Diante de um jogador com rating bem mais alto, muitos jogadores mudam a escolha de abertura, pegam uma linha mais sólida, tentam "sobreviver". Diante de um jogador com rating mais baixo, correm riscos que não correriam de outro jeito.
