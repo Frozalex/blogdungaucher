@@ -58,6 +58,8 @@ Tu n’as pas besoin d’inventer trois candidats lorsqu’un seul coup légal e
 
 Une idée esthétique peut attirer ton attention. Cela ne suffit pas à prouver qu’un plaisir anticipé a biaisé ton cerveau, ni que les idées « laides » sont examinées plus honnêtement.
 
+Si un maître te montre un sacrifice, essaie aussi de chercher la défense qui le ferait échouer. Chercher uniquement ce qui confirme ta première impression relève du biais de confirmation. Accorder d’emblée du crédit au sacrifice en raison du nom de son auteur illustre [l’effet de halo aux échecs](/fr/blog/effet-de-halo-aux-echecs/).
+
 ## Une bonne question peut encore être mal testée
 
 « Mon attaque sur f7 gagne-t-elle ? » est une question précise. Elle devient pourtant mal testée si tu examines seulement les coups adverses qui la laissent réussir. La qualité du raisonnement dépend aussi du choix des réponses auxquelles tu confrontes ton idée.

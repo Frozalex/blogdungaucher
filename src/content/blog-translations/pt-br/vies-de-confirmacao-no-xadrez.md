@@ -95,6 +95,8 @@ Dois mecanismos deixam a coisa especialmente teimosa no xadrez.
 
 **A beleza.** Uma combinação é esteticamente satisfatória. O prazer que ela dá é uma recompensa recebida **antes** de você saber se ela funciona, e essa recompensa contamina o exame que vem depois. As ideias feias são examinadas com mais honestidade que as bonitas.
 
+Você procuraria a defesa com o mesmo cuidado se soubesse que um grande mestre sugeriu o sacrifício? Dar crédito ao lance por causa de quem o propôs é um exemplo do [efeito halo no xadrez](/pt-br/blog/efeito-halo-no-xadrez/). O viés de confirmação entra quando você só calcula respostas que favorecem o sacrifício.
+
 ## O resultado que muda tudo
 
 Agora vem o ponto que sozinho justifica este artigo, e ele vem de um estudo feito diretamente com enxadristas.

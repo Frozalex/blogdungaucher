@@ -94,6 +94,8 @@ Two mechanisms make this especially stubborn in chess.
 
 **Beauty.** A combination is aesthetically satisfying. The pleasure it provides is a reward received **before** you know whether it works, and that reward skews the examination that follows. Ugly ideas get examined more honestly than beautiful ones.
 
+Would you look as hard for a defence if a grandmaster had suggested the sacrifice? The name on the scoresheet can shape your first impression of the move. That is the [halo effect in chess](/en/blog/halo-effect-in-chess/). Confirmation bias can then shape which replies you bother to calculate.
+
 ## The Result That Changes Everything
 
 Here's the point that justifies this article on its own, and it comes from a study run directly on chess players.
