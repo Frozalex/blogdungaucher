@@ -54,7 +54,7 @@ const nextPageHref =
     <section class="archive-tools" aria-labelledby="archive-tools-title">
       <h2 id="archive-tools-title" class="resource-kicker">{L.find}</h2>
       <div class="archive-toolbar"><div class="resource-filter" id="category-chips" role="group" aria-label={L.filters}><button class="is-active" type="button" data-filter-category="all" aria-pressed="true">{L.everything} <span>{allPosts.length}</span></button>{categories.map(slug => <button type="button" data-filter-category={slug} aria-pressed="false" style={`--c:${categoryMap[slug].accent}`}><i aria-hidden="true"></i>{t(lang,`categories.${slug}.label`)} <span>{counts[slug]}</span></button>)}</div>
-        <form class="archive-search" action={`/${lang}/recherche/`} method="get" role="search"><label class="resource-sr-only" for="blog-search">{L.searchLabel}</label><input class="resource-field" id="blog-search" type="search" name="q" placeholder={L.keyword} autocomplete="off" /><button class="resource-button" type="submit">{L.search}</button></form>
+        <form class="archive-search" action={`/${lang}/recherche/`} method="get" role="search"><label class="resource-sr-only" for="blog-search">{L.searchLabel}</label><input class="resource-field" id="blog-search" type="search" placeholder={L.keyword} autocomplete="off" /><button class="resource-button" type="submit">{L.search}</button></form>
       </div>
       <noscript><p class="archive-feedback">{categories.map(slug=><a href={`/${lang}/${slug}/`}>{t(lang,`categories.${slug}.label`)} → </a>)}</p></noscript>
       <p id="filter-error" class="archive-feedback" hidden role="status">{L.archiveError}</p>

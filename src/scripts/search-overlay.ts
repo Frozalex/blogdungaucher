@@ -1,4 +1,5 @@
 import {loadPagefind} from '../utils/pagefind-client';
+import {searchFragment} from '../utils/search-url';
 import {mergeArticleHits,normalizeSearch,searchCatalogue,searchFormatUi,type SearchHit,type SearchIndex} from '../utils/search-catalogue';
 import type {SiteLang} from '../utils/lang-paths';
 
@@ -85,7 +86,6 @@ function initSearchOverlay(){
   async function search(raw:string){
     if(timer)clearTimeout(timer);
     const q=raw.trim(),mine=++version;
-    all.href=searchPage+(q?`?${new URLSearchParams({q})}`:'');
     partial.hidden=true;list.replaceChildren();list.setAttribute('aria-busy','false');
     if(normalizeSearch(q).length<2){state.textContent=q?M.min:start;return;}
     state.textContent=M.searching;list.setAttribute('aria-busy','true');
@@ -104,12 +104,22 @@ function initSearchOverlay(){
       finally{if(deadline)clearTimeout(deadline);}
     }catch{if(mine===version&&!signal.aborted&&isOpen()){state.textContent=M.unavailable;list.setAttribute('aria-busy','false');}}
   }
-  input.addEventListener('input',()=>{version++;if(timer)clearTimeout(timer);timer=setTimeout(()=>void search(input.value),150);},{signal});
+  function updateAllLink() {
+    all.href = searchPage + searchFragment({q: input.value});
+  }
+  input.addEventListener('input',()=>{updateAllLink();version++;if(timer)clearTimeout(timer);timer=setTimeout(()=>void search(input.value),150);},{signal});
+  all.addEventListener('click', () => {
+    updateAllLink();
+    if (location.pathname === searchPage) {
+      close(false);
+      document.querySelector<HTMLInputElement>('#search-input')?.focus();
+    }
+  }, {signal});
   input.addEventListener('keydown',event=>{
     const links=list.querySelectorAll<HTMLAnchorElement>('a');
     if(event.key==='ArrowDown'&&links.length){event.preventDefault();links[0].focus();}
     else if(event.key==='ArrowUp'&&links.length){event.preventDefault();links[links.length-1].focus();}
-    else if(event.key==='Enter'&&!event.isComposing){event.preventDefault();if(timer){clearTimeout(timer);timer=undefined;}all.href=searchPage+(input.value.trim()?`?${new URLSearchParams({q:input.value.trim()})}`:'');all.click();}
+    else if(event.key==='Enter'&&!event.isComposing){event.preventDefault();all.click();}
   },{signal});
   list.addEventListener('keydown',event=>{
     const links=[...list.querySelectorAll<HTMLAnchorElement>('a')],current=links.indexOf(document.activeElement as HTMLAnchorElement);

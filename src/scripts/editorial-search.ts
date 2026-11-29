@@ -1,4 +1,5 @@
 import {loadPagefind} from '../utils/pagefind-client';
+import {migrateSearchUrl, searchFragment} from '../utils/search-url';
 import {editorialUi} from '../data/editorial-ui';
 import {searchCatalogue,searchFormatUi,normalizeSearch,mergeArticleHits,type SearchIndex,type SearchHit,type SearchFormat} from '../utils/search-catalogue';
 import type {SiteLang} from '../utils/lang-paths';
@@ -33,8 +34,8 @@ function initSearch(){
   }
   function updateUrl(q:string){
     const url=new URL(location.href);
-    for(const [key,value] of [['q',q],['format',activeFormat],['category',activeCategory]]){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);}
-    history.replaceState(history.state,'',url);
+    url.hash = searchFragment({q, format: activeFormat, category: activeCategory});
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
   }
   function render(q:string){
     if(!index)return;
@@ -95,8 +96,18 @@ function initSearch(){
   input.addEventListener('keydown',e=>{const links=list.querySelectorAll<HTMLAnchorElement>('.search-result__link');if(e.key==='ArrowDown'&&links.length){e.preventDefault();links[0].focus();}else if(e.key==='ArrowUp'&&links.length){e.preventDefault();links[links.length-1].focus();}else if(e.key==='Escape'){if(input.value){input.value='';void search('');}else input.blur();}},{signal});
   list.addEventListener('keydown',e=>{const links=[...list.querySelectorAll<HTMLAnchorElement>('.search-result__link')],current=links.indexOf(document.activeElement as HTMLAnchorElement);if(current<0)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const next=current+(e.key==='ArrowDown'?1:-1);if(next<0)input.focus();else links[Math.min(next,links.length-1)].focus();}else if(e.key==='Escape'){e.preventDefault();input.focus();}},{signal});
   document.addEventListener('keydown',e=>{const target=e.target as HTMLElement;if(e.key==='/'&&!target.closest('input,textarea,[contenteditable]')){e.preventDefault();input.focus();input.select();}},{signal});
-  function readUrl(){const params=new URLSearchParams(location.search);input.value=params.get('q')??'';activeCategory=categories.some(c=>c.dataset.cat===params.get('category'))?params.get('category')??'':'';activeFormat=formats.some(c=>c.dataset.format===params.get('format'))?params.get('format')??'':'';void search(input.value,false);}
-  window.addEventListener('popstate',readUrl,{signal});readUrl();
+  function readUrl() {
+    const url = new URL(location.href);
+    migrateSearchUrl(url);
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
+    const params = new URLSearchParams(url.hash.slice(1));
+    input.value = params.get('q') ?? '';
+    activeCategory = categories.find(c => c.dataset.cat === params.get('category'))?.dataset.cat ?? '';
+    activeFormat = formats.find(c => c.dataset.format === params.get('format'))?.dataset.format ?? '';
+    void search(input.value, false);
+  }
+  window.addEventListener('hashchange', readUrl, {signal});
+  readUrl();
   document.addEventListener('astro:before-swap',()=>{version++;if(timer)clearTimeout(timer);delete root.dataset.ready;controller?.abort();},{once:true,signal});
 }
 initSearch();document.addEventListener('astro:page-load',initSearch);
