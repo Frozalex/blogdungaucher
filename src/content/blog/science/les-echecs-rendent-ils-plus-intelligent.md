@@ -41,7 +41,7 @@ Apprendre une activité n'implique pas que tout ce qu'elle sollicite s'améliore
 
 ## Une mémoire spécialisée
 
-Chase et Simon (1973) étudient la perception et le rappel de positions d'échecs. Leur travail montre l'importance de l'organisation des pièces en configurations significatives pour comprendre l'avantage de l'expert.
+Chase et Simon (1973) étudient la perception et [le rappel de positions d'échecs](/fr/blog/echecs-et-memoire/#retenir-des-relations-pas-seulement-des-coordonnées). Leur travail montre l'importance de l'organisation des pièces en configurations significatives pour comprendre l'avantage de l'expert.
 
 Il serait trop fort d'en conclure que tous les experts ont une mémoire ordinaire pour toute position aléatoire, ou que leur mémoire des échecs est uniquement procédurale. Les connaissances du domaine contribuent à ce qu'ils perçoivent et retiennent ; l'expérience ne porte pas sur chaque forme de mémoire possible.
 
