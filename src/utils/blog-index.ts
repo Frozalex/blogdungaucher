@@ -3,7 +3,6 @@ import { buildSrcset } from "./image-variants";
 import { t, type Lang } from "../i18n/translations";
 import type { SiteLang } from "./blog";
 import {
-  filterPostsForLang,
   formatDateForLang,
   getAllPosts,
   getLocalizedPostText,
@@ -21,7 +20,7 @@ import {
  * rien aux visiteurs qui ne filtrent pas.
  */
 export async function buildBlogIndexResponse(lang: SiteLang) {
-  const posts = filterPostsForLang(await getAllPosts(), lang);
+  const posts = await getAllPosts(lang);
 
   const entries = await Promise.all(
     posts.map(async (post) => {

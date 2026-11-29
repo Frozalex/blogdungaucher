@@ -2,7 +2,7 @@
 heroImageAlt: Three stacks of chess pawns of very uneven heights, lined up in a
   low-angle shot.
 title: "The 40-40-20 Rule: How to Structure Your Chess Training"
-excerpt: "40% tactics, 40% endgames, 20% openings: a proposal for organising your training, to adapt to your games rather than treat as a scientific rule."
+excerpt: "A one-hour training plan with 24 minutes of tactics, 24 of endgames and 12 of openings. Use your own games to decide how to adjust it."
 seoTitle: "The 40-40-20 Chess Rule: A Guideline to Adapt"
 seoDescription: "40% tactics, 40% endgames, 20% openings: a training split to adapt to your games, without scientific validation of these proportions."
 enSlug: "chess-40-40-20-rule"
@@ -12,7 +12,7 @@ faq:
   - question: "When does this split produce results?"
     answer: "No reliable timescale is established for this formula. Observe your mistakes across several games and adjust your programme without expecting a guaranteed Elo gain after a fixed number of weeks."
   - question: "Is it a scientific rule?"
-    answer: "No. It is a training heuristic: a proposed split to help you choose priorities. The cited studies do not experimentally compare 40-40-20 with other allocations."
+    answer: "It is a coaching guideline with several versions. The studies cited here did not compare our split of tactics, endgames and openings with other ways to organise practice."
   - question: "How should I adapt it for blitz?"
     answer: "First analyse your fast games: tactical mistakes, clock management, openings or endgames. The name of the time control is not enough to determine your programme."
 ---
@@ -21,7 +21,7 @@ You have just lost a game. You open your library, revisit the variation that cau
 
 Before starting again, ask yourself one question: was the opening really what cost you the game?
 
-The 40-40-20 rule proposes spending 40% of your time on tactics, 40% on endgames and 20% on openings. It is a training heuristic, not a scientific rule. I do not have a primary source establishing its origin or demonstrating that these proportions are optimal. You can use it as a starting point, then adapt it.
+In this guide, 40-40-20 means spending 40% of your **study time** on tactics, 40% on endgames and 20% on openings. Coaches use the same name for other splits: [London Chess Academy](https://www.londonchessacademy.com/blog/what-is-the-40-40-20-rule-in-chess) shares the second 40% between strategy and endgames. You may also see the numbers applied to [time on the game clock](https://checkmat.net/chess-40-40-20-time-management-rule/). The one-hour plan below concerns practice between games. I have found no primary source establishing who introduced these proportions or demonstrating that they are optimal.
 
 ## What research can tell us
 

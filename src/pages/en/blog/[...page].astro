@@ -10,13 +10,12 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import {
   buildBreadcrumbJsonLd,
   buildWebsiteJsonLd,
-  filterPostsForLang,
   getAllPosts,
   getBlogIndexPagePath,
 } from "../../../utils/blog";
 
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
-  const posts = filterPostsForLang(await getAllPosts(), "en");
+  const posts = await getAllPosts("en");
   return paginate(posts, { pageSize: 9 });
 }
 

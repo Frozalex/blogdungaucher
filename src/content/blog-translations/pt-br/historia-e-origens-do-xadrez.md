@@ -39,8 +39,7 @@ faq:
     answer: >-
       O modelo universal de hoje é o conjunto « Staunton », desenhado em 1849, registrado por Nathaniel Cooke e
       promovido pelo campeão inglês Howard Staunton, de quem leva o nome. Antes dele, as formas das peças variavam
-      enormemente de um país para outro, o que complicava os torneios internacionais. O design Staunton, sóbrio e
-      imediatamente legível, se impôs como norma oficial e continua sendo o de toda competição séria.
+      enormemente de um país para outro, o que complicava os torneios internacionais. A FIDE adota o estilo Staunton como referência nas suas especificações para peças de torneio.
 ---
 
 Num tabuleiro moderno, a dama é rainha. Ela varre as linhas, as colunas e as diagonais; perder a sua sem compensação é quase sempre perder a partida. Ela é, de longe, a peça mais poderosa.
@@ -69,13 +68,18 @@ Após a conquista da Pérsia pelos exércitos muçulmanos no século VII, o jogo
 
 É aí que aparece uma característica visual decisiva: sob o efeito da [relutância em representar figuras vivas](/pt-br/blog/xadrez-religiao-e-proibicao/#o-islã-da-suspeita-à-tolerância-condicional), as peças se tornam **abstratas**, geométricas, distantes das figurinhas realistas. Essa forma estilizada viajará até a Europa e marcará duradouramente a aparência das peças.
 
-Sobretudo, o shatranj se torna objeto de estudo. Mestres como al-Adli ou as-Suli, nos séculos VIII e IX, redigem tratados, classificam as aberturas, compõem problemas (os *mansubat*) e estabelecem uma primeira teoria do jogo. Os melhores jogadores gozam de um prestígio considerável. Mil anos antes dos bancos de dados, já se analisa, cataloga, transmite.
+Sobretudo, o shatranj se torna objeto de estudo. Autores como al-Adli e al-Suli redigem tratados, classificam as aberturas, compõem problemas (os *mansubat*) e estabelecem uma primeira teoria do jogo. Os melhores jogadores gozam de um prestígio considerável. Mil anos antes dos bancos de dados, já se analisa, cataloga, transmite.
 
 ## A chegada na Europa: um jogo lento e feudal
 
 O jogo chega à Europa por várias portas em torno dos séculos X e XI: a Espanha muçulmana, a Sicília, e os intercâmbios com Bizâncio. As célebres **peças de Lewis**, esculpidas em marfim de morsa no século XII e encontradas na Escócia, testemunham seu enraizamento até o mundo nórdico.
 
 Ao se instalar na sociedade feudal, o jogo se reinterpreta. O conselheiro persa se torna pouco a pouco uma **dama**, o rei mantém seu lugar, o elefante se transforma em **bispo** (um bispo na tradição inglesa, um mensageiro em outros lugares), o carro se torna uma **torre**. As peças abraçam o imaginário de uma corte medieval cristã.
+
+<figure>
+  <img src="/images/blog/lewis-chessmen.webp" alt="Peças de Lewis esculpidas, com figuras reais sentadas e peças armadas." width="840" height="1629" loading="lazy" decoding="async" />
+  <figcaption>Peças de Lewis, aproximadamente 1150–1200. Fotografia de <a href="https://commons.wikimedia.org/wiki/File:Lewis_chessmen_(crop).jpg">Jessica Spengler</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 Mas esse jogo europeu permanece **lento**. A dama, herdeira do ferz, move-se apenas uma casa na diagonal. O bispo, herdeiro do alfil, salta duas casas na diagonal, frequentemente errando o alvo. As partidas se prolongam, dominadas por longas manobras. É um jogo de paciência, ainda não de fogo.
 
@@ -85,7 +89,7 @@ Então vem a transformação mais radical de toda a história do jogo. Por volta
 
 O efeito é explosivo. A peça mais fraca do tabuleiro torna-se a mais poderosa. O jogo, antes lento, carrega-se subitamente de ameaças imediatas, de mates rápidos, de táticas fulminantes. Falou-se de "xadrez da dama" (*ajedrez de la dama*) ou, na Itália, de "xadrez enlouquecido" para descrever essa aceleração brutal. Um dos mais antigos testemunhos das novas regras é um poema valenciano, os *Scachs d'amor*, datado de por volta de 1475.
 
-Essa mutação não é apenas um ajuste técnico. A historiadora Marilyn Yalom mostrou que ela coincide com a época de rainhas europeias excepcionalmente poderosas, à frente das quais **Isabel de Castela**. Que a peça central do jogo se torne uma mulher todo-poderosa, no momento preciso em que rainhas governam de fato, provavelmente não é puro acaso. O jogo, mais uma vez, reflete a sociedade que o pratica.
+Essa mutação não é apenas um ajuste técnico. A historiadora Marilyn Yalom mostrou que ela coincide com a época de rainhas europeias excepcionalmente poderosas, à frente das quais **Isabel de Castela**. Yalom propõe uma leitura política dessa coincidência. Um registro de lances mostra diretamente que os jogadores conheciam a nova regra. Para atribuir a mudança a uma rainha específica, seria preciso outro tipo de evidência.
 
 ## A padronização moderna: Staunton, Londres e o campeonato mundial
 
@@ -93,7 +97,7 @@ Com as regras modernas estabelecidas, restava unificar o resto. Essa padronizaç
 
 O primeiro grande livro impresso sobre o novo jogo, o de **Luis Ramírez de Lucena**, aparece em Salamanca em 1497. O roque, o avanço inicial duplo do peão e a captura en passant se fixam entre os séculos XV e XVI. Mas as **peças** ainda variam enormemente de um país para outro, a ponto de dificultar os encontros internacionais.
 
-A solução chega em **1849** com o set **Staunton**: um modelo sóbrio, estável, imediatamente legível, registrado por Nathaniel Cooke e promovido pelo campeão inglês Howard Staunton. Ele se impõe como norma universal, e ainda hoje é o único autorizado em competição oficial.
+A solução chega em **1849** com o set **Staunton**: um modelo sóbrio, estável, imediatamente legível, registrado por Nathaniel Cooke e promovido pelo campeão inglês Howard Staunton. O estilo Staunton é a referência indicada pela [seção 6.1.1 das especificações de equipamento da FIDE](https://handbook.fide.com/chapter/ChessEquipmentWithoutElectronicComponenets032026). As características reconhecíveis ajudam o jogador a distinguir as peças quando muda de torneio.
 
 As instituições se seguem. O primeiro grande **torneio internacional** acontece em Londres em **1851**, vencido por Adolf Anderssen. O primeiro **campeonato mundial** oficial coroa Wilhelm Steinitz em **1886**. Por fim, a **FIDE**, a federação internacional, nasce em Paris em **1924**. O relógio, a notação, o ranking Elo virão completar o edifício. O jogo milenar tornou-se uma instituição mundial regulamentada.
 

@@ -1,11 +1,12 @@
 ---
-import { searchFragment } from "../../../utils/search-url";
 import { render, getEntry, getCollection } from "astro:content";
 
 // KaTeX CSS chargé ici (et non dans BaseLayout) : seuls les articles peuvent contenir des formules.
 import "katex/dist/katex.min.css";
 import "../../../styles/editorial-articles.css";
 
+import { searchFragment } from "../../../utils/search-url";
+import ArticleAffiliateDisclosure from "../../../components/ArticleAffiliateDisclosure.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import TableOfContents from "../../../components/TableOfContents.astro";
 import ShareButtons from "../../../components/ShareButtons.astro";
@@ -108,7 +109,7 @@ const readingTime =
   post.data.readingTime ??
   (englishMarkdown ? calculateReadingTime(englishMarkdown) : calculateReadingTime(post.body ?? ""));
 
-const allPosts = await getAllPosts();
+const allPosts = await getAllPosts("en");
 const related = getRelatedPosts(allPosts, post, "en");
 
 // Titres EN des articles liés (repli sur le titre FR si pas de traduction publiée).
@@ -328,13 +329,15 @@ const structuredData = [
           </div>
         )}
 
-        <div class="article-body fade-up" style="--motion-delay: 100ms;" data-pagefind-body>
-          {englishHtml ? (
-            <div class="md-chunk" set:html={englishHtml} />
-          ) : (
-            Content && <Content />
-          )}
-        </div>
+        <ArticleAffiliateDisclosure lang="en">
+          <div class="article-body fade-up" style="--motion-delay: 100ms;" data-pagefind-body>
+            {englishHtml ? (
+              <div class="md-chunk" set:html={englishHtml} />
+            ) : (
+              Content && <Content />
+            )}
+          </div>
+        </ArticleAffiliateDisclosure>
 
         {/* Pas de KeyTakeaways ici : le composant a un en-tête « L'essentiel » en
             dur et recevrait les puces FR de l'article source, alors que la

@@ -2,13 +2,13 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import HomePortal from "../../components/HomePortal.astro";
 
-import { buildWebsiteJsonLd, getAllPosts, filterPostsForLang, getPostHeroSrc } from "../../utils/blog";
+import { buildWebsiteJsonLd, getAllPosts, getPostHeroSrc } from "../../utils/blog";
 import { getHomeEditorialPosts, homeTitles } from "../../data/home-editorial";
 import { buildSrcset } from "../../utils/image-variants";
 import { PT_BR_LAUNCH_DATE } from "../../data/site";
 
 if (new Date() < PT_BR_LAUNCH_DATE) return Astro.redirect("/fr/", 302);
-const { lead } = getHomeEditorialPosts(filterPostsForLang(await getAllPosts(), "pt-br"));
+const { lead } = getHomeEditorialPosts((await getAllPosts("pt-br")));
 const leadImage = lead ? getPostHeroSrc(lead) : null;
 
 ---

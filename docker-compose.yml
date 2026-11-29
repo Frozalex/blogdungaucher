@@ -63,6 +63,8 @@ services:
       - traefik.enable=true
       - traefik.http.routers.remark42.rule=Host(`remark42.blogdungaucher.com`)
       - traefik.http.routers.remark42.entrypoints=web,websecure
+      - traefik.http.routers.remark42.middlewares=remark42-noindex
+      - traefik.http.middlewares.remark42-noindex.headers.customresponseheaders.X-Robots-Tag=noindex
       - traefik.http.routers.remark42.tls=true
       - traefik.http.routers.remark42.tls.certresolver=mytlschallenge
       - traefik.http.services.remark42.loadbalancer.server.port=8080

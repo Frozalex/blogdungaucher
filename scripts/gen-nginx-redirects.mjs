@@ -11,6 +11,7 @@ import { writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { legacyEditorialRoutes } from "./legacy-editorial-routes.mjs";
 import { enSlugRedirects } from "./en-redirects.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -95,5 +96,8 @@ const enSection = `
 ${enLines}
 `;
 
-writeFileSync(OUT, header + enSection, "utf8");
+const editorialSection = Object.entries(legacyEditorialRoutes)
+  .map(([from, to]) => `location = ${from} { return 301 ${to}; }`)
+  .join("\n");
+writeFileSync(OUT, header + enSection + "\n# Anciennes adresses éditoriales\n" + editorialSection + "\n", "utf8");
 console.log(`nginx-redirects.conf régénéré : ${enKeys.length} redirections EN + règles fixes.`);

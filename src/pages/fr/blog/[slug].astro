@@ -1,11 +1,12 @@
 ---
-import { searchFragment } from "../../../utils/search-url";
 import { render } from "astro:content";
 
 // KaTeX CSS chargé ici (et non dans BaseLayout) : seuls les articles peuvent contenir des formules.
 import "katex/dist/katex.min.css";
 import "../../../styles/editorial-articles.css";
 
+import { searchFragment } from "../../../utils/search-url";
+import ArticleAffiliateDisclosure from "../../../components/ArticleAffiliateDisclosure.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import TableOfContents from "../../../components/TableOfContents.astro";
 import ShareButtons from "../../../components/ShareButtons.astro";
@@ -263,20 +264,15 @@ const structuredData = [
           </div>
         )}
 
-        {post.data.affiliate && (
-          <p class="affiliate-note">
-            Cet article contient des liens affiliés Amazon. Si vous achetez via
-            l'un d'eux, je touche une petite commission, sans surcoût pour vous.
-          </p>
-        )}
-
-        <div class="article-body fade-up" style="--motion-delay: 100ms;" data-pagefind-body>
-          {strippedArticleHtml ? (
-            <div class="md-chunk" set:html={strippedArticleHtml} />
-          ) : (
-            Content && <Content />
-          )}
-        </div>
+        <ArticleAffiliateDisclosure lang="fr">
+          <div class="article-body fade-up" style="--motion-delay: 100ms;" data-pagefind-body>
+            {strippedArticleHtml ? (
+              <div class="md-chunk" set:html={strippedArticleHtml} />
+            ) : (
+              Content && <Content />
+            )}
+          </div>
+        </ArticleAffiliateDisclosure>
 
         {/* Définit les custom elements interactifs (<minimax-tree>…) que les
             articles peuvent invoquer en HTML brut dans leur Markdown. N'émet
@@ -534,19 +530,6 @@ const structuredData = [
     margin: 0;
   }
   .hero-updated { color: var(--text-dim); }
-
-  /* Mention légale d'affiliation (ARPP/DGCCRF), affichée en tête d'article
-     quand le frontmatter porte affiliate: true. */
-  .affiliate-note {
-    margin: 0 0 1.5rem;
-    padding: 0.55rem 0.85rem;
-    border-left: 3px solid var(--border-strong, var(--border-soft));
-    background: var(--bg-warm);
-    border-radius: 0 var(--radius-md, 8px) var(--radius-md, 8px) 0;
-    font-size: 0.78rem;
-    line-height: 1.45;
-    color: var(--text-dim);
-  }
 
   /* Tags sous le hero */
   .hero-tags {

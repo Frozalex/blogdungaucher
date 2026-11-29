@@ -55,12 +55,29 @@ export function getCategoryMeta(category: CategorySlug) {
   return categoryMap[category];
 }
 
-export async function getAllPosts() {
+const translationsByLang = new Map<Exclude<SiteLang, "fr">, Promise<Set<string>>>();
+
+function getPublishedTranslationSlugs(lang: Exclude<SiteLang, "fr">) {
+  const cached = translationsByLang.get(lang);
+  if (cached) return cached;
+  const collection = { en: "enTranslations", "pt-br": "ptBrTranslations", nl: "nlTranslations" } as const;
+  const result = getCollection(collection[lang]).then(entries => new Set(
+    entries.filter(entry => !entry.data.draft && entry.body?.trim()).map(entry =>
+      lang === "en" ? entry.id : (entry.data.frSlug ?? entry.id)
+    )
+  ));
+  translationsByLang.set(lang, result);
+  return result;
+}
+
+export async function getAllPosts(lang: SiteLang = "fr") {
   const posts = await getCollection("blog");
   const now = new Date();
 
+  const translations = lang === "fr" ? null : await getPublishedTranslationSlugs(lang);
   return posts
-    .filter((post) => post.data.publishDate <= now)
+    .filter((post) => post.data.publishDate <= now &&
+      (!translations || (!isFrenchOnlyPost(post) && translations.has(getPostSlug(post)))))
     .map((post) => ({ ...post, data: { ...post.data, readingTime: calculateReadingTime(post.body ?? "") } }))
     .sort(
       (left, right) =>
@@ -77,8 +94,8 @@ export async function getFeaturedPosts(limit?: number) {
   return typeof limit === "number" ? featuredPosts.slice(0, limit) : featuredPosts;
 }
 
-export async function getPostsByCategory(category: CategorySlug) {
-  const posts = await getAllPosts();
+export async function getPostsByCategory(category: CategorySlug, lang: SiteLang = "fr") {
+  const posts = await getAllPosts(lang);
   return posts.filter((post) => post.data.category === category);
 }
 
