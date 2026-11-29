@@ -10,6 +10,7 @@ import { rehypeScrollableTables } from "./src/utils/rehype-scrollable-tables.ts"
 import { rehypeTaskListLabels } from "./src/utils/rehype-task-list-labels.ts";
 
 import { SITE_ORIGIN } from "./scripts/site-origin.mjs";
+import { legacyEditorialRoutes } from "./scripts/legacy-editorial-routes.mjs";
 import { enSlugRedirects } from "./scripts/en-redirects.mjs";
 
 /**
@@ -78,6 +79,7 @@ export default defineConfig({
     // Anciennes URLs EN à slug FR (pré-localisation) → slug EN localisé.
     // Générées dynamiquement depuis le frontmatter des traductions (62 paires).
     ...enSlugRedirects(),
+    ...legacyEditorialRoutes,
   },
   prefetch: {
     prefetchAll: true,

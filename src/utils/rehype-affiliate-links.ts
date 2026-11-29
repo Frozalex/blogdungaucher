@@ -8,7 +8,7 @@ import type { Root, Element } from "hast";
  */
 const AFFILIATE_HOST_PATTERNS: RegExp[] = [/(^|\.)amzn\.to$/i, /(^|\.)amazon\./i];
 
-function isAffiliateHref(href: string): boolean {
+export function isAffiliateHref(href: string): boolean {
   try {
     const url = new URL(href, "https://x.invalid");
     return AFFILIATE_HOST_PATTERNS.some((re) => re.test(url.hostname));

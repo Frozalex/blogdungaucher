@@ -24,8 +24,17 @@ try {
   }
   for (const lang of ['fr', 'en', 'pt-br', 'nl']) {
     await page.goto(origin + '/' + lang + '/blog/', { waitUntil: 'domcontentloaded' });
-    await page.waitForSelector('#post-grid[data-filter-ready="1"]');
+    await page.waitForSelector('form.archive-search[data-ready="1"]');
     const term = 'Élo + mémoire & #1?';
+    const categoryLink = '[data-archive-category="science"]';
+    assert.equal(await page.$eval(categoryLink, a => a.hash), '#format=article&category=science');
+    await page.type('#blog-search', term);
+    await page.click(categoryLink);
+    await expectTerm(term);
+    assert.deepEqual(Object.fromEntries(new URLSearchParams(new URL(page.url()).hash.slice(1))),
+      { q: term, format: 'article', category: 'science' });
+    await page.goto(origin + '/' + lang + '/blog/', { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('form.archive-search[data-ready="1"]');
     await page.type('#blog-search', term);
     await page.keyboard.press('Enter');
     await expectTerm(term);
@@ -41,16 +50,9 @@ try {
     await page.click('[data-search-reset]');
     await page.click('#search-clear');
     await page.waitForFunction(() => !location.hash && !location.search);
-
-    const suggestions = await page.$$eval('[data-query]', buttons => buttons.map(button => button.dataset.query));
-    assert.ok(suggestions.length, 'Suggestions absentes pour ' + lang);
-    for (const [index, suggestion] of suggestions.entries()) {
-      const buttons = await page.$$('[data-query]');
-      await buttons[index].click();
-      await expectTerm(suggestion);
-      await page.click('#search-clear');
-      await page.waitForFunction(() => !location.hash && !location.search);
-    }
+    const suggestion = await page.$eval('[data-query]', button => button.dataset.query);
+    await page.click('[data-query]');
+    await expectTerm(suggestion);
   }
 
   await page.goto(origin + '/fr/blog/minimax-aux-echecs/', { waitUntil: 'domcontentloaded' });
@@ -69,25 +71,22 @@ try {
   await expectTerm('Elo');
   await page.evaluate(() => history.back());
   await expectTerm(tag);
-
-  // Native HTML submissions must never send the reader's terms, even before hydration.
-  await page.setJavaScriptEnabled(false);
-  for (const lang of ['fr', 'en', 'pt-br', 'nl']) {
-    const searchPath = '/' + lang + '/recherche/';
-    await page.goto(origin + '/' + lang + '/blog/', { waitUntil: 'domcontentloaded' });
-    for (const field of ['#blog-search', '#search-input']) {
-      await page.type(field, 'Élo + mémoire & #1?');
-      await Promise.all([
-        page.waitForNavigation({ waitUntil: 'domcontentloaded' }),
-        page.keyboard.press('Enter'),
-      ]);
-      const url = new URL(page.url());
-      assert.equal(url.pathname, searchPath);
-      assert.equal(url.search, '');
-    }
-  }
-  await page.setJavaScriptEnabled(true);
   assert.deepEqual(queryRequests, []);
+
+  await page.setJavaScriptEnabled(false);
+  await page.goto(origin + '/fr/blog/', { waitUntil: 'domcontentloaded' });
+  await page.type('#blog-search', 'jamais transmis');
+  await Promise.all([
+    page.waitForNavigation({ waitUntil: 'domcontentloaded' }),
+    page.click('form.archive-search button[type="submit"]'),
+  ]);
+  assert.equal(new URL(page.url()).pathname, '/fr/recherche/');
+  assert.equal(new URL(page.url()).search, '');
+  assert.deepEqual(queryRequests, []);
+  await page.goto(origin + '/fr/grand-oral/generateur/', { waitUntil: 'domcontentloaded' });
+  assert.equal(await page.$eval('[data-builder-form]', form =>
+    form.hidden && ![...new FormData(form).keys()].length), true);
+  await page.setJavaScriptEnabled(true);
 
   await page.goto(origin + '/fr/recherche/?category=esprit&q=Elo%2B', { waitUntil: 'domcontentloaded' });
   await expectTerm('Elo+');

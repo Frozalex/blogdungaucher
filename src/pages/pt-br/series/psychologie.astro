@@ -12,7 +12,6 @@ import {
 import {
   absoluteUrl,
   buildBreadcrumbJsonLd,
-  filterPostsForLang,
   formatDateForLang,
   getAllPosts,
   getLocalizedPostText,
@@ -24,7 +23,7 @@ const LANG = "pt-br" as const;
 // Même logique que la page FR : getAllPosts() ne renvoie que les articles déjà publiés, donc la
 // série se dévoile au fil des semaines. Les articles à venir restent listés sans lien.
 // Différence ici : le titre et l'extrait viennent de la traduction, et l'URL du slug localisé.
-const published = filterPostsForLang(await getAllPosts(), LANG);
+const published = await getAllPosts(LANG);
 const bySlug = new Map(published.map((post) => [post.id.split("/").pop() ?? post.id, post]));
 
 // Seuls les articles publiés sont affichés : pas de ligne « em breve » sans lien.

@@ -5359,7 +5359,7 @@
     "category": "grand-oral",
     "title": "Grand oral Maths + NSI : les échecs comme pont entre les deux spécialités",
     "sourceFile": "src/content/blog/grand-oral/grand-oral-mathematiques-echecs.md",
-    "sourceSha256": "6fc6555fea1b3aba2b0dace62bbb2323b0814b2c09d289925cafdca4e1f45ebc",
+    "sourceSha256": "8b9d5637612dfd2c14f35676f7a791bee993216175f7a18edca1eb7f591c17c9",
     "scenes": [
       {
         "role": "hook",
@@ -5429,7 +5429,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "d067189977c13143da5e750f39813af31d4dac450bd57573b1e77ee718f1cc65",
+    "summarySha256": "22354718a37576be4d031a86bcd6e9c1a555d89369e926219be817a10561a2e7",
     "duration": 107.20833333333334,
     "wordCount": 190,
     "compositionSeed": 2130739864,
@@ -5453,7 +5453,7 @@
       "license": "CC BY-SA 3.0"
     },
     "html": "html/grand-oral-mathematiques-echecs.html",
-    "htmlSha256": "2e4301dc5cc96df5da77b5fb0ead102edd5c7b2e9a984f6b430df04d6463f455",
+    "htmlSha256": "1f7b103c26f738330b6c9a23c1fdf01c92998a685fbe2503afce6430164848fe",
     "video": "video/grand-oral-mathematiques-echecs.mp4",
     "poster": "posters/grand-oral-mathematiques-echecs.jpg",
     "status": "animation-prepared",
@@ -10189,7 +10189,7 @@
     "category": "science",
     "title": "Les échecs rendent-ils vraiment plus intelligent ? Ce que dit la science",
     "sourceFile": "src/content/blog/science/les-echecs-rendent-ils-plus-intelligent.md",
-    "sourceSha256": "b70bb8ec98f0ba98a08ef706092840c3793fd11ca71f92c7a30a43f055946d3e",
+    "sourceSha256": "67a326ab7e023f50d02edb7560da41fe0987174ce9d73f5b741bc87252e9c0b2",
     "scenes": [
       {
         "role": "hook",
@@ -10259,7 +10259,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "76e28286425bab680ef1e550285ad95e10981cf8859c2c0a6251105dc73a520e",
+    "summarySha256": "b90c37a2a702a45871b53e9644949140bb4ec7ccc0ed007146cc33fdfeed3767",
     "duration": 104.99999999999999,
     "wordCount": 180,
     "compositionSeed": 1657014522,
@@ -10283,7 +10283,7 @@
       "license": null
     },
     "html": "html/les-echecs-rendent-ils-plus-intelligent.html",
-    "htmlSha256": "086f3c36e1c1d20959f8c40f74b2ee69a7a0d803b0a25e0056dcbf47b0a42e51",
+    "htmlSha256": "7d6a93d533388657f537ba110c9880072bbd85397e2139cac2211e4a714051d5",
     "video": "video/les-echecs-rendent-ils-plus-intelligent.mp4",
     "poster": "posters/les-echecs-rendent-ils-plus-intelligent.jpg",
     "status": "animation-prepared",

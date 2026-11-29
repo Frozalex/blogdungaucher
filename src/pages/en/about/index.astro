@@ -1,11 +1,11 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import EditorialArticle from "../../../components/EditorialArticle.astro";
-import { buildBreadcrumbJsonLd, buildPersonJsonLd, filterPostsForLang, getAllPosts, getPostSlug } from "../../../utils/blog";
+import { buildBreadcrumbJsonLd, buildPersonJsonLd, getAllPosts, getPostSlug } from "../../../utils/blog";
 import "../../../styles/editorial-resources.css";
 import "../../../styles/editorial-about.css";
 const lang = "en";
-const posts = filterPostsForLang(await getAllPosts(), lang).filter(post => !post.data.noindex);
+const posts = (await getAllPosts(lang)).filter(post => !post.data.noindex);
 const starts = ["echecs-et-memoire", "echecs-et-concentration", "echecs-et-la-triche"].flatMap(slug => {
   const post = posts.find(p => getPostSlug(p) === slug);
   return post ? [post] : [];

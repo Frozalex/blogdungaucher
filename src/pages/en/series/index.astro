@@ -9,7 +9,6 @@ import { seriePsychologieSlugs, seriePsychologieTotal } from "../../../data/seri
 import {
   absoluteUrl,
   buildBreadcrumbJsonLd,
-  filterPostsForLang,
   getAllPosts,
 } from "../../../utils/blog";
 
@@ -21,7 +20,7 @@ import {
  * contenu français. Cette page ne liste donc que les séries réellement traduites, et gagnera une
  * entrée quand une autre série le sera.
  */
-const published = filterPostsForLang(await getAllPosts(), "en");
+const published = await getAllPosts("en");
 const coverPost=published.find(post=>seriePsychologieSlugs.includes(post.id.split("/").pop()??post.id)&&getPostHeroSrc(post));
 const cover=coverPost?getPostHeroSrc(coverPost):null;
 const coverText=coverPost?await getLocalizedPostText(coverPost,"en"):null;
