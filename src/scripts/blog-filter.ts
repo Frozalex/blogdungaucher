@@ -13,6 +13,8 @@
  * du CSS scopé d'Astro, impossible à reproduire à la main sans dupliquer le hash.
  */
 
+import { searchFragment } from "../utils/search-url";
+
 type IndexPost = {
   href: string;
   title: string;
@@ -65,6 +67,15 @@ export function initBlogFilter() {
   // Le DOM est remplacé à chaque navigation ClientRouter : le drapeau repart à zéro.
   if (grid.dataset.filterReady === "1") return;
   grid.dataset.filterReady = "1";
+
+  const searchForm = document.querySelector<HTMLFormElement>("form.archive-search");
+  const searchInput = searchForm?.querySelector<HTMLInputElement>('input[type="search"]');
+  if (searchForm && searchInput) {
+    searchForm.addEventListener("submit", event => {
+      event.preventDefault();
+      location.assign(searchForm.action + searchFragment({ q: searchInput.value }));
+    });
+  }
 
   const indexUrl = grid.dataset.blogIndex;
   const chips = Array.from(
