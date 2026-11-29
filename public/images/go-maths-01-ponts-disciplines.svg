@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="gm1">
-  <title id="gm1">Les quatre ponts entre Mathématiques et NSI illustrés par les échecs : combinatoire nécessite le minimax, probabilités Elo fondent les bases de données SQL, théorie des graphes s'implémente en DFS récursif, algèbre linéaire est la structure des réseaux de neurones AlphaZero.</title>
+  <title id="gm1">Quatre applications reliant un objet mathématique à une méthode informatique aux échecs.</title>
   <rect width="640" height="360" fill="#faf8ef"/>
   <text x="320" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#1c1a16">Les échecs : quatre ponts entre Mathématiques et NSI</text>
 
@@ -11,35 +11,35 @@
   <text x="520" y="65" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#5b9fd4">NSI</text>
 
   <!-- Bridge arrow label -->
-  <text x="320" y="65" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#8a8478">nécessite →</text>
+  <text x="320" y="65" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#8a8478">Relation étudiée</text>
 
   <!-- Row 1 : combinatoire → minimax -->
   <rect x="30" y="90" width="180" height="48" rx="8" fill="#eef3e9" stroke="#3d8b37" stroke-width="1.5"/>
   <text x="120" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">Combinatoire</text>
-  <text x="120" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">10¹²⁰ parties</text>
+  <text x="120" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">arbre de variantes</text>
 
   <line x1="215" y1="114" x2="295" y2="114" stroke="#c9a24b" stroke-width="2"/>
   <polygon points="298,114 290,110 290,118" fill="#c9a24b"/>
-  <text x="255" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">force brute</text>
-  <text x="255" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">impossible</text>
+  <text x="255" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">limite du</text>
+  <text x="255" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">calcul</text>
 
   <rect x="302" y="90" width="180" height="48" rx="8" fill="#fff" stroke="#5b9fd4" stroke-width="1.5"/>
   <text x="392" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">Minimax / alpha-bêta</text>
-  <text x="392" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">O(b^d) → O(b^(d/2))</text>
+  <text x="392" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">coupures selon le tri</text>
 
   <!-- Row 2 : probabilités → SQL -->
   <rect x="30" y="156" width="180" height="48" rx="8" fill="#eef3e9" stroke="#3d8b37" stroke-width="1.5"/>
-  <text x="120" y="175" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">Probabilités Elo</text>
+  <text x="120" y="175" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">Espérance de score</text>
   <text x="120" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">formule logistique</text>
 
   <line x1="215" y1="180" x2="295" y2="180" stroke="#c9a24b" stroke-width="2"/>
   <polygon points="298,180 290,176 290,184" fill="#c9a24b"/>
-  <text x="255" y="173" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">stockée &amp;</text>
-  <text x="255" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">interrogée via</text>
+  <text x="255" y="173" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">comparer</text>
+  <text x="255" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">aux résultats</text>
 
   <rect x="302" y="156" width="180" height="48" rx="8" fill="#fff" stroke="#5b9fd4" stroke-width="1.5"/>
   <text x="392" y="175" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">Bases de données SQL</text>
-  <text x="392" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">3 milliards de parties</text>
+  <text x="392" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">groupes de parties</text>
 
   <!-- Row 3 : graphes → DFS -->
   <rect x="30" y="222" width="180" height="48" rx="8" fill="#eef3e9" stroke="#3d8b37" stroke-width="1.5"/>
@@ -48,17 +48,17 @@
 
   <line x1="215" y1="246" x2="295" y2="246" stroke="#c9a24b" stroke-width="2"/>
   <polygon points="298,246 290,242 290,250" fill="#c9a24b"/>
-  <text x="255" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">implémenté</text>
-  <text x="255" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">comme</text>
+  <text x="255" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">chemins</text>
+  <text x="255" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#c9a24b">à explorer</text>
 
   <rect x="302" y="222" width="180" height="48" rx="8" fill="#fff" stroke="#5b9fd4" stroke-width="1.5"/>
-  <text x="392" y="241" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">DFS récursif</text>
-  <text x="392" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">règle de Warnsdorff</text>
+  <text x="392" y="241" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">Recherche en profondeur</text>
+  <text x="392" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">avec retour arrière</text>
 
   <!-- Row 4 : algèbre linéaire → réseaux neurones -->
   <rect x="30" y="288" width="180" height="48" rx="8" fill="#eef3e9" stroke="#3d8b37" stroke-width="1.5"/>
   <text x="120" y="307" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1a16">Algèbre linéaire</text>
-  <text x="120" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">matrices, sigmoïde</text>
+  <text x="120" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6e6a64">vecteurs et matrices</text>
 
   <line x1="215" y1="312" x2="295" y2="312" stroke="#c9a24b" stroke-width="2"/>
   <polygon points="298,312 290,308 290,316" fill="#c9a24b"/>

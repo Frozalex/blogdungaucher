@@ -20,13 +20,13 @@ heroImage:
   license: CC BY-SA 3.0
 faq:
   - question: "Pourquoi le lien entre les mathématiques et les échecs est-il un bon sujet de Grand Oral ?"
-    answer: "Ce sujet mêle des notions du programme de terminale (combinatoire, probabilités, théorie des graphes, algorithmique) à un objet culturel concret et connu du jury. Il permet une démonstration visuelle sur l'échiquier, une ouverture vers l'intelligence artificielle et une conclusion philosophique sur la pensée formelle, ce qui facilite la structuration en trois parties et anticipe naturellement les questions du jury."
+    answer: "Ce sujet mêle des notions du programme de terminale (combinatoire, probabilités, théorie des graphes, algorithmique) à un objet concret que tu peux présenter au jury. Il permet une démonstration visuelle sur l'échiquier, une ouverture vers l'intelligence artificielle et une conclusion philosophique sur la pensée formelle, ce qui facilite la structuration en trois parties et anticipe naturellement les questions du jury."
   - question: "Quelle est la part des mathématiques dans le jeu d'échecs ?"
     answer: "La combinatoire modélise les suites de coups ; le repère de Shannon de 10^120 n’est pas un décompte exact. La théorie des jeux définit la valeur sous jeu optimal et minimax calcule une valeur dans un arbre. Les graphes représentent par exemple les trajets du cavalier ; les probabilités modélisent des résultats de joueurs. Ces objets demandent des hypothèses différentes."
   - question: "Comment expliquer le classement Elo lors d'un Grand Oral ?"
     answer: "L’approximation logistique 1/(1+10^((Rb-Ra)/400)) représente le score attendu : une victoire vaut 1, une nulle 0,5 et une défaite 0. Ce n’est pas directement la probabilité de gagner. La cote évolue selon l’écart entre score obtenu et score attendu ; la FIDE applique ses tables réglementaires."
   - question: "Qu'est-ce que le problème du cavalier et pourquoi est-il utile au Grand Oral ?"
-    answer: "Le problème du cavalier consiste à trouver un chemin sur un échiquier 8×8 où le cavalier visite exactement une fois chacune des 64 cases. Il appartient à la théorie des graphes (chercher un chemin hamiltonien dans le graphe de déplacements du cavalier) et peut être résolu par des algorithmes de backtracking ou la règle de Warnsdorff. C'est un exemple parfait pour illustrer comment la mathématique formelle s'applique à un objet physique posé devant le jury."
+    answer: "Le problème du cavalier consiste à trouver un chemin sur un échiquier 8×8 où le cavalier visite exactement une fois chacune des 64 cases. Il appartient à la théorie des graphes (chercher un chemin hamiltonien dans le graphe de déplacements du cavalier) et peut être résolu par une recherche avec retour arrière. La règle de Warnsdorff aide à choisir l’ordre des essais. C’est un exemple pour illustrer comment la mathématique formelle s'applique à un objet physique posé devant le jury."
   - question: "Comment utiliser AlphaZero comme argument dans un Grand Oral sur les maths et les échecs ?"
     answer: "Le préprint de 2017 décrit un réseau appris par autojeu, sans base de parties humaines, associé à une recherche MCTS. Le dépassement de Stockfish après quatre heures appartient à un protocole et à un matériel particuliers. Cela illustre une autre façon de guider un arbre de recherche, sans démontrer une résolution du jeu ni une intelligence humaine."
   - question: "Quelles questions peut poser le jury sur les maths et les échecs au Grand Oral ?"
@@ -54,10 +54,11 @@ Avant d'entrer dans le contenu, la structure de pensée est essentielle. Un jury
 |---|---|---|
 | Combinatoire : croissance des suites de coups | → motive une sélection des variantes → | Minimax à profondeur limitée, évaluation et élagage |
 | Probabilités : formule Elo | → est stockée et calculée via → | Bases de données SQL, requêtes statistiques |
-| Théorie des graphes : chemin hamiltonien | → est implémenté comme → | Arbre de décision, DFS récursif |
-| Algèbre linéaire : matrices, fonctions | → est la structure de → | Réseaux de neurones d'AlphaZero |
+| Graphe des déplacements du cavalier | Chercher un chemin qui visite chaque case une fois | Recherche en profondeur avec retour arrière |
 
-Ce tableau est la colonne vertébrale de ton Grand Oral. Chaque ligne est une transition entre une partie et la suivante. Et c'est ce que les candidats Maths-seuls ou NSI-seuls **ne peuvent pas faire** : montrer que l'un engendre l'autre.
+Un quatrième lien peut servir d’ouverture : les couches du réseau d’AlphaZero effectuent notamment des opérations sur des vecteurs et des matrices. La figure le situe à côté des trois pistes principales.
+
+Choisis une ligne et formule une question vérifiable. Par exemple, comment deux méthodes de comptage appliquées aux mêmes parties peuvent-elles donner deux résultats différents ? Le calcul et la requête informatique porteront alors sur le même échantillon.
 
 ![Les quatre ponts entre Mathématiques et NSI illustrés par les échecs : combinatoire, probabilités Elo, théorie des graphes, algèbre linéaire.](/images/go-maths-01-ponts-disciplines.svg)
 
@@ -94,14 +95,14 @@ Beaucoup de candidats font un Grand Oral sans support visuel efficace. Toi, tu p
 
 La théorie des jeux est la branche des mathématiques qui étudie les situations de décision stratégique entre acteurs rationnels. Elle a été formalisée par [John von Neumann](https://fr.wikipedia.org/wiki/John_von_Neumann) et [Oskar Morgenstern](https://fr.wikipedia.org/wiki/Oskar_Morgenstern) en 1944 dans leur traité fondateur *Theory of Games and Economic Behavior*. Les échecs y occupent une place de choix.
 
-Les échecs sont ce qu'on appelle un **jeu à somme nulle, à deux joueurs, à information parfaite et à stratégie pure**. Chacune de ces quatre propriétés a une définition mathématique précise :
+Pour étudier l’issue sous jeu optimal, on modélise les échecs comme un **jeu fini à deux joueurs, déterministe, à somme nulle et à information parfaite**. Voici ce que ces hypothèses permettent de représenter :
 
 - **Somme nulle** : ce que l'un gagne, l'autre le perd. Il n'y a pas de gain collectif possible. La somme des gains des deux joueurs est toujours zéro (victoire +1 / défaite -1 / nulle 0+0).
 - **Information parfaite** : les deux joueurs voient toujours l'état complet du plateau. Pas de cartes cachées, pas de dés, aucun élément d'incertitude externe. (À distinguer des jeux d'information imparfaite comme le poker ou la Belote.)
 - **Stratégie pure** : une stratégie est un ensemble de règles de décision qui associe à chaque état de jeu un coup précis. En théorie des jeux, on peut décrire formellement l'ensemble des stratégies pures possibles pour chaque joueur.
 - **Jeu déterministe** : le résultat d'une séquence de coups est entièrement déterminé par les coups eux-mêmes, sans hasard.
 
-Ce cadre formel a une conséquence importante, connue sous le nom de **énoncé de détermination des jeux finis**, souvent rattaché à Zermelo (1913) mais distinct de sa démonstration historique : dans tout jeu à deux joueurs, à information parfaite, fini et à somme nulle, l'un des deux joueurs a une stratégie gagnante, ou les deux peuvent forcer la nulle. Les échecs ont donc **une issue théoriquement déterminée** : soit les Blancs gagnent avec le jeu parfait, soit les Noirs gagnent, soit c'est nulle. Personne ne le sait encore. Mais on sait que l'une de ces trois issues est la « vraie » réponse aux échecs.
+Ce cadre formel a une conséquence importante, exprimée par la **détermination des jeux finis**, souvent rattaché à Zermelo (1913) mais distinct de sa démonstration historique : dans un jeu fini et déterministe où deux adversaires jouent à tour de rôle, connaissent les coups antérieurs et visent des résultats opposés (gain, nulle, perte), on peut remonter la valeur de chaque position depuis les fins de partie. Si la valeur initiale est nulle, chacun dispose d’une stratégie qui lui évite de perdre. Les échecs ont donc **une issue théoriquement déterminée** : soit les Blancs gagnent avec le jeu parfait, soit les Noirs gagnent, soit c'est nulle. Personne ne le sait encore. Mais on sait que l'une de ces trois issues est la « vraie » réponse aux échecs.
 
 Ce théorème est souvent le moment-choc d'une introduction : « On ne sait toujours pas si les Blancs gagnent avec le jeu parfait. Et les mathématiques disent que la réponse existe. »
 
@@ -137,9 +138,9 @@ Cette structure est exactement celle d'une **démonstration par disjonction de c
 
 Les joueurs d'échecs de haut niveau décrivent souvent leur processus de calcul comme « construire une ligne forcée » : identifier une séquence de coups où, quelle que soit la réponse de l'adversaire, la conclusion est inévitable. C'est la définition d'une **implication universelle** : ∀ réponse de l'adversaire, ∃ continuation gagnante. Cette formalisation peut être présentée en deux phrases devant le jury et crée un pont immédiat entre les deux disciplines.
 
-![L'explosion combinatoire des échecs sur échelle logarithmique, jusqu'au nombre de Shannon (10^120).](/images/go-maths-05-explosion-combinatoire.svg)
+![Nombre exact de suites légales à un, deux, trois, quatre et cinq demi-coups depuis la position initiale.](/images/go-maths-05-explosion-combinatoire.svg)
 
-![Théorème de Zermelo (1913) : aux échecs, une seule des trois issues (gain blanc, gain noir, nulle) est théoriquement déterminée.](/images/go-maths-03-zermelo-jeu-determine.svg)
+![Remontée des valeurs d’un jeu fini et déterministe à information parfaite, avec gain, perte ou nulle.](/images/go-maths-03-zermelo-jeu-determine.svg)
 
 ## Probabilités et analyse dans le jeu d'échecs
 
@@ -162,11 +163,11 @@ Le score vaut 1, 0,5 ou 0 selon le résultat. Une espérance de 0,5 n’est donc
 <div data-pytrace></div>
 
 ```python
-def proba_elo(ra: int, rb: int) -> float:
+def score_attendu_elo(ra: int, rb: int) -> float:
     return 1 / (1 + 10 ** ((rb - ra) / 400))
 
-print(round(proba_elo(1800, 2000), 3))  # ≈ 0.240
-print(round(proba_elo(2000, 2000), 3))  # 0.500
+print(round(score_attendu_elo(1800, 2000), 3))  # ≈ 0.240
+print(round(score_attendu_elo(2000, 2000), 3))  # 0.500
 ```
 
 La mise à jour des cotes après chaque partie obéit à une règle simple :
@@ -187,20 +188,20 @@ Les bases de données de parties, comme les téléchargements publics de Lichess
 SELECT
   ouverture,
   COUNT(*) AS nb_parties,
-  ROUND(100.0 * SUM(CASE WHEN resultat = '1-0' THEN 1 ELSE 0 END) / COUNT(*), 1) AS pct_blanc
+  ROUND(100.0 * AVG(CASE resultat WHEN '1-0' THEN 1.0 ELSE 0.0 END), 1) AS pct_victoires_blanches,
+  ROUND(AVG(CASE resultat WHEN '1-0' THEN 1.0 WHEN '1/2-1/2' THEN 0.5 ELSE 0.0 END), 3) AS score_moyen_blanc
 FROM parties
+WHERE resultat IN ('1-0', '1/2-1/2', '0-1')
 GROUP BY ouverture
-ORDER BY nb_parties DESC
+ORDER BY nb_parties DESC, ouverture
 LIMIT 10;
 ```
 
-Par exemple, si une base sélectionnée contient 40 % de victoires blanches, 30 % de nulles et 30 % de victoires noires après une ouverture, ces fréquences décrivent cet échantillon. Ce sont ici des proportions fictives pour expliquer le calcul, pas des statistiques vérifiées d'une ouverture réelle.
+Pour tester la requête, crée un échantillon fictif de onze parties étiquetées « Italienne ». Quatre se terminent par un gain blanc, trois par une nulle, trois par un gain noir. La dernière porte le marqueur `*`, que la [spécification PGN](https://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm#c8.1.1.7) réserve aux parties dont le résultat est indéterminé, par exemple une partie encore en cours. Le filtre retient dix parties qui ont un résultat connu. Les gains blancs représentent 4/10, soit 40 %. Les points des Blancs totalisent 4 + 3 × 0,5 = 5,5, soit un score moyen de 0,55 point par partie. En supprimant le filtre, les deux branches `ELSE` compteraient l’issue inconnue comme un zéro. Avant de lancer le calcul, essaie de prédire les deux valeurs erronées sur onze parties, puis vérifie-les avec SQLite.
 
 Un échantillon plus grand ne supprime pas les biais de sélection. Le niveau, la cadence et la période peuvent modifier les fréquences ; elles ne convergent pas automatiquement vers une probabilité universelle de l'ouverture. Après 1.e4 e5 2.Cf3 Cc6, plusieurs ouvertures restent possibles : l'Italienne se précise avec 3.Fc4.
 
 
-
-![Le problème du cavalier comme chemin hamiltonien dans un graphe : visiter chaque case une seule fois.](/images/go-maths-04-cavalier-hamiltonien.svg)
 
 ## L'intelligence artificielle et les échecs : une révolution mathématique
 
@@ -208,7 +209,7 @@ Un échantillon plus grand ne supprime pas les biais de sélection. Le niveau, l
 
 La question naturelle après le calcul du nombre de Shannon est : comment un ordinateur peut-il jouer aux échecs si l'arbre complet des parties est inexplorable ? Une réponse est la recherche **minimax à profondeur limitée**, associée à une évaluation. Il faut distinguer cet algorithme sur un arbre du théorème minimax de von Neumann pour les jeux à somme nulle : le nom commun ne rend pas leurs énoncés interchangeables.
 
-Le principe est simple : à chaque nœud de l'arbre, le joueur dont c'est le tour cherche à **maximiser** son évaluation (si c'est lui) ou à **minimiser** celle de l'adversaire (si c'est l'adversaire). L'algorithme explore l'arbre en alternant ces deux opérations, d'où le nom « min-max ».
+Fixe la convention avant de remplir l’arbre. Si les scores sont exprimés du point de vue des Blancs, les Blancs choisissent le maximum et les Noirs le minimum de ces mêmes scores. L'algorithme explore l'arbre en alternant ces deux opérations, d'où le nom « min-max ».
 
 Dans une position complexe, on n’atteint généralement pas toutes les positions terminales dans le temps disponible. Une feuille à profondeur limitée n’est pas nécessairement un mat ni une fin de partie. On s'arrête à une profondeur fixe et on applique une **fonction d'évaluation** qui donne une valeur numérique à chaque position intermédiaire (matériel restant, contrôle de l'espace, sécurité du roi...). Cette fonction est l'intelligence du programme : deux moteurs avec le même minimax mais des fonctions d'évaluation différentes auront des forces très différentes.
 
@@ -280,9 +281,11 @@ Reformulé en théorie des graphes, c'est un problème de **chemin hamiltonien**
 
 La réponse est **oui** : il existe des tours du cavalier sur l'échiquier standard. On en connaît des milliers (Leonard Euler, au XVIIIe siècle, a été l'un des premiers à les étudier systématiquement). Le graphe des déplacements du cavalier a des propriétés intéressantes : chaque case de coin n'a que 2 voisins, une case de centre peut en avoir jusqu'à 8. La non-uniformité du degré des sommets est précisément ce qui rend la recherche difficile.
 
-**La règle de Warnsdorff** (1823) est un heuristique qui permet souvent de trouver un tour du cavalier rapidement : depuis la case actuelle, toujours aller vers la case qui a le **moins de successeurs encore non visités**. C'est un algorithme glouton (greedy) : on prend localement la meilleure décision, et empiriquement cela conduit souvent à la solution globale, bien qu'aucune preuve générale d'optimalité ne soit connue.
+**La règle de Warnsdorff** suggère de jouer vers la case qui offre le moins de sorties encore libres. Elle sert à ordonner les essais. Si plusieurs cases sont à égalité, le choix entre elles peut modifier la suite. Un programme qui cherche systématiquement une solution doit pouvoir revenir sur un choix qui aboutit à une impasse.
 
-Pour un Grand Oral, tu peux montrer les 3 ou 4 premiers coups d'un tour du cavalier sur un mini-échiquier 5×5 (plus simple à dessiner au tableau), en expliquant à chaque étape que tu appliques la règle de Warnsdorff. C'est une démonstration visible, interactive, et qui mobilise des notions de graphes accessibles.
+Le dessin numéroté donne un tour complet que tu peux contrôler, saut après saut. Pour expliquer comment on le cherche, dessine cinq colonnes a à e et cinq rangées 1 à 5. Depuis a1, le cavalier peut rejoindre b3 ou c2. Après a1–b3, compte les sorties libres : a5, c1, c5, d2 et d4. La case a5 est un bon essai : après son occupation, son seul voisin encore libre est c4. Tu peux donc défendre un choix local concret. Il reste vingt-deux cases à visiter après a1, b3, a5. En suivant les numéros jusqu’à 25 sur la figure, tu peux vérifier que cet essai particulier se prolonge en un tour complet.
+
+![Le problème du cavalier comme chemin hamiltonien dans un graphe : visiter chaque case une seule fois.](/images/go-maths-04-cavalier-hamiltonien.svg)
 
 ### L'analyse des coups et l'optimisation des stratégies
 
@@ -294,11 +297,11 @@ La courbe logistique présentée ici modélise un score attendu. Elle ne garanti
 
 ## Comment les mathématiques aident à classer les joueurs d'échecs
 
-Pour boucler la boucle sur le classement Elo, il est utile d'expliquer sa construction historique. [Arpad Elo](https://fr.wikipedia.org/wiki/Arpad_Elo) était professeur de physique. Pour cet exposé, retiens surtout le modèle présenté : une différence de cotes sert à estimer un score attendu. Ne confonds pas ce score avec la probabilité de victoire et ne présente pas la logistique pédagogique comme une description exacte du règlement FIDE.
+Pour tester les prévisions sur un fichier de parties, calcule le score attendu des Blancs avec les **cotes avant la partie**, puis le score observé à partir du résultat. Si tu utilises une cote déjà mise à jour après la ronde, tu laisses le résultat à prédire entrer dans le calcul. Note la période, la cadence et le traitement des parties dont le résultat manque.
 
-Le modèle est **ordonné** : une cote plus élevée donne un score attendu plus élevé contre un même adversaire. Il est **adaptatif** : à coefficient identique, un résultat supérieur à l’attente augmente la cote. Cela ne rend pas les résultats transitifs et ne prouve pas une calibration parfaite pour toute population ; cette dernière se mesure sur des données définies.
+Essaie sur quatre parties fictives pour lesquelles le modèle donne à chaque fois 0,60 point aux Blancs. Le total prévu atteint 2,40 points. Avec deux gains, une nulle et une défaite, les Blancs obtiennent 2,50 points. L’écart moyen vaut (2,50 − 2,40) / 4 = 0,025 point par partie. Peux-tu en conclure que le modèle sous-estime généralement les Blancs ? Cet échantillon de quatre parties ne décrit que ces quatre observations. Un cinquième résultat peut même renverser le signe : une défaite de plus avec le même score attendu ferait passer le total prévu à 3,00 points pour 2,50 obtenus.
 
-Le classement Elo a depuis été repris dans de nombreux autres domaines : jeux vidéo compétitifs (League of Legends, échecs en ligne), matchs de football (FIFA World Rankings), évaluation de modèles d'IA, et même systèmes de vote par comparaisons par paires en psychologie sociale. Signaler cela au jury montre que tu as compris la **portée générale** du modèle, pas seulement son application aux échecs.
+Sur une base plus grande, regroupe les parties par intervalles de score attendu et compte les parties dans chaque intervalle. Compare le score réellement obtenu à la moyenne des prévisions de son groupe. Deux groupes peuvent s’écarter du modèle en sens opposés et leurs écarts se compenser dans le total : c’est ce que le découpage permet d’observer. Tu relies ainsi une question de calibration à l’organisation de la table et aux opérations de regroupement étudiées en NSI.
 
 ## Trois problématiques transversales prêtes à l'emploi
 
@@ -313,7 +316,7 @@ Le classement Elo a depuis été repris dans de nombreux autres domaines : jeux 
 
 ## Structurer ton Grand Oral en dix minutes
 
-Choisis un pont central plutôt que de développer les trois au même niveau. Pour la méthode générale, consulte le [guide toutes spécialités](/fr/blog/guide-grand-oral-echecs-toutes-specialites/). Pour un exposé centré sur le code, utilise le [guide NSI](/fr/blog/guide-grand-oral-echecs-nsi/) ; pour les calculs, le [guide Maths](/fr/blog/grand-oral-maths-spe-echecs/).
+Choisis un lien central parmi les trois du tableau. Pour la méthode générale, consulte le [guide toutes spécialités](/fr/blog/guide-grand-oral-echecs-toutes-specialites/). Pour un exposé centré sur le code, utilise le [guide NSI](/fr/blog/guide-grand-oral-echecs-nsi/) ; pour les calculs, le [guide Maths](/fr/blog/grand-oral-maths-spe-echecs/).
 
 Voici une proposition de découpage à chronométrer :
 
@@ -326,7 +329,7 @@ Ce découpage totalise dix minutes. Le ministère prévoit ensuite dix minutes d
 
 ## Anticiper le jury transversal Maths+NSI
 
-Un jury transversal peut interroger dans les deux directions. Voici les cinq questions les plus probables et leurs réponses synthétiques :
+Un jury transversal peut interroger dans les deux directions. Voici les cinq questions d’entraînement et leurs réponses synthétiques :
 
 **1. « Vous dites que la combinatoire explique le minimax : pouvez-vous préciser ce lien ? »**
 La croissance b^d rend une exploration exhaustive impraticable dans les budgets actuels pour de nombreuses positions. Minimax définit la remontée des scores sous l’hypothèse d’un adversaire optimal ; on l’utilise aussi sur de petits arbres faciles à résoudre. Pour jouer avec peu de temps, on limite la profondeur, on évalue les feuilles et on élague. La combinatoire motive ces adaptations sans prouver que minimax serait l’unique méthode possible.
@@ -344,7 +347,7 @@ Le contraste historique porte sur Stockfish 8 et AlphaZero dans l’étude de 20
 
 
 **5. « Quel est le rapport entre le chemin hamiltonien (Maths) et la DFS (NSI) ? »**
-Un parcours en profondeur (DFS) est exactement l'algorithme qui explore un graphe en cherchant un chemin hamiltonien par backtracking. Le graphe hamiltonien est l'objet mathématique ; la DFS est son implémentation informatique naturelle. C'est un exemple direct du pont Maths → NSI.
+Un parcours en profondeur classique marque les cases déjà rencontrées et peut visiter le graphe entier en revenant plusieurs fois sur ses pas. Pour le tour du cavalier, il faut conserver le chemin en cours. Quand une branche échoue, on retire sa dernière case du chemin et on la rend disponible pour une autre branche. Une case explorée dans un premier essai peut donc être utile dans un autre essai. La solution est attestée quand le chemin courant contient toutes les cases une seule fois.
 
 ## Conseils pour un Grand Oral réussi
 
@@ -358,7 +361,7 @@ Pour les notions du programme directement mobilisées (combinatoire, formule de 
 
 ### Anticiper les questions du jury
 
-Les cinq angles de question les plus probables sur ce sujet sont :
+Voici cinq angles pour tester ton explication :
 
 1. **« Pouvez-vous calculer numériquement le score attendu pour des cotes données ? »** → Prépare le calcul pour Ra=1800, Rb=2000, et pour Ra=2000, Rb=2000.
 
@@ -406,6 +409,10 @@ Et si l'on te demande pourquoi tu as choisi les échecs, la réponse honnête et
 
 ## Sources
 
+- Chess Programming Wiki. [Décomptes perft pour la position initiale](https://www.chessprogramming.org/Perft_Results).
+- Steven J. Edwards (coord.). [Spécification PGN, champ Result](https://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm#c8.1.1.7).
+- SQLite. [Fonctions d’agrégation AVG et COUNT](https://www.sqlite.org/lang_aggfunc.html).
+- NetworkX. [Énumération de chemins simples par recherche en profondeur](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.simple_paths.all_simple_paths.html).
 - Ministère de l’Éducation nationale (2026). *Baccalauréat : comment se passe le Grand oral ?* [Présentation officielle](https://www.education.gouv.fr/reussir-au-lycee/baccalaureat-comment-se-passe-le-grand-oral-100028).
 - Shannon, C. E. (1950). *Programming a Computer for Playing Chess*. Philosophical Magazine. [Article original](https://www.computerhistory.org/chess/doc-431614f453dde/).
 - FIDE (2024). *FIDE Rating Regulations*. [Score attendu et coefficients K](https://handbook.fide.com/chapter/B022024).

@@ -2552,8 +2552,8 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/grand-oral/grand-oral-mathematiques-echecs.md",
-      "sourceSha256": "6fc6555fea1b3aba2b0dace62bbb2323b0814b2c09d289925cafdca4e1f45ebc",
-      "summarySha256": "d067189977c13143da5e750f39813af31d4dac450bd57573b1e77ee718f1cc65",
+      "sourceSha256": "8b9d5637612dfd2c14f35676f7a791bee993216175f7a18edca1eb7f591c17c9",
+      "summarySha256": "22354718a37576be4d031a86bcd6e9c1a555d89369e926219be817a10561a2e7",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
         "regular": "6038a160b491e121c1f12c7bccb4a9c8730296e3adc1086a059404ed84b7451c",
@@ -2570,8 +2570,8 @@
       "codec": "h264",
       "sha256": "137b0d34eb14a47cf4ab1896e06728907feb4be0f7fc810b6bce1d669b3f427e",
       "posterSha256": "9273effffa480a99e46d42ec35dcf846c4dfc11b42a404a5ac4836f5379af4a5",
-      "htmlSha256": "2e4301dc5cc96df5da77b5fb0ead102edd5c7b2e9a984f6b430df04d6463f455",
-      "renderSignature": "5d68515ffe9ebface16323e2356f79d0ac4382bc4c30efcf87aec148bb5d3ad1",
+      "htmlSha256": "1f7b103c26f738330b6c9a23c1fdf01c92998a685fbe2503afce6430164848fe",
+      "renderSignature": "21f0b52c56ea729b425e8c9e8518ebfe50a737e7c4f5a36156c262c52591f014",
       "hero": {
         "src": "/images/blog/grand-oral-mathematiques-echecs-watermarked-hero.webp",
         "sha256": "f15a9fbd5c9ba0deabd9d0c05decf6768c90b69aff85ca989ebfd8ed63d8b2c0",
@@ -2617,7 +2617,52 @@
       },
       "noVoiceOver": true,
       "textOverflow": false,
-      "renderedAt": "2026-10-29T21:10:39.523Z"
+      "renderedAt": "2026-10-29T21:10:39.523Z",
+      "metadataReview": [
+        {
+          "kind": "editorial-metadata-only",
+          "reconciledAt": "2026-11-29T20:15:14.410Z",
+          "report": {
+            "path": "docs/corrections-editoriales/articles/grand-oral-mathematiques-echecs.md",
+            "sha256": "a1f954173db8ca0c8b854d54598b6b3023ae5807e1a3355313b61b179e0a9308"
+          },
+          "source": {
+            "path": "src/content/blog/grand-oral/grand-oral-mathematiques-echecs.md",
+            "before": "6fc6555fea1b3aba2b0dace62bbb2323b0814b2c09d289925cafdca4e1f45ebc",
+            "after": "8b9d5637612dfd2c14f35676f7a791bee993216175f7a18edca1eb7f591c17c9"
+          },
+          "summary": {
+            "before": "d067189977c13143da5e750f39813af31d4dac450bd57573b1e77ee718f1cc65",
+            "after": "22354718a37576be4d031a86bcd6e9c1a555d89369e926219be817a10561a2e7"
+          },
+          "title": {
+            "before": "Grand oral Maths + NSI : les échecs comme pont entre les deux spécialités",
+            "after": "Grand oral Maths + NSI : les échecs comme pont entre les deux spécialités"
+          },
+          "visualInputs": {
+            "before": "abbbf4ca8db2fc46524618f120bf595aeaed63d065115a3979f579fff146de42",
+            "after": "abbbf4ca8db2fc46524618f120bf595aeaed63d065115a3979f579fff146de42"
+          },
+          "html": {
+            "before": "2e4301dc5cc96df5da77b5fb0ead102edd5c7b2e9a984f6b430df04d6463f455",
+            "after": "1f7b103c26f738330b6c9a23c1fdf01c92998a685fbe2503afce6430164848fe"
+          },
+          "renderSignature": {
+            "before": "5d68515ffe9ebface16323e2356f79d0ac4382bc4c30efcf87aec148bb5d3ad1",
+            "after": "21f0b52c56ea729b425e8c9e8518ebfe50a737e7c4f5a36156c262c52591f014"
+          },
+          "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
+          "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
+          "studioSha256": "c9fda8c5e172f01495a8fe64edaeb1635d5cb7514bff15ca0c22ab85b4072be0",
+          "preservedMedia": {
+            "videoSha256": "137b0d34eb14a47cf4ab1896e06728907feb4be0f7fc810b6bce1d669b3f427e",
+            "posterSha256": "9273effffa480a99e46d42ec35dcf846c4dfc11b42a404a5ac4836f5379af4a5",
+            "renderedAt": "2026-10-29T21:10:39.523Z"
+          },
+          "visualValidation": "No new frame or sound review performed by this tool.",
+          "binaryValidation": "Binary bytes unchanged by this tool; existing verify.mjs remains required."
+        }
+      ]
     },
     {
       "slug": "guide-grand-oral-echecs-nsi",
