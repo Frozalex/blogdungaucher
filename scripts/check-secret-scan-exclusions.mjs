@@ -10,7 +10,9 @@ export async function checkedExclusions(root, files) {
   const git = args => execFileSync('git', args, {cwd: root, maxBuffer: 16 * 1024 * 1024});
   const patterns = [];
   for (const [file, expected] of Object.entries(files)) {
-    if (!/^media\/article-videos\/html\/[a-z0-9-]+\.html$/.test(file) || !/^[a-f0-9]{64}$/.test(expected)) {
+    const fingerprints = Array.isArray(expected) ? expected : [expected];
+    if (!/^media\/article-videos\/html\/[a-z0-9-]+\.html$/.test(file) || !fingerprints.length ||
+        !fingerprints.every(hash => typeof hash === 'string' && /^[a-f0-9]{64}$/.test(hash))) {
       throw Error('Invalid generated-image exception');
     }
     const objects = git(['rev-list', '--full-history', '--objects', '--all', '--', file]).toString().trim().split('\n').filter(Boolean);
@@ -18,12 +20,12 @@ export async function checkedExclusions(root, files) {
       const oid = object.split(' ', 1)[0];
       if (git(['cat-file', '-t', oid]).toString().trim() !== 'blob') continue;
       const digest = createHash('sha256').update(git(['cat-file', 'blob', oid])).digest('hex');
-      if (digest !== expected) throw Error('Generated HTML changed in Git history; review its secret-scan exception: ' + file);
+      if (!fingerprints.includes(digest)) throw Error('Generated HTML changed in Git history; review its secret-scan exception: ' + file);
     }
     // Check the working copy too; an uncommitted replacement is not trusted.
     try {
       const digest = createHash('sha256').update(await fs.readFile(path.join(root, file))).digest('hex');
-      if (digest !== expected) throw Error('Generated HTML changed in working tree: ' + file);
+      if (!fingerprints.includes(digest)) throw Error('Generated HTML changed in working tree: ' + file);
     } catch (error) {
       if (error.code !== 'ENOENT') throw error;
     }
