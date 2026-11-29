@@ -10,8 +10,8 @@ affiliate: true
 readingTime: "8 min"
 pillar: "Mathématiques"
 tags: ["théorie des jeux", "échecs", "mathématiques", "Nash", "minimax", "Zermelo", "stratégie dominante", "stratégie mixte", "science"]
-seoTitle: "Théorie des jeux aux échecs : Nash, minimax, Zermelo expliqués"
-seoDescription: "Minimax, équilibre de Nash, stratégies mixtes, théorème de Zermelo : la théorie des jeux appliquée aux échecs, des ouvertures à la préparation adverse."
+seoTitle: "Équilibre de Nash : du dilemme du prisonnier aux échecs"
+seoDescription: "Repère les meilleures réponses dans une matrice du dilemme du prisonnier, puis compare ce raisonnement avec le calcul des variantes aux échecs."
 ogImage: /images/og/theorie-des-jeux-aux-echecs-og.webp
 heroImage:
   src: /images/blog/theorie-des-jeux-aux-echecs-hero.webp
@@ -64,6 +64,19 @@ Russell et Norvig montrent aussi comment alpha-bêta évite d'explorer des branc
 ## Ce que Nash ajoute
 
 Nash (1951) étudie les équilibres dans les jeux non coopératifs. À un équilibre, aucun joueur ne peut améliorer son gain en changeant seul de stratégie, les stratégies des autres restant fixées.
+
+### Trouver un équilibre de Nash dans le dilemme du prisonnier
+
+Voici une matrice pédagogique. Chaque joueur choisit simultanément de coopérer ou de trahir. Dans chaque case, le premier nombre donne les points d’Alice et le second ceux de Benoît. Chacun préfère obtenir davantage de points.
+
+| Choix d’Alice | Benoît coopère | Benoît trahit |
+|---|---:|---:|
+| Alice coopère | (3, 3) | (0, 5) |
+| Alice trahit | (5, 0) | (1, 1) |
+
+Lis la première colonne. Si Benoît coopère, Alice gagne 5 points en trahissant et 3 en coopérant. Dans la seconde colonne, elle gagne 1 point en trahissant et 0 en coopérant. La même comparaison sur chaque ligne conduit Benoît à trahir. Dans la case (1, 1), changer seul fait passer le joueur de 1 à 0. C’est un équilibre de Nash. Pourtant, tous deux préféreraient les 3 points de la coopération mutuelle. Pour y parvenir à partir de (1, 1), il faudrait que les deux changent de décision. [Analyse du dilemme dans la Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/prisoner-dilemma/).
+
+Que devient ce raisonnement sur l’échiquier ? Les Noirs voient le premier coup des Blancs avant de répondre. Ils peuvent prévoir une défense contre 1.e4 et une autre contre 1.d4. Pour comparer deux premiers coups, il faut donc examiner la meilleure réponse disponible **après chacun d’eux**. C’est le passage d’une case de la matrice à un arbre de variantes. De plus, dans le modèle échiquéen à somme nulle, les deux camps ne peuvent pas améliorer ensemble leur score comme Alice et Benoît en passant de (1, 1) à (3, 3).
 
 Une stratégie est ici un plan complet qui indique quoi faire dans les situations pertinentes. Un premier coup isolé ou une ouverture populaire ne constitue pas à lui seul une preuve d'équilibre. Une variante évaluée « égale » par un moteur peut rester mal comprise ou changer d'évaluation avec une analyse plus profonde.
 
