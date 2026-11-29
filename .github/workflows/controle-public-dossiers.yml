@@ -1,0 +1,45 @@
+name: Contrôle public des douze dossiers
+on:
+  push:
+    branches: ["editorial/recherches-lecteurs-novembre"]
+permissions: {}
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Vérifier les titres publics et la fiche PDF
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, html.parser, time, urllib.request
+          pages = [["fr/blog/echecs-alphazero-stockfish","AlphaZero de DeepMind : quels jeux maîtrise-t-il et comment joue-t-il aux échecs ?"],["en/blog/chess-and-memory","Chess and Memory: The Chase and Simon Chess Experiment"],["pt-br/blog/quanto-ganha-jogador-de-xadrez","Quanto ganha um jogador de xadrez profissional? Prêmios e renda"],["nl/blog/algoritmische-complexiteit-schaken","Hoeveel schaakposities zijn er? Shannons schatting uitgelegd"],["nl/blog/schaken-en-geld","Magnus Carlsens vermogen: wat laten de openbare cijfers zien?"],["en/blog/chess-40-40-20-rule","The 40-40-20 Chess Rule: A One-Hour Training Plan"],["fr/blog/echecs-et-argent","Fortune de Magnus Carlsen : que sait-on de ses gains aux échecs ?"],["en/blog/chess-and-money","How Much Does Magnus Carlsen Make? Chess Earnings Explained"],["fr/blog/minimax-aux-echecs","Algorithme minimax aux échecs : un exemple calculé coup par coup"],["en/blog/chess-and-disability","How to Play Chess with a Disability: Boards, Clocks and Support"],["fr/blog/sujet-grand-oral-maths-elo-probabilites","Sujet de Grand Oral maths : probabilités, classement Elo et échecs"],["fr/blog/theorie-des-jeux-aux-echecs","Équilibre de Nash : du dilemme du prisonnier aux échecs"]]
+          origin = "https://blogdungaucher.com/"
+          class Metadata(html.parser.HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.t = self.description = ""
+                  self.intitle = False
+              def handle_starttag(self,tag,attrs):
+                  a = dict(attrs)
+                  if tag == "title": self.intitle = True
+                  if tag == "meta" and a.get("name") == "description": self.description = a.get("content","")
+              def handle_endtag(self,tag):
+                  if tag == "title": self.intitle = False
+              def handle_data(self,s):
+                  if self.intitle: self.t += s
+          def check(pair):
+              path, expected = pair
+              try:
+                  req=urllib.request.Request(origin+path+"/",headers={"Cache-Control":"no-cache","User-Agent":"BlogPublicationCheck/1.0"})
+                  with urllib.request.urlopen(req,timeout=18) as f: body=f.read().decode()
+                  m=Metadata(); m.feed(body)
+                  return expected in m.t and bool(m.description), path, m.t
+              except Exception as e: return False,path,str(e)
+          for attempt in range(14):
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(check,pages))
+              for ok,path,title in results: print("OK" if ok else "ATTENTE",path,title,flush=True)
+              if all(row[0] for row in results): break
+              if attempt < 13: time.sleep(30)
+          else: raise SystemExit("Certaines pages attendent encore la version validée")
+          with urllib.request.urlopen(origin+"pdfs/sujet-grand-oral-maths-elo-probabilites.pdf",timeout=15) as f: assert f.read(5)==b"%PDF-"
+          PY
