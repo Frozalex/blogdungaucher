@@ -1037,8 +1037,8 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-      "sourceSha256": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
-      "summarySha256": "6efb2e4e3bf456b3f4f515f728f85fc9880063112b27dfda36759a861be8c1fc",
+      "sourceSha256": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
+      "summarySha256": "4658611a67e371fb6932691c2af0eb820b07ce7c7f361fe58fc546df2ba09fde",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
         "regular": "6038a160b491e121c1f12c7bccb4a9c8730296e3adc1086a059404ed84b7451c",
@@ -1055,8 +1055,8 @@
       "codec": "h264",
       "sha256": "c53fec2cf89442a4ffb62fa21c4a87af0cfe6735d35781e38de73d4f9befc4d5",
       "posterSha256": "af859d38b32221e02cd31944a81a319b157793c8919e98bf9f7985679d143b8e",
-      "htmlSha256": "5114024fe1afce6d94471d23d958128d4e7a239e07c695315c68608e339277e9",
-      "renderSignature": "2768811ca662e6a71b35527366ada0d8776b159c36108bd2ca3da56adc886cea",
+      "htmlSha256": "16ac2183f69ce93a20e106e53dc761d08ae0a9065bec90da2c599cf5fbd14136",
+      "renderSignature": "d883e4956399a71cd73fddf06e7fd397bb03752cee718a62aa593772fbbcd1e8",
       "hero": {
         "src": "/images/blog/echecs-et-enfants-hero.webp",
         "sha256": "0dad3002efa905e4eb560d9510466eeb215a9f8119751ea93a31445f71ca407d",
@@ -1102,7 +1102,52 @@
       },
       "noVoiceOver": true,
       "textOverflow": false,
-      "renderedAt": "2026-10-29T21:40:16.664Z"
+      "renderedAt": "2026-10-29T21:40:16.664Z",
+      "metadataReview": [
+        {
+          "kind": "editorial-metadata-only",
+          "reconciledAt": "2026-11-29T23:10:48.037Z",
+          "report": {
+            "path": "docs/audits-editoriaux/2026-11-29-audit-27-relecture-videos.md",
+            "sha256": "f5e13ba61b791b680dd7f5308135a013041f629acfaee630bd802ca6d41c3841"
+          },
+          "source": {
+            "path": "src/content/blog/societe/echecs-et-enfants.md",
+            "before": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+            "after": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977"
+          },
+          "summary": {
+            "before": "6efb2e4e3bf456b3f4f515f728f85fc9880063112b27dfda36759a861be8c1fc",
+            "after": "4658611a67e371fb6932691c2af0eb820b07ce7c7f361fe58fc546df2ba09fde"
+          },
+          "title": {
+            "before": "Apprendre les échecs aux enfants : une découverte à leur rythme",
+            "after": "Apprendre les échecs aux enfants : une découverte à leur rythme"
+          },
+          "visualInputs": {
+            "before": "0a580364d89c628f0c5382b3436e55fa3f60f2047c54c8ad99375d7834b2c49a",
+            "after": "0a580364d89c628f0c5382b3436e55fa3f60f2047c54c8ad99375d7834b2c49a"
+          },
+          "html": {
+            "before": "5114024fe1afce6d94471d23d958128d4e7a239e07c695315c68608e339277e9",
+            "after": "16ac2183f69ce93a20e106e53dc761d08ae0a9065bec90da2c599cf5fbd14136"
+          },
+          "renderSignature": {
+            "before": "2768811ca662e6a71b35527366ada0d8776b159c36108bd2ca3da56adc886cea",
+            "after": "d883e4956399a71cd73fddf06e7fd397bb03752cee718a62aa593772fbbcd1e8"
+          },
+          "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
+          "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
+          "studioSha256": "c9fda8c5e172f01495a8fe64edaeb1635d5cb7514bff15ca0c22ab85b4072be0",
+          "preservedMedia": {
+            "videoSha256": "c53fec2cf89442a4ffb62fa21c4a87af0cfe6735d35781e38de73d4f9befc4d5",
+            "posterSha256": "af859d38b32221e02cd31944a81a319b157793c8919e98bf9f7985679d143b8e",
+            "renderedAt": "2026-10-29T21:40:16.664Z"
+          },
+          "visualValidation": "No new frame or sound review performed by this tool.",
+          "binaryValidation": "Binary bytes unchanged by this tool; existing verify.mjs remains required."
+        }
+      ]
     },
     {
       "slug": "echecs-et-femmes",
@@ -1815,8 +1860,8 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-      "sourceSha256": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
-      "summarySha256": "854e069aa522427891e873f032ae88dac2acc7c66544f4ed85e4bdfa553945da",
+      "sourceSha256": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
+      "summarySha256": "32f6cf60ff03458dd824ea6da20843f3149b8beeb8c563acabc2b10cfbe4f322",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
         "regular": "6038a160b491e121c1f12c7bccb4a9c8730296e3adc1086a059404ed84b7451c",
@@ -1833,8 +1878,8 @@
       "codec": "h264",
       "sha256": "5c2e1dfd6d1d90b132b5eb4e778695af55a9804c2e0b5b3e59d9fa266acc0b03",
       "posterSha256": "2a40d9d71fd1408a4b23471b9581cdec1676ba737b611d4543ce8149bf216d9a",
-      "htmlSha256": "41d7b2a324dec463b8865fe6839e2e14d1aea06d9fda890b64b7bb947297936d",
-      "renderSignature": "98987d330914d88a01be51ab2a75264e5f41ddd5e6ae1a47a972b2e5e765d341",
+      "htmlSha256": "32afc48d070436b1b7565df2a88ec2b432d5d20a7a49989ffed0c49e0daf1415",
+      "renderSignature": "5155c23db06582fff1ff53310a25d84abfc3978c51ad8de43c230ffc144331ff",
       "hero": {
         "src": "/images/blog/echecs-religion-et-interdit-hero.webp",
         "sha256": "db7f54843efd1d0df9fcb85faac396a0af32a6567516670bff5798ae5f5e7b24",
@@ -1913,6 +1958,49 @@
           "renderSignature": {
             "before": "d96d0a32e01872c0b8873940516cf1e9c7eab6c9e7cb2309d1c280d84d69ff2d",
             "after": "98987d330914d88a01be51ab2a75264e5f41ddd5e6ae1a47a972b2e5e765d341"
+          },
+          "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
+          "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
+          "studioSha256": "c9fda8c5e172f01495a8fe64edaeb1635d5cb7514bff15ca0c22ab85b4072be0",
+          "preservedMedia": {
+            "videoSha256": "5c2e1dfd6d1d90b132b5eb4e778695af55a9804c2e0b5b3e59d9fa266acc0b03",
+            "posterSha256": "2a40d9d71fd1408a4b23471b9581cdec1676ba737b611d4543ce8149bf216d9a",
+            "renderedAt": "2026-10-29T21:44:39.347Z"
+          },
+          "visualValidation": "No new frame or sound review performed by this tool.",
+          "binaryValidation": "Binary bytes unchanged by this tool; existing verify.mjs remains required."
+        },
+        {
+          "kind": "editorial-metadata-only",
+          "reconciledAt": "2026-11-29T23:10:48.037Z",
+          "report": {
+            "path": "docs/audits-editoriaux/2026-11-29-audit-27-relecture-videos.md",
+            "sha256": "f5e13ba61b791b680dd7f5308135a013041f629acfaee630bd802ca6d41c3841"
+          },
+          "source": {
+            "path": "src/content/blog/societe/echecs-religion-et-interdit.md",
+            "before": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+            "after": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d"
+          },
+          "summary": {
+            "before": "854e069aa522427891e873f032ae88dac2acc7c66544f4ed85e4bdfa553945da",
+            "after": "32f6cf60ff03458dd824ea6da20843f3149b8beeb8c563acabc2b10cfbe4f322"
+          },
+          "title": {
+            "before": "Échecs et religion : mille ans d'interdits, de fatwas et de réhabilitations",
+            "after": "Échecs et religion : mille ans d'interdits, de fatwas et de réhabilitations"
+          },
+          "visualInputs": {
+            "before": "5c70aac587599e600a21bac5b28e593f5d74d943714d68021ab50463cb870fcb",
+            "after": "5c70aac587599e600a21bac5b28e593f5d74d943714d68021ab50463cb870fcb"
+          },
+          "html": {
+            "before": "41d7b2a324dec463b8865fe6839e2e14d1aea06d9fda890b64b7bb947297936d",
+            "after": "32afc48d070436b1b7565df2a88ec2b432d5d20a7a49989ffed0c49e0daf1415"
+          },
+          "renderSignature": {
+            "before": "98987d330914d88a01be51ab2a75264e5f41ddd5e6ae1a47a972b2e5e765d341",
+            "after": "5155c23db06582fff1ff53310a25d84abfc3978c51ad8de43c230ffc144331ff"
           },
           "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
           "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
@@ -3881,8 +3969,8 @@
       "draft": false,
       "noindex": false,
       "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-      "sourceSha256": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
-      "summarySha256": "30cfcccf9762b4426056d0ef1b3a186d605cee1e45fac7cfd232b8e4ffbdf30f",
+      "sourceSha256": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
+      "summarySha256": "49e4bd4af28b367227e0553da2a8032d26049bda5bf223e571fdf020630dd62d",
       "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
       "fonts": {
         "regular": "6038a160b491e121c1f12c7bccb4a9c8730296e3adc1086a059404ed84b7451c",
@@ -3899,8 +3987,8 @@
       "codec": "h264",
       "sha256": "03f24e7016fb9a9450a40b9bc656f92b7fa2083e74d1bdb53576fc53b31861d7",
       "posterSha256": "cac9867fe4273586de96e50ff020d707dfc3a742e71ff21c9d8ffaf8c957bb91",
-      "htmlSha256": "2e3204fb6f278b8487375f20fb3a152c995bad3715e9a661fb7aaa11c4a5a86b",
-      "renderSignature": "63af847f5e99862863aa5b261071829562d835ed8d69c3976f0a3a1174eb8210",
+      "htmlSha256": "07585049bf978d076c46850dab262b4f7320c8513f0dfc0000fc7d858680f3d1",
+      "renderSignature": "dec7a096b41048e969e942aa82ebd0db3b94a8302cb7ddd370c3678ec0f9ce19",
       "hero": {
         "src": "/images/blog/pourquoi-echecs-probleme-mathematique-impossible-et-ia-watermarked-hero.webp",
         "sha256": "d860e98c3012870c76cb15194f346f26fbf03a821496512797cfe73c2b9110d1",
@@ -3946,7 +4034,52 @@
       },
       "noVoiceOver": true,
       "textOverflow": false,
-      "renderedAt": "2026-10-29T21:32:50.204Z"
+      "renderedAt": "2026-10-29T21:32:50.204Z",
+      "metadataReview": [
+        {
+          "kind": "editorial-metadata-only",
+          "reconciledAt": "2026-11-29T23:10:48.037Z",
+          "report": {
+            "path": "docs/audits-editoriaux/2026-11-29-audit-27-relecture-videos.md",
+            "sha256": "f5e13ba61b791b680dd7f5308135a013041f629acfaee630bd802ca6d41c3841"
+          },
+          "source": {
+            "path": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
+            "before": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+            "after": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a"
+          },
+          "summary": {
+            "before": "30cfcccf9762b4426056d0ef1b3a186d605cee1e45fac7cfd232b8e4ffbdf30f",
+            "after": "49e4bd4af28b367227e0553da2a8032d26049bda5bf223e571fdf020630dd62d"
+          },
+          "title": {
+            "before": "Pourquoi les échecs sont un problème mathématique (presque) impossible et comment l'IA s'en sort quand même",
+            "after": "Pourquoi les échecs sont un problème mathématique (presque) impossible et comment l'IA s'en sort quand même"
+          },
+          "visualInputs": {
+            "before": "c749f48a4c3d7ebfc4edd04b4a22704e4163993db25dc43780821497559d2726",
+            "after": "c749f48a4c3d7ebfc4edd04b4a22704e4163993db25dc43780821497559d2726"
+          },
+          "html": {
+            "before": "2e3204fb6f278b8487375f20fb3a152c995bad3715e9a661fb7aaa11c4a5a86b",
+            "after": "07585049bf978d076c46850dab262b4f7320c8513f0dfc0000fc7d858680f3d1"
+          },
+          "renderSignature": {
+            "before": "63af847f5e99862863aa5b261071829562d835ed8d69c3976f0a3a1174eb8210",
+            "after": "dec7a096b41048e969e942aa82ebd0db3b94a8302cb7ddd370c3678ec0f9ce19"
+          },
+          "pipelineHash": "13e2e55c76c7b931aaa873ed9f618a7cb62221f0156a1693b5707a87f90ebd24",
+          "preparationHash": "d4610fabf2ccf16395ed95e304de38412645746655bd61311dca452323778bb4",
+          "studioSha256": "c9fda8c5e172f01495a8fe64edaeb1635d5cb7514bff15ca0c22ab85b4072be0",
+          "preservedMedia": {
+            "videoSha256": "03f24e7016fb9a9450a40b9bc656f92b7fa2083e74d1bdb53576fc53b31861d7",
+            "posterSha256": "cac9867fe4273586de96e50ff020d707dfc3a742e71ff21c9d8ffaf8c957bb91",
+            "renderedAt": "2026-10-29T21:32:50.204Z"
+          },
+          "visualValidation": "No new frame or sound review performed by this tool.",
+          "binaryValidation": "Binary bytes unchanged by this tool; existing verify.mjs remains required."
+        }
+      ]
     },
     {
       "slug": "psychologie-de-la-persuasion-aux-echecs",

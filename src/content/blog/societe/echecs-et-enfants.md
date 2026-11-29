@@ -30,6 +30,8 @@ faq: [{"question": "À quel âge un enfant peut-il commencer les échecs ?", "an
 
 Le point de départ le plus utile est une invitation : regarder, essayer, poser des questions, puis choisir de continuer ou de s'arrêter. Ce guide propose des idées d'initiation à adapter, avec une distinction essentielle entre apprendre les échecs et obtenir un bénéfice général sur les notes, la mémoire ou l'intelligence.
 
+Pour commencer, posez une tour en a1 sur un échiquier vide. L’enfant peut-il atteindre c3 en deux coups ? Essayez par a3, puis cherchez le second chemin, par c1. Posez ensuite un obstacle en b1 : lequel des deux chemins reste ouvert ?
+
 ## Ce qu'on peut observer avant de proposer une activité
 
 Les éléments suivants servent à ajuster une séance. Ce ne sont ni un test de développement ni des conditions médicales à remplir pour avoir le droit de jouer.

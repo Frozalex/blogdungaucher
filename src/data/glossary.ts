@@ -779,6 +779,20 @@ export const glossaryTerms: GlossaryTerm[] = [
     ]
   },
   {
+    "letter": "Q",
+    "slug": "qui-perd-gagne",
+    "title": "Qui perd gagne (antichess)",
+    "cat": "echecs",
+    "def": "Variante dans laquelle toute prise disponible est obligatoire. Si plusieurs prises sont possibles, le joueur choisit laquelle effectuer. Selon les règles de Lichess, le premier joueur qui a perdu toutes ses pièces ou qui n’a plus de coup légal gagne.",
+    "example": "Il ne reste que ta tour blanche en a1 et un pion noir en a4. Aux Blancs de jouer. Les cases a2 et a3 sont libres : ta tour doit prendre en a4. Les Noirs gagnent alors, puisque tu viens de capturer leur dernière pièce.",
+    "related": ["pat"],
+    "articles": [],
+    "source": {
+      "label": "Règles de la variante sur Lichess",
+      "href": "https://lichess.org/variant/antichess"
+    }
+  },
+  {
     "letter": "R",
     "slug": "resilience",
     "title": "Résilience",

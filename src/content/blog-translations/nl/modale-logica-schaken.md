@@ -30,7 +30,7 @@ De [semantiek van mogelijke werelden](https://nl.wikipedia.org/wiki/Mogelijke-we
 
 De [variantenboom van een schaakpartij](/nl/blog/algoritmische-complexiteit-schaken/#de-spelenboom-en-de-vloek-van-de-combinatorische-explosie) is precies een structuur van mogelijke werelden in Kripke's zin. Elke stelling is een wereld. De toegankelijkheidsrelatie is: "je kunt deze stelling vanuit de andere bereiken met een legale zet."
 
-Vanuit de beginpositie is een immense verzameling werelden (stellingen) toegankelijk. Naarmate de partij vordert, worden sommige werelden ontoegankelijk (de niet-gespeelde partijen), en worden nieuwe werelden toegankelijk (de bereikte stellingen).
+Vanuit de beginstelling zijn met één zet twintig stellingen bereikbaar. Een langere reeks zetten bereikt ook stellingen die geen directe opvolgers zijn. Naarmate de partij vordert, worden sommige werelden ontoegankelijk (de niet-gespeelde partijen), en worden nieuwe werelden toegankelijk (de bereikte stellingen).
 
 ### "Winnend als..." in modale logica
 
@@ -38,13 +38,13 @@ De formule "winnend als [voorwaarde]" is een voorwaardelijke modale formule. Ze 
 
 Laten we typische redeneringen ontleden:
 
-**"Ik kan mat in 3 forceren"** correspondeert met $\Diamond \text{mat}(3)$: er bestaat een toegankelijke wereld (een speellijn) waarbij ik in 3 zetten mat geef.
+**Mogelijk mat op de volgende zet.** Na 1.f3 e5 2.g4 kan zwart met 2...Dh4 mat geven. Zwart kan ook 2...a6 spelen. Mat is dus mogelijk op de volgende zet, maar volgt niet uit elke legale zet. Definieer je $P$ als ‘wit staat mat’, dan geldt hier $\Diamond P$, terwijl $\Box P$ onwaar is.
 
 **"Hij is gedwongen zijn pion te verliezen"** correspondeert met $\Box \text{pionverlies}$: in alle toegankelijke werelden voor hem (alle zijn legale zetten) verliest hij zijn pion. Geen enkele verdediging werkt.
 
-**"Als ik daar speel, moet hij zo antwoorden"** correspondeert met een modale implicatie: $\text{zet}_a \Rightarrow \Box_{tegenstander} \text{zet}_b$. Na mijn zet is in alle toegankelijke werelden voor de tegenstander de enige goede zet $\text{zet}_b$.
+**Een gedwongen antwoord.** Wie zegt dat de tegenstander maar één zet kan doen, moet controleren of alle andere zetten illegaal zijn. Misschien bedoelt de speler dat er maar één zet is die materiaalverlies voorkomt. In dat geval blijven de andere zetten legaal en verwijst het woord ‘moet’ naar het doel: het materiaal behouden.
 
-Deze formele vertaling is niet louter academisch. Ze preciseert wat "forceren" in schaken betekent. Een geforceerde overwinning is een noodzakelijke propositie ($\Box$) in de deelboom van de tegenantwoorden. Een idee dat "kan werken" is een mogelijke propositie ($\Diamond$) in die deelboom.
+Een geforceerd mat in drie vraagt méér dan één mooie lijn: de aanvaller moet een eerste zet hebben waarmee hij tegen elk legaal antwoord van de verdediger uiterlijk op zijn derde zet mat kan geven. Het vervolg mag per verdediging verschillen.
 
 ## Profylactisch redeneren en modale logica
 
@@ -62,13 +62,9 @@ In modale taal zei Nimzowitsch: men moet niet alleen naar actuele dreigingen kij
 
 ## De logica van de geforceerde variant
 
-Een geforceerde variant is in modale termen een keten van noodzakelijkheden. Elke zet van de tegenstander is gedwongen: in alle toegankelijke werelden voor hem is er slechts één redelijke zet. De geforceerde variant is dus een propositie van de vorm:
+Schrijf bij een matprobleem eerst de sleutelzet op. Heeft de verdediger daarna twee legale antwoorden, zet ze dan naast elkaar. Onder elk antwoord mag de aanvaller een andere voortzetting kiezen. Eén verdediging waarop geen tijdig mat volgt, is genoeg om de voorgestelde sleutel te verwerpen.
 
-$$\Box_{A}(\text{zet}_1) \Rightarrow \Box_{B}(\text{zet}_2) \Rightarrow \Box_{A}(\text{zet}_3) \Rightarrow \ldots \Rightarrow \text{mat}$$
-
-Een geforceerde variant vinden betekent deze keten van noodzakelijkheden bewijzen. Voor elk antwoord van de tegenstander (elke toegankelijke wereld voor hem) leidt de vervolging onvermijdelijk naar mat. De berekening van mat in n zetten is een verificatie van deze keten bij elke vertakking.
-
-Deze logica verklaart waarom schaakcomposities (problemen met een unieke oplossing) zo intellectueel veeleisend zijn. Ze vereisen de verificatie van een keten van noodzakelijkheden in alle deelbomen van de tegenantwoorden, zonder uitzondering. Één tegenvoetrpoed (een verdedigingszet die werkt in een niet-meegenomen wereld) maakt de hele oplossing ongeldig.
+Werk je van de bladeren terug naar de beginstelling, dan wisselt de vraag per kleur. Bij de aanvaller zoek je ten minste één zet die werkt. Bij de verdediger moet de aanval tegen alle legale zetten werken. Dat is precies het verschil tussen een mat dat je samen op het bord kunt krijgen en een mat dat één speler kan afdwingen.
 
 ## Zoegtswang en de logica van de verplichting
 

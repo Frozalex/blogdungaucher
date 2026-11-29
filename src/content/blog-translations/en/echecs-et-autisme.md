@@ -122,6 +122,8 @@ Ask privately whether the person wants potential partners to know anything pract
 
 Afterwards, the best first question may be about the chess: “Was there a position you wanted to show me?” If the player raises a problem with the room, ask what they would like changed. If they simply want another game, the organiser has learned something important too. Participation can have the ordinary, unremarkable meaning it has for other club members.
 
+If you also need a different way to read the board, move a piece or receive announcements, see the [guide to accessible chess equipment and tournament arrangements](/en/blog/chess-and-disability/).
+
 ## A possible hobby, without improvised diagnosis or treatment
 
 You cannot diagnose Morphy, Fischer or a contemporary player from playing style, isolation or a biography. Champions’ histories do not demonstrate an overrepresentation of autism. A passion for openings does not establish a diagnosis either.

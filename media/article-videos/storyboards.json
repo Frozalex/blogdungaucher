@@ -11554,7 +11554,7 @@
     "category": "science",
     "title": "Pourquoi les échecs sont un problème mathématique (presque) impossible et comment l'IA s'en sort quand même",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceSha256": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceSha256": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "scenes": [
       {
         "role": "hook",
@@ -11624,7 +11624,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "30cfcccf9762b4426056d0ef1b3a186d605cee1e45fac7cfd232b8e4ffbdf30f",
+    "summarySha256": "49e4bd4af28b367227e0553da2a8032d26049bda5bf223e571fdf020630dd62d",
     "duration": 94.79166666666667,
     "wordCount": 163,
     "compositionSeed": 97757667,
@@ -11648,7 +11648,7 @@
       "license": "Création originale"
     },
     "html": "html/pourquoi-echecs-probleme-mathematique-impossible-et-ia.html",
-    "htmlSha256": "2e3204fb6f278b8487375f20fb3a152c995bad3715e9a661fb7aaa11c4a5a86b",
+    "htmlSha256": "07585049bf978d076c46850dab262b4f7320c8513f0dfc0000fc7d858680f3d1",
     "video": "video/pourquoi-echecs-probleme-mathematique-impossible-et-ia.mp4",
     "poster": "posters/pourquoi-echecs-probleme-mathematique-impossible-et-ia.jpg",
     "status": "animation-prepared",
@@ -13444,7 +13444,7 @@
     "category": "societe",
     "title": "Apprendre les échecs aux enfants : une découverte à leur rythme",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceSha256": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceSha256": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "scenes": [
       {
         "role": "hook",
@@ -13514,7 +13514,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "6efb2e4e3bf456b3f4f515f728f85fc9880063112b27dfda36759a861be8c1fc",
+    "summarySha256": "4658611a67e371fb6932691c2af0eb820b07ce7c7f361fe58fc546df2ba09fde",
     "duration": 97,
     "wordCount": 167,
     "compositionSeed": 2008384580,
@@ -13538,7 +13538,7 @@
       "license": null
     },
     "html": "html/echecs-et-enfants.html",
-    "htmlSha256": "5114024fe1afce6d94471d23d958128d4e7a239e07c695315c68608e339277e9",
+    "htmlSha256": "16ac2183f69ce93a20e106e53dc761d08ae0a9065bec90da2c599cf5fbd14136",
     "video": "video/echecs-et-enfants.mp4",
     "poster": "posters/echecs-et-enfants.jpg",
     "status": "animation-prepared",
@@ -14494,7 +14494,7 @@
     "category": "societe",
     "title": "Échecs et religion : mille ans d'interdits, de fatwas et de réhabilitations",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceSha256": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceSha256": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "scenes": [
       {
         "role": "hook",
@@ -14564,7 +14564,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "854e069aa522427891e873f032ae88dac2acc7c66544f4ed85e4bdfa553945da",
+    "summarySha256": "32f6cf60ff03458dd824ea6da20843f3149b8beeb8c563acabc2b10cfbe4f322",
     "duration": 102.29166666666667,
     "wordCount": 174,
     "compositionSeed": 3543777849,
@@ -14588,7 +14588,7 @@
       "license": null
     },
     "html": "html/echecs-religion-et-interdit.html",
-    "htmlSha256": "41d7b2a324dec463b8865fe6839e2e14d1aea06d9fda890b64b7bb947297936d",
+    "htmlSha256": "32afc48d070436b1b7565df2a88ec2b432d5d20a7a49989ffed0c49e0daf1415",
     "video": "video/echecs-religion-et-interdit.mp4",
     "poster": "posters/echecs-religion-et-interdit.jpg",
     "status": "animation-prepared",

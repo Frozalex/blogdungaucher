@@ -9,9 +9,11 @@ heroImageAlt: Um labirinto circular escuro com um caminho azul até o centro vaz
 
 ---
 
-Em 1912, no quinto Congresso Internacional de Matemáticos em Cambridge, o alemão [Ernst Zermelo, em francês](https://fr.wikipedia.org/wiki/Ernst_Zermelo) apresentou um resultado que mudaria a maneira de matemáticos e, depois, cientistas da computação pensarem os jogos de estratégia. Seu teorema é curto. Sua prova é elegante. As implicações para o xadrez são ao mesmo tempo tranquilizadoras e vertiginosas.
+Se os dois lados jogarem perfeitamente, que resultado podem garantir? No modelo finito do xadrez, um dos lados pode forçar a vitória ou ambos podem garantir pelo menos o empate. Ainda não sabemos qual dessas situações vale na posição inicial.
 
 ## Ernst Zermelo e a teoria dos conjuntos
+
+Em 1912, no Congresso Internacional de Matemáticos em Cambridge, [Ernst Zermelo](https://fr.wikipedia.org/wiki/Ernst_Zermelo) apresentou seu trabalho sobre os jogos de estratégia. A questão histórica e sua formulação moderna em árvores finitas são retomadas a seguir.
 
 Antes do xadrez, é preciso entender quem foi Zermelo. É conhecido sobretudo por contribuições fundamentais à teoria dos conjuntos, especialmente o [axioma da escolha, em francês](https://fr.wikipedia.org/wiki/Axiome_du_choix) e os axiomas de Zermelo–Fraenkel, em francês, que continuam entre os fundamentos usuais da matemática.
 

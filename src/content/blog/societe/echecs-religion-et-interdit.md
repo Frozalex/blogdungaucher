@@ -79,7 +79,7 @@ faq:
       (jeu sans enjeu, sans excès, présenté comme une école de vertu), la méfiance retombait.
 ---
 
-En janvier 2016, le grand mufti d'Arabie saoudite déclare les échecs illicites. Quelques jours plus tard, un tournoi se tient pourtant dans le royaume.
+En janvier 2016, le grand mufti d'Arabie saoudite déclare les échecs illicites. Quelques jours plus tard, un tournoi se tient pourtant dans le royaume. Le chapitre sur [les échecs en islam, les avis et leurs conditions](#lislam--du-soupçon-à-la-tolérance-conditionnelle) revient sur cet écart entre un avis religieux et la pratique du jeu.
 
 Près de mille ans plus tôt, vers 1061, un cardinal italien saisit sa plume pour réprimander un évêque surpris à pousser des pièces de bois sur un damier. Le ton est cinglant : un homme d'Église n'a pas à perdre son âme à un tel divertissement.
 

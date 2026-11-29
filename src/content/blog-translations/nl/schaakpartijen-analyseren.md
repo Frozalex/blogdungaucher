@@ -50,11 +50,9 @@ faq:
       orakel aan wie je vraagt "wat was de goede zet?"
 ---
 
-[Je hebt net een partij verloren](/nl/blog/omgaan-met-verlies-schaken/). Je tegenstander speelde iets onverwachts bij zet 15, je raakte in paniek, en de stelling verslechterde snel. Je opent een nieuwe partij.
+Wil je een schaakpartij analyseren? Kies één zet waarover je twijfelde en schrijf op welk antwoord je verwachtte. In het [voorbeeld uit het Spaans](#de-fout-die-niet-als-rood-balkje-verschijnt) lijkt 5.Pxe5 een pion te winnen. Speel 5...Dd4 op het bord en zoek wat de zwarte dame aanvalt voordat je de engine opent.
 
-Dat is de meest voorkomende beslissing, en de minst productieve.
-
-Een partij naspelen zonder haar te analyseren betekent jezelf trainen om dezelfde fouten te herhalen in licht andere stellingen. De analyse na de partij is de meest lonende taak om vooruitgang te boeken bij het schaken. Het is ook, verreweg, de meest verwaarloosde.
+Heb je [een partij verloren](/nl/blog/omgaan-met-verlies-schaken/), dan kan de uitslag je oordeel kleuren. Noteer daarom eerst wat je tijdens de partij zag. Vergelijk dat daarna met wat je bij het naspelen ontdekt.
 
 ## Waarom analyse na de partij onvervangbaar is
 

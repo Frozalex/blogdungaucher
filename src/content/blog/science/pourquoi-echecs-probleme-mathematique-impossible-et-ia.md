@@ -42,13 +42,13 @@ faq:
 
 ---
 
-Tu as déjà vécu ce paradoxe : les applis et les médias te vendent le [jeu d'échecs](https://fr.wikipedia.org/wiki/%C3%89checs) comme un objet d'une complexité immense, un jeu où chaque joueur trace une stratégie sur le long terme ; puis tu ouvres une appli, tu joues un coup raisonnable, et le moteur te corrige puis t'explique une ligne introuvable pour toi seul.
+Un moteur peut évaluer une position, comparer plusieurs coups et montrer la suite qu’il anticipe. Résoudre les échecs demanderait de prouver quel résultat chaque camp peut garantir depuis la position initiale, contre toutes les réponses légales de l’autre.
 
-Alors quoi ? Peut-on vraiment tout ramener à des formules ? Ce jeu est-il un problème mathématique auquel les mathématiques et l'informatique apportent des réponses partielles ou est-ce une légende qu'on se répète pour se donner l'air profond ? La réponse tient en deux étapes : cette discipline est impossible à traiter par force brute sur tout l'espace des parties, mais elle devient jouable à un niveau surhumain dès que tu acceptes de mesurer le réel grâce à des programmes où se combinent exploration, évaluation, élagage et, aujourd'hui, apprentissage sur des machines très puissantes.
+La différence se voit dans une analyse ordinaire. Si un moteur donne l’avantage aux Blancs après quinze coups de calcul, une défense trouvée un coup plus loin peut changer cette évaluation. Une preuve doit aussi rendre compte de cette défense.
 
 ![Schéma d'un plateau 8×8, jeu d'échecs et configurations discrètes](/images/echecs-ia-01-plateau.svg)
 
-La vérité est plus intéressante que le mythe : aucune solution complète depuis la position initiale n'est connue et pourtant, des programmes battent régulièrement les meilleurs joueurs humains parce qu'ils ne cherchent pas la perfection absolue, seulement une décision assez bonne face à un adversaire réel.
+Aucune solution complète depuis la position initiale n’est connue. Comment un programme parvient-il alors à choisir des coups aussi forts dans le temps d’une partie ?
 
 ## L'échiquier vu de l'intérieur : un graphe d'états, pas un chaos
 

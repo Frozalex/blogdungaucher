@@ -5724,7 +5724,7 @@
     "category": "science",
     "title": "Pourquoi les échecs sont un problème mathématique (presque) impossible et comment l'IA s'en sort quand même",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceSha256": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceSha256": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "scenes": [
       {
         "role": "hook",
@@ -6660,7 +6660,7 @@
     "category": "societe",
     "title": "Apprendre les échecs aux enfants : une découverte à leur rythme",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceSha256": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceSha256": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "scenes": [
       {
         "role": "hook",
@@ -7180,7 +7180,7 @@
     "category": "societe",
     "title": "Échecs et religion : mille ans d'interdits, de fatwas et de réhabilitations",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceSha256": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceSha256": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "scenes": [
       {
         "role": "hook",

@@ -2,8 +2,7 @@
 title: "Geschiedenis en oorsprong van het schaakspel: van het Indiase chaturanga tot de moderne dame"
 excerpt: >-
   Vandaag is de dame het krachtigste stuk op het bord. Bijna duizend jaar lang was ze het zwakste. Deze
-  omkering vat de geschiedenis van het schaken in een notendop samen: een spel geboren in het India van
-  de zesde eeuw, herschreven door elke beschaving die het doorkruiste.
+  omkering laat zien hoe het spel veranderde op zijn reis van India via Perzië naar Europa.
 seoTitle: "Geschiedenis van het schaken: oorsprong, van chaturanga tot de moderne dame"
 seoDescription: >-
   De volledige geschiedenis van het schaken: geboorte in India (chaturanga), doorgang via Perzië en de
@@ -13,8 +12,8 @@ draft: false
 faq:
   - question: "Waar en wanneer is het schaakspel uitgevonden?"
     answer: >-
-      De historische consensus plaatst de oorsprong van het schaken in Noord-India, rond de zesde eeuw
-      na Christus, onder de naam chaturanga. Het spel simuleert een veldslag met de vier onderdelen van
+      Er is geen uitvinder met zekerheid bekend. In India werd in de zesde of zevende eeuw al een
+      herkenbare voorloper van het huidige schaakspel gespeeld: chaturanga. Het spel simuleert een veldslag met de vier onderdelen van
       het Indiase leger: infanterie (de pionnen), cavalerie (de paarden), olifanten (voorlopers van de
       lopers) en strijdwagens (voorlopers van de torens). Het verspreidde zich vervolgens naar Perzië, en
       daarna naar de islamitische wereld, voordat het Europa bereikte rond de tiende tot elfde eeuw.
@@ -54,9 +53,9 @@ Op een modern schaakbord is de dame koningin. Ze veegt over lijnen, kolommen en 
 
 Toch was ditzelfde stuk bijna duizend jaar lang het zwakste op het bord na de pion. Ze sleepte zich slechts één veld voort, diagonaal. Deze spectaculaire omkering is geen anekdote: het is de geschiedenis van het schaken in miniatuur. Want dit spel is nooit opgehouden herschreven te worden door de beschavingen die het doorkruisten.
 
-## India, de bakermat: chaturanga
+## Wie heeft het schaken uitgevonden?
 
-De consensus van historici plaatst de bakermat van het schaken in Noord-India, rond de zesde eeuw na Christus, ten tijde van het Gupta-rijk. Het spel heet daar **chaturanga**, een Sanskriet woord dat de "vier lichamen" van het Indiase leger aanduidt.
+Er is geen uitvinder met zekerheid bekend. Volgens de [catalogus van het Metropolitan Museum of Art](https://resources.metmuseum.org/resources/metpublications/pdf/Chess_East_and_West_Past_and_Present_A_Selection_from_the_Gustavus_A_Pfeiffer_Collection.pdf) werd in India in de zesde of zevende eeuw al een herkenbare voorloper van het huidige schaken gespeeld. Het spel reisde verder via Perzië en veranderde onderweg. De naam **chaturanga** verwijst in het Sanskriet naar de vier onderdelen van het Indiase leger.
 
 Alles in het spel vloeit voort uit deze militaire metafoor. De vier onderdelen van het leger worden vier soorten stukken: de infanterie levert de pionnen, de cavalerie de paarden, de oorlogsolifanten de voorlopers van de lopers, de strijdwagens de voorlopers van de torens. In het centrum leiden een koning en zijn raadgever de operaties. Het bord is een gestileerd slagveld, en spelen betekent een oorlog naspelen.
 

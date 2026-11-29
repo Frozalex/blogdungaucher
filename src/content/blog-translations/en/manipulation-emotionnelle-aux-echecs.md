@@ -25,6 +25,8 @@ heroImageAlt: A taut thread pulling a suspended pendulum sideways.
 
 A sigh, an insistent look, a draw offer at an awkward moment: what happens around the board can distract you. The challenge is responding to observable behaviour without claiming to read your opponent’s intentions.
 
+What can you say when a draw offer turns into repeated comments on your clock? [Compare three versions of the same conversation](#three-conversations-at-the-same-tournament-table), including how the player described the interruption to the arbiter.
+
 ## A gesture does not reveal an intention
 
 A player may sigh because they are disappointed, tired or preoccupied. They may also be trying to unsettle you. The gesture alone does not settle it. [Reading an opponent’s intentions from a movement](/en/blog/mirror-neurons-in-chess/) is also where comparisons with mirror neurons reach their limit. You risk wasting time constructing a story the position does not confirm.

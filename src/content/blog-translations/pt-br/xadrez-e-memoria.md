@@ -39,7 +39,7 @@ Durante uma partida oficial, respeite as regras de anotação: fazer notas de an
 
 Você pode aprender uma sequência precisa de abertura e o plano que a acompanha. As duas coisas não se excluem. O importante é saber o que fará se o adversário desviar.
 
-Depois de uma sessão, tente recuperar uma posição ou explicar uma decisão sem olhar. Depois confira. Roediger e Karpicke (2006) mostram um benefício da recuperação ativa sobre a retenção posterior de textos nos seus experimentos; não testam uma dose ideal de xadrez nem cada tipo de memória.
+Nas experiências de Roediger e Karpicke, os alunos aprendem textos e passam por testes de recuperação ou reestudam o material. O desempenho nos testes posteriores mostrou o benefício de tentar lembrar nessas condições. População e material não são os de um estudo de treinamento de xadrez. [Resumo do estudo](https://profiles.wustl.edu/en/publications/test-enhanced-learning-taking-memory-tests-improves-long-term-ret/).
 
 Adapte suas revisões ao que esquece. Uma duração de trinta a sessenta minutos ou de três a cinco sessões semanais pode ser uma escolha de organização, não uma prescrição científica que garanta um efeito.
 
@@ -91,25 +91,13 @@ Esta tabela não é um teste clínico nem uma medida do número de chunks. Ela s
 
 Uma resposta completa deve conter o lance, a eventual defesa e a condição decisiva. Você passa da lembrança “conheço o mate do corredor” para um conhecimento condicional: “funciona aqui porque o rei não tem nem fuga, nem captura, nem interposição”. Para seguir estas condições durante uma sequência de lances, continue com o exercício de [concentração e atualização da posição](/pt-br/blog/xadrez-e-concentracao/).
 
-## Consolidar uma ideia em vez de colecionar os lances
-
-Você pode aprender uma sequência precisa de abertura e o plano que acompanha. Os dois não se excluem. O importante é saber o que você fará se o adversário desviar.
-
-Depois de uma sessão, tente recuperar uma posição ou explicar uma decisão sem olhar. Verifique em seguida. Roediger e Karpicke (2006) mostram um benefício da prática de recuperação para lembrar os textos mais tarde em suas experiências; eles não testam uma dose ideal de treino de xadrez ou cada tipo de memória.
-
-Adapte suas revisões às dificuldades que você observa. Uma duração de 30 a 60 minutos ou três a cinco sessões por semana pode ser uma escolha de organização, não uma prescrição científica que garanta um efeito.
-
-### O que o estudo sobre a prática de recuperação permite propor
-
-Nas experiências de Roediger e Karpicke, os alunos aprendem textos e passam por testes de recuperação ou reestudam o material. O desempenho nos testes posteriores mostrou o benefício de tentar lembrar nessas condições. População e material não são os de um estudo de treinamento de xadrez. [Resumo do estudo](https://profiles.wustl.edu/en/publications/test-enhanced-learning-taking-memory-tests-improves-long-term-ret/).
-
-Você pode se inspirar para construir um exercício, desde que você distinga a inspiração da validação. Fechar o livro e reconstruir a ideia permite comparar o que você realmente conseguiu recuperar com a explicação impressa. Isso não define o número de posições a serem aprendidas ou o tempo de revisão ideal para você.
+## Como criar uma quarta posição para testar a lembrança
 
 Há uma forma simples de corrigir sem sugerir a resposta. Peça a outra pessoa que diga apenas se alguma peça foi parar na casa errada. Reconstrua primeiro o diagrama. Só depois receba uma pista sobre xeque, defesa ou casa de fuga. Isso preserva a distinção entre lembrar e avaliar.
 
-### Uma quarta ficha feita pelo parceiro
-
 Depois de resolver os três diagramas, deixe outra pessoa escolher qual deles montar. Ela pode fazer uma única alteração e deve descrevê-la por escrito antes de lhe mostrar a posição. Você informa primeiro o que mudou e só depois se Te8 ainda é mate. A ordem importa. Se responder “não é mate” por ter visto seu parceiro mexer em uma peça, talvez acerte o resultado sem sequer localizar a defesa. Uma resposta completa nomeia a nova casa, o lance legal que ela permite e a razão pela qual o rei sobreviveria. Confiram a anotação original juntos.
+
+Para preparar a ficha sem revelar a solução, seu parceiro pode partir da posição A e deslocar a torre preta de a7 para e7. Registre primeiro onde ela ficou. Em seguida, tente reproduzir o lance de torre que dava mate na primeira ficha. Desta vez, a torre branca de e1 encontra a torre adversária em e7 antes de alcançar e8. Ela pode capturá-la em e7, mas não pode atravessá-la. Portanto, anunciar Te8+ ou Te8# seria propor um lance ilegal. Se você lembrou corretamente onde estava o defensor e ainda assim tentou atravessá-lo, o detalhe a rever é o movimento da torre. Se anunciou o mate porque recordava a torre preta em a7, compare os dois diagramas casa por casa.
 
 ## Fontes
 
@@ -117,4 +105,4 @@ Depois de resolver os três diagramas, deixe outra pessoa escolher qual deles mo
 - Gobet, F. e Simon, H. A. (1996), *Templates in Chess Memory: A Mechanism for Recalling Several Boards*, Cognitive Psychology, 31, 1–40, [artigo](https://gwern.net/doc/psychology/chess/1996-gobet.pdf).
 - Roediger, H. L. e Karpicke, J. D. (2006), *Test-enhanced learning: Taking memory tests improves long-term retention*, Psychological Science, 17, 249–255, [resumo dos autores e DOI](https://profiles.wustl.edu/en/publications/test-enhanced-learning-taking-memory-tests-improves-long-term-ret/).
 - Sala, G. e Gobet, F. (2017), *Does Far Transfer Exist?*, Current Directions in Psychological Science, [síntese](https://journals.sagepub.com/doi/full/10.1177/0963721417712760).
-- FIDE (2009), *Laws of Chess*, artigos 8 e 12, anotação e proibição de notas, [regulamento consultado](https://www.fide.com/FIDE/handbook/LawsOfChess.pdf).
+- FIDE (2023), *FIDE Laws of Chess*, artigos 8.1.4 e 11.3.1, uso da súmula e proibição de consultar notas durante a partida. [Regras oficiais](https://handbook.fide.com/chapter/E012023).

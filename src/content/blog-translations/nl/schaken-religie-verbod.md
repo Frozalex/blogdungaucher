@@ -5,7 +5,7 @@ excerpt: >-
   Een kardinaal die in 1061 een bisschop berispt, een Saudische fatwa in 2016, een ordonnantie van Lodewijk de Heilige,
   een orthodox verbod dat door een heel volk wordt genegeerd: drie grote religies verboden schaken om beurten. Wat ze
   eigenlijk voor ogen hadden, was bijna nooit het spel zelf.
-seoTitle: "Schaken en religie: de geschiedenis van religieuze verboden | Blog van een Linkshandige"
+seoTitle: "Schaken en religie: de geschiedenis van religieuze verboden"
 seoDescription: "Waarom verboden de Kerk, de islam en de orthodoxie schaken? Petrus Damianus, Lodewijk de Heilige, de fatwa van 2016: duizend jaar religieus wantrouwen en rehabilitatie."
 publishDate: "2026-07-16"
 category: societe

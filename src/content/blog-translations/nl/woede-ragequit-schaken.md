@@ -1,26 +1,21 @@
 ---
-title: "Schaken en woede: het neurologische circuit van de ragequit"
+title: "Wat betekent ragequit bij online schaken?"
 excerpt: >-
-  Het bord omgooien, de verbinding verbreken, de tegenstander beledigen. Woede bij schaken heeft een
-  naam: de ragequit. En ze heeft een precieze neurologische verklaring die elke speler zou moeten kennen.
-seoTitle: "Woede bij schaken en ragequit: de circuits van het brein"
-seoDescription: >-
-  Waarom een schaaknederlaag intense woede opwekt. De neurologische circuits van de ragequit, de rol
-  van de amygdala, en hoe je de controle terugkrijgt.
+  Een partij verlaten na een blunder of rustig opgeven in een verloren stelling: het verschil zit in de aanleiding. Hoe herken je dat moment en wat kun je doen?
+seoTitle: "Wat betekent ragequit bij online schaken?"
+seoDescription: "Een ragequit is uit boosheid een spel verlaten. Herken het verschil met gewoon opgeven en ontdek wat je na een frustrerende blunder kunt doen."
 frSlug: echecs-et-colere-ragequit
 draft: false
 heroImageAlt: Een elektrische vonk springt tussen twee donkere geleiders.
 ---
 
-Je hebt een stuk verloren door een domme blunder. Of de tegenstander weigerde remise. Of hij speelde een zet met hoog winstpercentage die "niemand in het echt zou spelen". En dan breekt er iets. De hand balt zich. De tanden klemmen samen. Je sluit het tabblad hardhandig, of erger, je blijft verbonden om iets te zeggen dat je zult betreuren. Dit is de ragequit, en het is geen karakterzwakte: het is biologie.
+Een ragequit is een spel uit boosheid plotseling verlaten. Sluit je na een blunder het venster terwijl je partij nog loopt, dan is dat een voorbeeld. Gewoon opgeven in een verloren stelling zegt op zichzelf niets over je stemming.
 
-## De ragequit: definitie en verspreiding
+## Hoe herken je het verschil met gewoon opgeven?
 
-De term [ragequit](https://nl.wikipedia.org/wiki/Rage_quitting) komt uit de videogamecultuur maar is perfect toepasbaar op online schaken. Het is de daad van een partij opgeven, de verbinding verbreken of agressief gedrag vertonen (beledigingen, gewelddadige stukverplaatsingen) als reactie op woede in plaats van op logica.
+Bij online schaken kan je tegenstander in beide gevallen van het scherm verdwijnen. Een verbroken verbinding kan ook een technische oorzaak hebben. De laatste zet of de stand op de klok vertelt je dus niet waarom iemand vertrok.
 
-Bij online schaken tonen statistieken van grote platforms zoals Chess.com en Lichess aan dat voortijdige opgaven (onder een drempel van zekere nederlaag) zeer frequent zijn. Een aanzienlijk deel van deze opgaven wordt gedreven door emotie in plaats van door het nuchtere erkennen van een verloren stelling.
-
-In clubs of toernooien is de fysieke ragequit (stukken omgooien, weggaan zonder handen te schudden) zeldzaam maar bestaat het. Wat veel gebruikelijker is, is de psychologische ragequit: fysiek blijven spelen terwijl je mentaal al hebt opgegeven, en overhaaste, onzinnige zetten spelen uit frustratie.
+Als speler kun je de aanleiding bij jezelf beter nagaan. Wilde je de partij beëindigen omdat je geen uitweg meer zag op het bord? Of wilde je meteen weg toen je ontdekte dat je een stuk had laten instaan? Het tweede komt dichter bij wat spelers een [ragequit](https://nl.wikipedia.org/wiki/Rage_quitting) noemen. Boos doorspelen en een overhaaste zet doen is weer iets anders: de frustratie beïnvloedt dan je keuzes terwijl de partij doorgaat. Een praktische vraag voor na afloop is wanneer je wilde stoppen. Was dat al vóór de fout, of precies op het moment dat je zag welk stuk je verloor? Dat onderscheid kun je in je partijnotities vastleggen.
 
 ## De amygdala en het woedecircuit
 
