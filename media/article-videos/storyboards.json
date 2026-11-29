@@ -9979,7 +9979,7 @@
     "category": "science",
     "title": "Les échecs et le cerveau : ce que la science révèle vraiment",
     "sourceFile": "src/content/blog/science/les-echecs-et-le-cerveau.md",
-    "sourceSha256": "fd50701f1457369e140f19a5723da58a93ff1ed664a8d8ebce9baa7d28323d21",
+    "sourceSha256": "58a45f5516975273a93251bd9122d2348a7148b454281ee445456ce44d892274",
     "scenes": [
       {
         "role": "hook",
@@ -10049,7 +10049,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "d6ebf296f3e8eca4ea71bb7a5d91aa77017aeac1b27ebd0b5a3324982610e79a",
+    "summarySha256": "ac9d9450888703332859ea5cb2c71599e55c82b420464d80f1cd4bacb1e721d4",
     "duration": 95.66666666666667,
     "wordCount": 164,
     "compositionSeed": 4096169473,
@@ -10073,7 +10073,7 @@
       "license": null
     },
     "html": "html/les-echecs-et-le-cerveau.html",
-    "htmlSha256": "12562bbbd4ef2fa58cfaab1f0d2e0e5b4c4766561ed8df4969f3e6cf3d908d17",
+    "htmlSha256": "c86071eb048a99c691f78bff00bfba246032a546ba1a707981efe5a2cae551fe",
     "video": "video/les-echecs-et-le-cerveau.mp4",
     "poster": "posters/les-echecs-et-le-cerveau.jpg",
     "status": "animation-prepared",
@@ -11344,7 +11344,7 @@
     "category": "science",
     "title": "Paradoxe de Zermelo : l'imperfection du jeu parfait",
     "sourceFile": "src/content/blog/science/paradoxe-de-zermelo.md",
-    "sourceSha256": "cd11916f8dcafba494d168a99730ead2c20a1ef80394e99592d6d82bc4fdcbf1",
+    "sourceSha256": "f1f0a34348c6a640ee1b757b1fa7dc729ce63af6e66284e9b11473ea84e0f1c8",
     "scenes": [
       {
         "role": "hook",
@@ -11414,7 +11414,7 @@
       "bold": "b5d64817b6331723b5e59eaaa6db90057cbed58e9733f65687f110638192359f"
     },
     "logoSha256": "9a4d0fac4d7f7799e9fd1075e5fb4718723cf2ed39f49c41e2128eb2ace8efa3",
-    "summarySha256": "afdcf6a5679d6c60257b90d85cf4a6a965d8b778b8bc742b1df2fd3346e8f0aa",
+    "summarySha256": "5898ab6a27852aa9d5ec8a1a290c4bfc99d38045e101fb0b0fd3d47282edaf1f",
     "duration": 95.16666666666667,
     "wordCount": 166,
     "compositionSeed": 3870387581,
@@ -11438,7 +11438,7 @@
       "license": null
     },
     "html": "html/paradoxe-de-zermelo.html",
-    "htmlSha256": "f5258c29ca231fefa0671af21fa0a9eefd56ab6f625ae4268dd84e45540f26f1",
+    "htmlSha256": "96ee34216219c0a1e25f00ebd7b4c1f1c71c1981f1cbf549c8268779db791e8e",
     "video": "video/paradoxe-de-zermelo.mp4",
     "poster": "posters/paradoxe-de-zermelo.jpg",
     "status": "animation-prepared",

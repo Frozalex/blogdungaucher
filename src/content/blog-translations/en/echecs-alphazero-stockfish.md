@@ -63,7 +63,9 @@ Search-speed figures also differ between papers: 80,000 positions per second ver
 
 ## Examining the published games
 
-The supplied games let you study sacrifices, piece activity and pressure on the king. To understand a choice, examine the position and available defences rather than attributing human confidence or intuition to the program.
+Look at [game 1 in Table S6 of the 2018 supplement](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf#page=28). AlphaZero has White. Follow the pawn that starts on g2: **10...Nxf3+ 11.gxf3 Qf6 12.d4 Qxf3 13.Rg1**. When Stockfish takes the pawn on f3, what does White gain in return?
+
+Trace the rook’s path from h1. The knight has left g1 and the pawn has left g2, so the rook now looks straight up the g-file at g7, beside Black’s king. The game continues **13...Nd7 14.Be2**. The bishop on e2 now attacks the queen on f3. Replay these moves before following the rest of the score.
 
 An evaluation near zero does not prove an engine ignores all initiative: it depends on version, depth and available resources. One example does not measure a universal style.
 

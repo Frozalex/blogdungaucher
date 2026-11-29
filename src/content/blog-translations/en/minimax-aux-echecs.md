@@ -62,6 +62,10 @@ With ideal move ordering, cost approaches $O(b^{d/2})$. This is an asymptotic or
 
 Negamax uses $\min(a,b)=-\max(-a,-b)$ and evaluates from the side-to-move perspective. The sign changes when the side changes. It reformulates minimax; it does not describe every engine or guarantee a precise reduction in code length.
 
+Consider a small example. White chooses A or B, and Black has two replies to either move. The leaf scores from White’s perspective are +3 and −1 after A, or +2 and +1 after B. With minimax, Black can hold White to −1 after A and +1 after B. White chooses B.
+
+Now run negamax on those same leaves. From Black’s perspective the choices after A score −3 and +1, so Black takes +1. After B they score −2 and −1, so Black takes −1. Change the signs on returning to White: A scores −1 and B scores +1. Both calculations select B.
+
 ### Null-move pruning: testing a hypothetical pass
 
 A useful heuristic asks what happens if you **pass your turn**. If the position remains favourable despite giving the opponent a move, the engine may cut further analysis under specified conditions. This is **null-move pruning**.

@@ -4944,7 +4944,7 @@
     "category": "science",
     "title": "Les échecs et le cerveau : ce que la science révèle vraiment",
     "sourceFile": "src/content/blog/science/les-echecs-et-le-cerveau.md",
-    "sourceSha256": "fd50701f1457369e140f19a5723da58a93ff1ed664a8d8ebce9baa7d28323d21",
+    "sourceSha256": "58a45f5516975273a93251bd9122d2348a7148b454281ee445456ce44d892274",
     "scenes": [
       {
         "role": "hook",
@@ -5620,7 +5620,7 @@
     "category": "science",
     "title": "Paradoxe de Zermelo : l'imperfection du jeu parfait",
     "sourceFile": "src/content/blog/science/paradoxe-de-zermelo.md",
-    "sourceSha256": "cd11916f8dcafba494d168a99730ead2c20a1ef80394e99592d6d82bc4fdcbf1",
+    "sourceSha256": "f1f0a34348c6a640ee1b757b1fa7dc729ce63af6e66284e9b11473ea84e0f1c8",
     "scenes": [
       {
         "role": "hook",

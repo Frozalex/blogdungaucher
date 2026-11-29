@@ -9,8 +9,8 @@ featuredRank: 99
 readingTime: "13 min"
 pillar: "Mathématiques"
 tags: ["Zermelo", "échecs", "mathématiques", "théorie des jeux", "tablebases", "induction rétrograde", "König", "complexité", "logique"]
-seoTitle: "Zermelo et échecs : valeur théorique et résultat encore inconnu"
-seoDescription: "Détermination du résultat sous jeu parfait, règles de fin et tablebases : ce que le cadre de Zermelo garantit, sans prétendre connaître la valeur du jeu initial."
+seoTitle: "Théorème de Zermelo aux échecs : que peut-on prouver ?"
+seoDescription: "Gain blanc, gain noir ou nulle sous jeu parfait ? Un petit arbre de jeu explique le théorème de Zermelo et pourquoi l’issue des échecs reste inconnue."
 faq:
   - question: "Le théorème de Zermelo prouve-t-il que les Blancs gagnent ?"
     answer: >-
@@ -46,11 +46,13 @@ ogImage: /images/og/paradoxe-de-zermelo-og.webp
 
 ---
 
-En 1912, lors du cinquième Congrès International des Mathématiciens à Cambridge, le mathématicien allemand [Ernst Zermelo](https://fr.wikipedia.org/wiki/Ernst_Zermelo) a présenté un résultat qui allait changer la façon dont les mathématiciens, et plus tard les informaticiens, pensent aux jeux de stratégie. Son théorème est court. Sa démonstration est élégante. Et ses implications aux échecs sont à la fois rassurantes et vertigineuses.
+Si les deux camps jouaient parfaitement depuis la position initiale, quel serait le résultat ? Dans sa formulation moderne pour un jeu fini, le théorème de Zermelo donne trois possibilités : les Blancs peuvent forcer la victoire, les Noirs peuvent la forcer, ou chacun peut s’assurer au moins la nulle. On ignore encore laquelle vaut pour la position de départ des échecs.
+
+Pour voir comment on attribue une valeur à une position, prends un **arbre de jeu fictif**. Les Blancs ont deux coups possibles. Après le premier, les Noirs peuvent choisir entre perdre et faire nulle. Après le second, ils peuvent choisir entre faire nulle et gagner. Quelle branche les Blancs doivent-ils choisir ? En examinant d’abord la meilleure réponse noire, on voit que le premier coup assure la nulle, tandis que le second permet aux Noirs de gagner. La valeur de cette position est donc la nulle. Pour faire le même raisonnement depuis la position initiale des échecs, il faudrait aussi justifier la valeur des branches qui comptent.
 
 ## Ernst Zermelo et la théorie des ensembles
 
-Avant de parler des échecs, il faut comprendre qui était Zermelo. Il est principalement connu pour ses contributions fondamentales à la théorie des ensembles, en particulier l'[axiome du choix](https://fr.wikipedia.org/wiki/Axiome_du_choix) et les axiomes de Zermelo-Fraenkel qui constituent encore aujourd'hui les fondements standard des mathématiques.
+Au congrès international de mathématiques de Cambridge en 1912, [Ernst Zermelo](https://fr.wikipedia.org/wiki/Ernst_Zermelo) a présenté son travail sur les échecs. Il était déjà connu pour ses contributions fondamentales à la théorie des ensembles, en particulier l'[axiome du choix](https://fr.wikipedia.org/wiki/Axiome_du_choix) et les axiomes de Zermelo-Fraenkel qui constituent encore aujourd'hui les fondements standard des mathématiques.
 
 Son intérêt pour les échecs n'était pas anodin. Les mathématiciens de l'époque cherchaient à formaliser le raisonnement logique dans des systèmes aussi rigoureux que possible. Les jeux de stratégie parfaite représentaient un terrain idéal : des règles précises, un nombre fini d'états, pas de hasard. La question naturelle était : existe-t-il, en théorie, une façon "parfaite" de jouer ?
 

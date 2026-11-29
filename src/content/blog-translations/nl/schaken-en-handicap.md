@@ -1,23 +1,16 @@
 ---
 title: "Schaken en handicap: wanneer het bord grenzen wegwist"
 excerpt: >-
-  Blinde spelers berekenen diepe varianten met hun tastzin. Spelers met een dwarslaesie
-  verplaatsen stukken met hun blik. Mensen met autisme vinden op het schaakbord een structuur
-  die de sociale wereld hen niet biedt. Het schaakbord is een van de weinige ruimten waar een
-  handicap ophoudt een barrière te zijn.
-seoTitle: "Schaken en handicap: het schaakbord als ruimte voor inclusie"
-seoDescription: "Schaken en handicap: blinde spelers, autisme, dwarslaesie, motorische beperking. Hoe het spel zich aanpast en ruimtes van inclusie en cognitieve gelijkheid creëert."
+  Hoe bereik je de tafel, lees je de stelling en bedien je de klok? Met praktische afspraken voor spelers en organisatoren, van de ingang tot aan het schaakbord.
+seoTitle: "Schaken met een beperking: bord, klok en speelzaal aanpassen"
+seoDescription: "Hoe gebruik je een tastbord en geef je een zet door? Bekijk welke afspraken spelers en clubs vóór de eerste ronde kunnen maken over het bord, de klok en de zaal."
 frSlug: echecs-et-handicap
 draft: false
 faq:
   - question: "Hoe spelen blinden schaak?"
     answer: >-
       Op speciale borden: de zwarte vakjes zijn iets hoger dan de witte vakjes, en de zwarte stukken
-      hebben een inkeping of knop bovenop om ze van de witte stukken te onderscheiden. Spelers mogen
-      de stukken aanraken om de positie te controleren: de 'aanraken-is-spelen'-regel wordt aangepast
-      zodat ze hun bedoeling verbaal moeten aankondigen voor ze aanraken ('ik wil de positie van het
-      paard controleren'). Zetten worden vaak verbaal aangekondigd in algebraïsche notatie. Sommige
-      slechtziende spelers bereiken het niveau van Nationaal Meester of zelfs Internationaal Meester.
+      hebben een inkeping of knop bovenop om ze van de witte stukken te onderscheiden. Op het bord van de visueel beperkte speler geldt een stuk als aangeraakt zodra het uit zijn bevestigingsopening is genomen. De speler kondigt de zet aan en de tegenstander herhaalt die op het eigen bord.
   - question: "Helpen schaken echt voor mensen met autisme?"
     answer: >-
       Getuigenissen en casestudies wijzen in de richting van ja, voor een aanzienlijk deel van de
@@ -53,11 +46,7 @@ faq:
       verbeteringen in zelfregulatie binnen 3 tot 6 maanden.
 ---
 
-Timur Gareyev is grootmeester. In 2016 speelde hij 48 simultane blindpartijen: een wereldrecord. Hij droeg een masker voor zijn ogen, zat op een hometrainer, en berekende 48 posities tegelijk gedurende 19 uur.
-
-Timur is niet blind. Hij koos er tijdelijk voor, voor een record.
-
-Maar duizenden schaakspelers over de hele wereld spelen elke partij 'blind': niet uit vrije keuze, maar omdat ze het bord niet kunnen zien. En ze spelen met een niveau en een passie die Timur zelf bewondert.
+Welke aanpassing maakt de partij voor jou speelbaar? Loop vóór de eerste ronde de route naar je tafel. Kijk of je vanuit je stoel de klok kunt bedienen. Gebruik je twee borden, spreek dan met je tegenstander en de wedstrijdleider af hoe jullie de zetten doorgeven en controleren. Zo kun je een knelpunt oplossen terwijl de klok nog stilstaat.
 
 ## Blinde en slechtziende spelers
 
@@ -65,7 +54,7 @@ Schaken voor slechtzienden heeft een geschiedenis die even lang is als het moder
 
 De materiële aanpassing is elegant in haar eenvoud. Het speciale schaakbord voor blinden differentieert witte en zwarte vakjes door hoogte: de zwarte vakjes zijn iets verhoogd, zodat aanraking onmiddellijk aangeeft waar men zich op het bord bevindt. Witte en zwarte stukken zijn identiek van vorm maar onderscheid door een inkeping: zwarte stukken hebben een punt of uitstulping bovenop. De stukken zijn ook iets stabieler dan op een standaard bord om weerstand te bieden aan aanraking.
 
-De 'aanraken-is-spelen'-regel wordt aangepast: een slechtziende speler mag stukken aanraken om de positie te controleren, mits hij zijn bedoeling verbaal aankondigt vóór het aanraken ('ik controleer waar het paard staat'). Zetten worden aangekondigd in algebraïsche notatie ('paard f3', 'pion d4'), wat de arbitrage precies en ondubbelzinnig maakt.
+Volgens [bijlage D van de FIDE-spelregels](https://handbook.fide.com/chapter/E012023) geldt een stuk op het bord van de visueel beperkte speler als aangeraakt zodra het uit zijn bevestigingsopening is genomen (D.2.2). De speler kondigt de zet duidelijk aan; de tegenstander herhaalt de zet en voert die uit op het eigen bord (D.2.1).
 
 Slechtziende spelers bereiken niveaus die hun ziende tegenstanders imponeren. Anatoly Karpov speelde een demonstratiepartij tegen de wereldkampioen schaken voor blinden, en verloor. Het was geen neerbuigendheid: de kampioen speelde op zijn werkelijke niveau.
 
