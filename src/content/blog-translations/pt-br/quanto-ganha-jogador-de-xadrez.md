@@ -9,10 +9,8 @@ title: "Xadrez e dinheiro: premiações, renda e patrimônio dos jogadores"
 excerpt: >-
   Premiações, renda líquida, valor de uma empresa e patrimônio privado não contam a mesma história. Uma leitura
   dos ganhos de 2025 e dos limites dos dados públicos sobre a economia do xadrez.
-seoTitle: "Dinheiro no xadrez: prêmios de 2025 e patrimônio de Carlsen"
-seoDescription: >-
-  Premiações de 2025, renda dos Grandes Mestres e aquisição do Play Magnus: fontes datadas para distinguir prêmios,
-  salários, renda líquida e patrimônio privado, sem estimativas inventadas.
+seoTitle: "Quanto ganha um jogador de xadrez profissional? Prêmios e renda"
+seoDescription: "Entenda como um grande mestre soma torneios, aulas e contratos. Veja o que os prêmios de Magnus Carlsen em 2025 revelam sobre seus ganhos."
 faq:
   - question: Como um Grande Mestre pode ganhar a vida?
     answer: >-
@@ -32,6 +30,8 @@ faq:
       Não. Reconhecimento de uma federação, inclusão no programa e remuneração de participantes são questões
       diferentes. Não se deve orçar receita adicional com base em uma hipótese de inclusão futura.
 ---
+
+**Quanto ganha um enxadrista por mês?** O título de grande mestre, por si só, não fixa um salário. Para estimar um mês de trabalho, some os prêmios recebidos, as aulas pagas e os contratos daquele período. Depois, desconte inscrição, transporte e hospedagem. Num exemplo hipotético, R$ 2.000 em prêmios e R$ 1.200 em aulas, com R$ 900 de despesas, deixam R$ 2.300 antes dos impostos. Um mês sem torneio exige outra conta.
 
 Em 2025, as premiações de torneios registradas pelo Chess.com para Magnus Carlsen ultrapassaram **US$ 1,45 milhão**. É um valor importante. Mesmo assim, ele não mostra quanto um Grande Mestre pode esperar ganhar, quanto Carlsen conserva depois das despesas nem qual é seu patrimônio.
 
