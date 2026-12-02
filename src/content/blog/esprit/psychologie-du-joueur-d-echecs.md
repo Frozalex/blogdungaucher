@@ -35,9 +35,11 @@ faq:
     answer: "Non. L'absorption et le sentiment de contrôle décrivent un vécu ; les coups doivent encore être vérifiés. On ne peut pas forcer cet état à volonté."
 ---
 
-Avant même de poser la main sur le premier pion, quelque chose s'est déjà joué. Une tension s'installe dans les épaules. Tu calcules le niveau adverse, sa réputation, l'écart de classement. Tu te demandes si tu es suffisamment préparé.
+Une même défaite peut venir d’une menace oubliée, d’un mauvais calcul ou d’une décision prise trop vite. Pour comprendre laquelle de ces explications tient, il faut revenir à la position et au temps dont disposait le joueur.
 
 Les émotions font partie de l'expérience du joueur. Pour comprendre ce qu'elles changent, garde une distinction : une impression pendant la partie, une décision observable et l'explication que tu en proposes ne sont pas la même chose.
+
+Pour voir comment les chercheurs mesurent ce qu’un joueur perçoit ou retient, retrouve [les expériences sur les échecs et le cerveau](/fr/blog/les-echecs-et-le-cerveau/).
 
 ## Ego et résultat : quand la partie devient un verdict
 

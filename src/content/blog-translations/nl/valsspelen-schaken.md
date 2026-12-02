@@ -1,8 +1,8 @@
 ---
 title: "Valsspelen bij schaken: wat de Niemann-affaire echt heeft onthuld"
 frSlug: "echecs-et-la-triche"
-excerpt: "In 2022 beschuldigde Magnus Carlsen Hans Niemann impliciet van valsspelen en trok zich terug uit een toernooi. Wat volgde, een rapport van 72 pagina's, een rechtszaak van 100 miljoen dollar en een verdeelde gemeenschap, onthulde iets diepers dan de fraude van één speler."
-seoTitle: "Valsspelen bij schaken: de Niemann-affaire ontrafeld | Blog van een Linkshandige"
+excerpt: "Na de partij Carlsen–Niemann in 2022 verschenen verschillende onderzoeken. Wat concludeerde de FIDE over het bordspel in Saint Louis en welke partijen onderzocht Chess.com?"
+seoTitle: "Valsspelen bij schaken: de Niemann-affaire ontrafeld"
 seoDescription: "Valsspelen bij schaken: de Hans Niemann vs Magnus Carlsen-affaire ontrafeld. Hoe wordt valsspelen gedetecteerd, kan het worden bewezen, en wat onthult het schandaal over professioneel schaken?"
 publishDate: "2026-10-19"
 category: societe
@@ -18,7 +18,7 @@ tags:
 draft: false
 faq:
   - question: "Heeft Hans Niemann echt vals gespeeld tegen Magnus Carlsen?"
-    answer: "We weten het niet. Dat is precies de kern van het probleem. Chess.com publiceerde een rapport van 72 pagina's waaruit bleek dat Niemann waarschijnlijk in meer dan 100 online partijen vals had gespeeld, waaronder sommige tegen betaling. Maar voor de partij tegen Carlsen in het Saint-Louis-toernooi in september 2022 (de bekritiseerde partij) werd geen enkel bewijs van valsspelen in fysieke, klassieke omstandigheden vastgesteld. De rechtszaak die Niemann aanspande werd in 2023 buiten de rechtbank geschikt. Geen bekentenis, geen veroordeling."
+    answer: "Het onderzoekspanel van de FIDE vond geen bewijs dat Niemann tegen Carlsen of in andere partijen van de Sinquefield Cup van 2022 vals speelde. De bevindingen van Chess.com over onlinepartijen hebben een andere reikwijdte."
   - question: "Hoe wordt valsspelen bij schaken gedetecteerd?"
     answer: "Voornamelijk door statistische analyse: de gespeelde zetten worden vergeleken met de aanbevelingen van de beste schaakprogramma's (Stockfish, Leela Chess Zero) en een correlatieindex wordt berekend. Een abnormaal hoge correlatie over een lange periode is verdacht. Het probleem is dat dit een probabilistische inferentie is, geen direct bewijs. Spelers zijn beschuldigd en daarna vrijgepleit. De methode produceert valse positieven. De FIDE werkt aan strengere protocollen na 2022."
   - question: "Waarom heeft Magnus Carlsen zijn terugtrekking niet uitgelegd?"
@@ -33,7 +33,7 @@ faq:
 
 Op 4 september 2022 verloor Magnus Carlsen van Hans Niemann bij de Sinquefield Cup in Saint Louis. De volgende dag trok hij zich terug uit het toernooi. Hij plaatste een tweet met een citaat van José Mourinho: *"If I speak I am in big trouble."*
 
-De schaakwereld begreep het. En begreep het niet echt. Want Carlsen had niets gezegd.
+Het onderzoekspanel van de FIDE vond **geen bewijs dat Hans Niemann bij de Sinquefield Cup van 2022 vals speelde**. Dat staat in de [bekendmaking van de FIDE van 13 december 2023](https://www.fide.com/decision-on-the-magnus-carlsen-hans-niemann-case/). Het rapport van Chess.com over onlinepartijen onderzocht een andere vraag.
 
 ## Een beschuldiging zonder gepubliceerd bewijs
 
@@ -45,7 +45,7 @@ Chess.com publiceerde een paar weken later een rapport van 72 pagina's. Niemann 
 
 Niemann spande een rechtszaak aan voor 100 miljoen dollar tegen Carlsen, Chess.com, Hikaru Nakamura en anderen. In 2023 werd de zaak buiten de rechtbank geschikt. Geen van de partijen commentarieerde de voorwaarden. Geen bekentenis, geen veroordeling, geen officiële rehabilitatie.
 
-We schrijven 2026, en we weten nog steeds niet of Hans Niemann vals heeft gespeeld in die partij.
+De schikking ging over de rechtszaak. De bevinding over het spel aan het bord kwam van het onderzoekspanel van de FIDE.
 
 ## Het probleem van het bewijs
 
@@ -138,7 +138,7 @@ Bij gebrek aan een biomarker zal valsspelen bij schaken altijd een grijze zone b
 ## Kernpunten
 
 - Valsspelen bij schaken wordt gedetecteerd via **statistische correlatie** met schaakprogramma's, niet via direct bewijs: dit produceert valse positieven en vormt geen juridisch bewijs
-- De Niemann/Carlsen-affaire is **nooit juridisch beslist**: rechtszaak buiten de rechtbank geschikt in 2023, zonder bekentenis of veroordeling
+- De civiele zaak werd in 2023 geschikt. Het onderzoek van de FIDE naar de Sinquefield Cup leverde geen bewijs van valsspelen door Niemann op.
 - AI-schaakprogramma's hebben **het algemene niveau verhoogd** maar elke perfecte zet verdacht gemaakt: de schoonheid van het spel gaat nu door het filter van de achterdocht
 - Valsspelen bij schaken is **pre-digitaal**: AI maakte het statistisch zichtbaar, maar heeft het niet uitgevonden
 - Het motief is zelden geld: het is de **Elo-rating**, de reputatiemunt in een zeer klein en competitief circuit

@@ -41,6 +41,8 @@ This scene is a **fictional example**, not a statistic about players on [Chess.c
 
 Chess can be a demanding passion, a social life and a lasting pleasure. Intense involvement alone does not establish an addiction. Equally, its reputation as an intellectual game does not make a persistent loss of control harmless. A useful discussion distinguishes **engagement, problematic use and clinical diagnosis**, without turning every wish for a rematch into an illness.
 
+Which parts of your day have changed since you started playing more online chess? If you keep playing past the time you meant to stop, start with [the questions about your own playing habits](#taking-stock-without-diagnosing-yourself).
+
 ## Addiction is not limited to substances
 
 The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder) describes *gaming disorder* in ICD-11 as a disorder involving digital or video gaming. Its central features include difficulty controlling gaming, increasing priority given to it, and continuing despite negative consequences. The impact on everyday functioning must be significant; the pattern is normally evident for at least twelve months.

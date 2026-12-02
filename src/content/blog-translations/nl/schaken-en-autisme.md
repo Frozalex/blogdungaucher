@@ -40,13 +40,9 @@ faq:
 heroImageAlt: Een licht stenen pad loopt vanuit een beschutte nis naar een tuin.
 ---
 
-Stel je een schoolplein voor op een donderdagochtend. Het lawaai is oorverdovend: stoelen die schrapen, onvoorspelbare uitroepen, tl-lampen die licht zoemen boven de hoofden. Voor de meesten van ons is het slechts een lichte achtergrondruis. Maar voor Théo, 9 jaar, gediagnosticeerd met [autismespectrumstoornis](https://nl.wikipedia.org/wiki/Autismespectrumstoornis) (ASS) niveau 2, verandert deze stroom ongefilterde zintuiglijke informatie elke ochtend in een verlammende innerlijke storm. Sociale codes vliegen alle kanten op, impliciet, ondoorgrondelijk. Je moet tussen de regels van een gesprek kunnen lezen, een grimas interpreteren, de dubbele bodem van een grap begrijpen. Dat is uitputtend op een niveau dat weinig neurotypische mensen zich kunnen voorstellen.
+Wie met een schaakclub kennismaakt, kan van tevoren willen weten hoe een avond verloopt. Waar vind je de indeling? Kondigt iemand het begin van de ronde aan? Kun je na de partij op een rustige plek analyseren? Vraag de speler welke informatie of afspraak zou helpen. Twee spelers met autisme kunnen daarin heel verschillende voorkeuren hebben.
 
-En dan, op een middag, legt een begeleider een geruit bord voor Théo neer. Zijn handen leggen de 32 houten stukken zorgvuldig op hun plaats. Plotseling bedaart de storm. De achtergrondgeluiden vervagen. Op deze 64 velden wordt de wereld weer volledig begrijpelijk. Er zijn geen ondertonen, geen grijze zones, geen sociale leugens. De paarden springen in een L, de lopers glijden over de diagonalen. Altijd. Zonder uitzondering. Het is een regel, en regels liegen niet.
-
-Dit beeld beleven duizenden ouders, begeleiders en therapeuten. De opmerkelijke affiniteit tussen autistische mensen en het schaakspel is geen mythe en geen romantisch toeval. Het is een diep verankerde neurologische realiteit die de wetenschap nauwkeurig begint te documenteren.
-
-Of je nu ouder, leraar of speler zelf bent, hier is wat het onderzoek werkelijk zegt over het waarom, en waarom dat verandert wat we in de praktijk van het schaakbord kunnen verwachten.
+Zoek je informatie over een tastbord, een bereikbare klok of afspraken met de wedstrijdleider? Lees onze gids over [schaken met een beperking](/nl/blog/schaken-en-handicap/). Hieronder gaat het over ervaringen van autistische spelers en wat je bij een les of clubavond kunt uitproberen.
 
 ## Het autismespectrum: wat je denkt te weten is waarschijnlijk onvolledig
 

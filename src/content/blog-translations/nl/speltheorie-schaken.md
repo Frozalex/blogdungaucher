@@ -1,8 +1,8 @@
 ---
 title: "Speltheorie bij schaken: waarom elke zet een strategische beslissing is"
 frSlug: "theorie-des-jeux-aux-echecs"
-excerpt: "Schaken is het terrein waarop de speltheorie werd geboren. Minimax, Nash-evenwicht, perfecte informatie: een wiskundige ontleding van wat er werkelijk gebeurt als je speelt."
-seoTitle: "Speltheorie bij schaken: Nash, minimax, Zermelo uitgelegd | Blog van een Linkshandige"
+excerpt: "Welke uitkomst kan een schaker tegen de beste verdediging garanderen? Minimax, Nash-evenwicht, perfecte informatie: een wiskundige ontleding van wat er werkelijk gebeurt als je speelt."
+seoTitle: "Speltheorie bij schaken: Nash, minimax, Zermelo uitgelegd"
 seoDescription: "Minimax, Nash-evenwicht, gemengde strategieën, stelling van Zermelo: de speltheorie toegepast op schaken, van openingen tot voorbereiding op een specifieke tegenstander."
 publishDate: "2026-05-05"
 category: "science"
@@ -18,14 +18,12 @@ faq:
   - question: "Waarom spreekt men van 'gemengde strategieën' als je altijd de beste zet speelt?"
     answer: "Omdat 'de beste zet' afhangt van je model van de tegenstander. Als je systematisch 1.e4 speelt, geef je de tegenstander perfecte informatie over je voorbereiding: hij kan al zijn studietijd in jouw lijnen investeren. Diversifiëren (40% 1.e4, 40% 1.d4, 20% 1.Pf3) verdunt zijn voorbereidingsinspanning. Boven een bepaald niveau wordt de gemengde strategie een defensieve investering in informatie."
   - question: "Kan de speltheorie voorspellen wie een partij wint?"
-    answer: "Nee, en dat is belangrijk. Ze zegt dat <strong>onder perfect spel</strong> het resultaat bepaald is. Maar perfect spel bestaat noch bij de mens (cognitieve beperkingen) noch bij de machine (rekenbeperkingen voorbij eindspe-len met 7 stukken). De theorie voorspelt <em>asymptotische evenwichten</em> (de Spaanse opening stabiel gedurende 200 jaar), niet <em>individuele uitkomsten</em>. Daarvoor moet je krachtsverschil, voorbereiding, vermoeidheid en het tijdstip van de partij modelleren, en dan maakt de speltheorie plaats voor statistiek en psychologie."
+    answer: "Nee, en dat is belangrijk. Ze zegt dat <strong>onder perfect spel</strong> het resultaat bepaald is. Maar perfect spel bestaat noch bij de mens (cognitieve beperkingen) noch bij de machine (rekenbeperkingen voorbij eindspe-len met 7 stukken). De speltheorie bewijst geen evenwicht op grond van de populariteit van het Spaans en voorspelt de uitslag van een concrete ontmoeting niet. Daarvoor moet je krachtsverschil, voorbereiding, vermoeidheid en het tijdstip van de partij modelleren, en dan maakt de speltheorie plaats voor statistiek en psychologie."
 ---
 
-Ronde 9. Zet 14. Je hebt de dertien voorgaande gespeeld zonder te nadenken: je kent ze van buiten. Je tegenstander ook. Jullie kijken allebei naar de klok, niet naar het schaakbord. Op dit moment zijn jullie twee volkomen rationele actoren die opgesloten zitten in hetzelfde evenwicht.
+Bij een **Nash-evenwicht** kan geen speler zijn resultaat verbeteren door als enige een andere strategie te kiezen. Een strategie geeft ook antwoord op zetten die in de gespeelde partij nooit op het bord komen. Hoe toets je dat idee bij schaken, waar spelers meestal maar een deel van de varianten kunnen berekenen?
 
-Jullie weten het. Hij ook.
-
-Dát is het onderwerp van de speltheorie. Het is geen metafoor: schaken is **het schoolvoorbeeld** waarop von Neumann en Nash hun modellen hebben gebouwd.
+Minimax stelt een verwante vraag. Stel dat zwart na jouw zet het beste antwoord vindt: welk resultaat kun je dan nog veiligstellen? Het verschil tussen een gespeelde variant en een strategie is in de opening al te zien.
 
 ## Waarom schaken een bijna perfect wiskundig object is
 
@@ -85,17 +83,15 @@ Stel dat je al een variant hebt gevonden die je een voordeel garandeert. Als je 
 
 Snoei maakt van $35^d$ een $35^{d/2}$: met andere woorden, het **verdubbelt de bereikbare diepte** met hetzelfde rekenbudget. Dat is de technische reden waarom een motor uit 1997 (Deep Blue) Kasparov al kon verslaan.
 
-## Nash, of waarom 1.e4 e5 2.Pf3 Pc6 3.Lb5 al 200 jaar overleeft
+## Wat zegt een Nash-evenwicht over het Spaans?
 
 John Nash heeft minimax gegeneraliseerd naar spellen waar meerdere evenwichten naast elkaar bestaan. Het **Nash-evenwicht** is een toestand waarbij geen enkele speler er belang bij heeft zijn strategie **eenzijdig** te wijzigen, op voorwaarde dat de ander de zijne behoudt.
 
 > **Snelle definitie: Nash-evenwicht.** Stelt je twee bedrijven voor die hun prijzen vaststellen. Als het ene bedrijf verlaagt, wint het klanten maar verliest het marges. Het andere volgt. Beiden belanden bij een prijs waar geen van beiden er belang bij heeft als eerste te bewegen. Dat is een Nash-evenwicht: niet het collectieve optimum, maar een punt waarop niemand iets wint door alleen af te wijken.
 
-Bij schaken vertaalt dit zich naar de openingen.
+Na 1.e4 e5 2.Pf3 Pc6 3.Lb5 is het Spaans op het bord gekomen. Spelers kunnen die stelling vaak bereiken omdat ze graag de plannen spelen die erna ontstaan. Om van een Nash-evenwicht te spreken zou je veel meer moeten weten: welke antwoorden hebben beide spelers voor elke afwijking, en kan een van hen daarmee zijn resultaat verbeteren?
 
-Als men zegt dat een variant *"theoretisch gelijk"* is, betekent dat precies dit: beide partijen hebben middelen die het evenwicht handhaven, en de eerste die eenzijdig afwijkt, riskeert bestraft te worden. Dat is waarom de Spaanse opening (1.e4 e5 2.Pf3 Pc6 3.Lb5) eeuwen overleeft: het is een stabiel evenwicht dat niemand heeft weten te doorbreken.
-
-Onder perfect spel van beide kanten zou *de hele partij* één gigantisch Nash-evenwicht zijn. En als de waarheid van het schaken remise is, dan is dat evenwicht remise. De volledige kartering van deze evenwichten in de huidige openingen is het onderwerp van [Nash-grafen en het evenwicht van openingen](/nl/blog/nash-evenwicht-schaakopeningen/); een enkel repertoire kan meerdere evenwichten bevatten, en de keuze daartussen maakt al deel uit van het meta-spel.
+In het voorbeeld van de [Berlijnse verdediging](/nl/blog/nash-evenwicht-schaakopeningen/) valt zwart met 3...Pf6 de pion op e4 aan. Wit kan rokeren of eerst met d3 de pion dekken. Eén partij waarin beide spelers voor de eerste voortzetting kiezen en remise maken, vertelt nog niet wat ze na het alternatief hadden kunnen bereiken.
 
 ### Dominante strategieën en gedomineerde strategieën
 
@@ -168,7 +164,7 @@ Von Neumann heeft de speltheorie niet uitgevonden voor schaken. Hij heeft ze uit
 - Een "waarheid" van het spel bestaat al (Wit wint, Zwart wint, of remise bij perfect spel), maar $10^{120}$ partijen maken haar onbereikbaar.
 - Minimax = maximaliseer voor jezelf ervan uitgaande dat de ander minimaliseert voor jou. Dat is wat je brein doet zonder het te weten.
 - Alfa-bèta-snoei verdubbelt de bereikbare diepte: de reden waarom Deep Blue Kasparov versloeg in 1997.
-- Het Nash-evenwicht verklaart waarom bepaalde openingen (de Spaanse opening) eeuwen overleven: niemand heeft er belang bij alleen af te wijken.
+- Bij een Nash-evenwicht kan geen speler eenzijdig zijn resultaat verbeteren. Dat een opening lang populair blijft, is onvoldoende om dat aan te tonen.
 - **Eliminatie van gedomineerde strategieën** is wat je in staat stelt slechts 3-5 van de 35 zetten te berekenen: je verwerpt intuïtief wat strikt slechter is.
 - In de praktijk is informatie nooit perfect: de onzekerheid zit in het hoofd van de tegenstander, niet op het bord. Dat is waar psychologie de wiskunde vervangt.
 

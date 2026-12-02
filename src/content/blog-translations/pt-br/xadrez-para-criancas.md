@@ -13,6 +13,8 @@ faq: [{"question": "Com que idade uma criança pode começar o xadrez?", "answer
 
 O ponto de partida mais útil é um convite: observar, experimentar, fazer perguntas e depois escolher continuar ou parar. Este guia apresenta ideias de iniciação a adaptar, com uma distinção essencial entre aprender xadrez e obter um benefício geral nas notas, na memória ou na inteligência.
 
+Para experimentar agora, coloque uma torre em a1 num tabuleiro vazio e marque c3 como destino. Pergunte à criança como chegar lá em dois lances. Se ela passar por c1, ponha uma peça da mesma cor nessa casa e deixe que descubra o caminho por a3. A seção [Uma peça de cada vez](#uma-peça-de-cada-vez) mostra como continuar a brincadeira.
+
 ## O que observar antes de propor uma atividade
 
 Os pontos a seguir ajudam a ajustar uma sessão. Não são um teste do desenvolvimento nem condições médicas que a criança precise cumprir para ter o direito de jogar.

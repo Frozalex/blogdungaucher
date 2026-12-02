@@ -1,11 +1,11 @@
 ---
 heroImageAlt: Um pequeno microfone cuja onda sonora se abre num vasto campo de
   formas idênticas.
-title: "Xadrez e streaming: como o Twitch e o YouTube revolucionaram o jogo"
+title: "Xadrez na Twitch e no YouTube: do PogChamps à transmissão de um clube"
 excerpt: 'O streaming reúne partidas, explicações e conversa com o público. Nakamura, GothamChess e PogChamps: como
   o formato muda a visibilidade do xadrez e o trabalho dos criadores.'
-seoTitle: "Xadrez e streaming: Twitch e YouTube revolucionam o jogo"
-seoDescription: "Streaming e xadrez: Hikaru Nakamura, GothamChess, Botez, Chess.com e Twitch. Como o streaming transformou o xadrez em fenômeno viral e democratizou o jogo."
+seoTitle: "Xadrez na Twitch e no YouTube: do PogChamps à transmissão de um clube"
+seoDescription: "Veja como narrar uma posição para quem está no celular e como interpretar a diferença entre público simultâneo e espectadores únicos."
 frSlug: echecs-et-streaming
 faq:
   - question: "Preciso ter rating para acompanhar uma transmissão?"

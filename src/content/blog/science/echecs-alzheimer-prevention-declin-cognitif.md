@@ -68,7 +68,7 @@ faq:
 
 Les titres promettent parfois une « arme » contre Alzheimer. Les recherches sur les loisirs cognitifs posent une question plus précise : quelles activités sont associées à quels résultats, chez quelles personnes et avec quel protocole ?
 
-Les échecs peuvent être un loisir stimulant et une occasion d'échange. Cela ne les transforme pas en traitement ni en prévention démontrée de la maladie.
+Les échecs peuvent être un loisir stimulant et une occasion d'échange. Leur effet propre sur la prévention de la maladie reste incertain. Si tu cherches une activité à partager, [voici comment préparer une séance de loisir adaptée](#construire-une-séance-de-loisir-sans-en-faire-un-examen), en laissant à la personne le choix des pièces et du moment de s’arrêter.
 
 ## Une cohorte ne teste pas une prescription
 

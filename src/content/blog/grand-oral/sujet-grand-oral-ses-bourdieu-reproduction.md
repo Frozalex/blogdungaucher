@@ -18,8 +18,8 @@ tags:
   - capital culturel
   - reproduction sociale
   - inégalités
-seoTitle: "Grand Oral SES : Bourdieu, échecs et inégalités d’accès"
-seoDescription: "Capital culturel et accès aux échecs : applique le cadre de Bourdieu en distinguant hypothèses, exemples et données nécessaires pour ton Grand Oral SES."
+seoTitle: "Grand oral SES en PDF : Bourdieu et l’accès aux échecs"
+seoDescription: "Télécharge le sujet rédigé en PDF A4. Un plan et des exemples pour expliquer au Grand oral de SES comment le capital culturel éclaire les inégalités d’accès aux échecs."
 ogImage: /images/og/sujet-grand-oral-ses-bourdieu-reproduction-watermarked-og.webp
 heroImage:
   src: /images/blog/sujet-grand-oral-ses-bourdieu-reproduction-watermarked-hero.webp

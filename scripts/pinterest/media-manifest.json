@@ -6,7 +6,7 @@
     "bytes": 2780320,
     "sha256": "1a733bb0cd3d180819eaee736b77782eafc43c79a2d89adcb0c85412e8c8633d",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif.jpg",
     "coverHash": "6bde50d0caaf6e1e827f3f93c85adc4d034ecdd7c2548db448a9d18ad010e6cc",
     "video": {
@@ -777,7 +777,7 @@
     "bytes": 4793909,
     "sha256": "ac5b75e9f1fd3ac385ef37a7fa23e267e3306aca364e90fe37d96e4c6fd99fae",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceHash": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceHash": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "cover": "public/pinterest-media/covers/pourquoi-echecs-probleme-mathematique-impossible-et-ia.jpg",
     "coverHash": "6481294923fa9fa75b014405340c3d0fe3e86d693d049745e013b4fea678d3e8",
     "video": {
@@ -955,7 +955,7 @@
     "bytes": 49965,
     "sha256": "5f0cfa4f28780ff13497bf3338ac2b474d189001848d361bb708d2a13979f2e2",
     "sourceFile": "src/content/blog/esprit/psychologie-du-joueur-d-echecs.md",
-    "sourceHash": "c5c97aaebba3fa4819620057cd0fe2c150ef811d78c624e2f97cb1070e1c4294",
+    "sourceHash": "70253e1c7cac713636c0201cbfe27def51e3fa70399a9c04716cf638e1b027ae",
     "cover": "public/pinterest-media/covers/psychologie-du-joueur-d-echecs--angle-01.jpg",
     "coverHash": "d326d3a8ef6fe52615c2b780a06ea311ab9117a0adc3b1389ace0f64fcaaec1d"
   },
@@ -966,7 +966,7 @@
     "bytes": 49636,
     "sha256": "f060c5f05de418e250d59d9e24c37d5bb2fd564d27ff1d5683688e1dc6b26d87",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif--angle-01.jpg",
     "coverHash": "e085b271adffa8e61fb52e51176ae491ec1d5ebf1f161e74ce750fa5efb9a23b"
   },
@@ -1217,7 +1217,7 @@
     "bytes": 5542781,
     "sha256": "35ed6f2b3a420d459103b3500c1059e725bd8e887add5efd1a736611eb73deaf",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceHash": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceHash": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "cover": "public/pinterest-media/covers/echecs-et-enfants--angle-01.jpg",
     "coverHash": "348582d2c9764311636566b8213799dc1bed273f31fec3671c06af61dc3f085e",
     "video": {
@@ -1337,7 +1337,7 @@
     "bytes": 4984487,
     "sha256": "1cf351b3ff22ef5ec259ce86042daea7aed724a8522dc5dc84c9f1e9de1fd096",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceHash": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceHash": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "cover": "public/pinterest-media/covers/echecs-religion-et-interdit--angle-01.jpg",
     "coverHash": "7e1d3c36fc691c5577074aa8054f3ba36ec53185aad0f1357bffe47fcb762b74",
     "video": {
@@ -1755,7 +1755,7 @@
     "bytes": 57511,
     "sha256": "9c00363161dff240afb107f0733548465ed980cba473a7382e79dddbc4949092",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceHash": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceHash": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "cover": "public/pinterest-media/covers/pourquoi-echecs-probleme-mathematique-impossible-et-ia--angle-01.jpg",
     "coverHash": "e1d9764aea892ce6a03136a41b97d6f87ecb5affc717342500f7cbd7577ad029"
   },
@@ -2216,7 +2216,7 @@
     "bytes": 49677,
     "sha256": "952e6607d216192ba739f06a9ed725efde82312f48416d424ee14a19a7ebb33f",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceHash": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceHash": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "cover": "public/pinterest-media/covers/echecs-et-enfants--angle-02.jpg",
     "coverHash": "aadfc62807d60aea232edc990f3e17e1b79813823e4472fd408c520a88a87d43"
   },
@@ -2336,7 +2336,7 @@
     "bytes": 50532,
     "sha256": "d8cf4ffbcceae6a67a2048c350ce1a7f4d697088bfd83213915218b145d741a9",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceHash": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceHash": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "cover": "public/pinterest-media/covers/echecs-religion-et-interdit--angle-02.jpg",
     "coverHash": "d01578fc8571e37397339fb416348edd5b8106ca5e8c2306a3ecd549e0cb6d42"
   },
@@ -2867,7 +2867,7 @@
     "bytes": 4598479,
     "sha256": "78873e5d17cfd03563f4db857893b3b6d2c8cda6fc782bd0cbf8bfcd3a249147",
     "sourceFile": "src/content/blog/esprit/psychologie-du-joueur-d-echecs.md",
-    "sourceHash": "c5c97aaebba3fa4819620057cd0fe2c150ef811d78c624e2f97cb1070e1c4294",
+    "sourceHash": "70253e1c7cac713636c0201cbfe27def51e3fa70399a9c04716cf638e1b027ae",
     "cover": "public/pinterest-media/covers/psychologie-du-joueur-d-echecs--angle-03.jpg",
     "coverHash": "346a7470a4dba9498de42fd1daad88e8dfae7b6b38d05f326b77d5c0d139782d",
     "video": {
@@ -2907,7 +2907,7 @@
     "bytes": 2872078,
     "sha256": "e32a36283c79187138ac4e40786a534be574752a7836f1d5dee775246537b5af",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif--angle-03.jpg",
     "coverHash": "adbbdd0d74cb4313d8904fac43e05d319613d79afad043b6e37e9da60bd6b7d8",
     "video": {
@@ -3678,7 +3678,7 @@
     "bytes": 2903081,
     "sha256": "fbfc84f32bfd237dd859f64ebae2435abb885b530c7fd2b28edfee9437d3b7f2",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceHash": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceHash": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "cover": "public/pinterest-media/covers/pourquoi-echecs-probleme-mathematique-impossible-et-ia--angle-03.jpg",
     "coverHash": "23951c5973b87522ffb41544123a1c3df59eba1f63330afd3cec9f01be4c8253",
     "video": {
@@ -3856,7 +3856,7 @@
     "bytes": 49874,
     "sha256": "711fa90656e8063f189a85deecc9317e027fa616dea7ee09d2caac863e38aba4",
     "sourceFile": "src/content/blog/esprit/psychologie-du-joueur-d-echecs.md",
-    "sourceHash": "c5c97aaebba3fa4819620057cd0fe2c150ef811d78c624e2f97cb1070e1c4294",
+    "sourceHash": "70253e1c7cac713636c0201cbfe27def51e3fa70399a9c04716cf638e1b027ae",
     "cover": "public/pinterest-media/covers/psychologie-du-joueur-d-echecs--angle-04.jpg",
     "coverHash": "b47d66cdbfca024b243c6a10740ebea8de45cec930428ff7a9f47a8eec248e86"
   },
@@ -3867,7 +3867,7 @@
     "bytes": 49723,
     "sha256": "bca0e5d64ad2449720a0ad50ecf34883390765404bb87af10a1add8f201d56b8",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif--angle-04.jpg",
     "coverHash": "3a5469f8b3312827668a7e5807a64e698b5526ba0b10dccaacdac19943a50da7"
   },
@@ -4118,7 +4118,7 @@
     "bytes": 4372611,
     "sha256": "5fe2edc6d108ca294595ed2a7de63d56bd6798f6ff4ca445349dff11859764f0",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceHash": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceHash": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "cover": "public/pinterest-media/covers/echecs-et-enfants--angle-04.jpg",
     "coverHash": "5d3ce70da05eb9dbd561294e554d841824be98f4b16eb6faf4769d7bcd57e393",
     "video": {
@@ -4238,7 +4238,7 @@
     "bytes": 5064848,
     "sha256": "a744595638a38d05e6f6ad0a8f96ddf4d1a88915fe6d9647cbc5d3ca7ddf4550",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceHash": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceHash": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "cover": "public/pinterest-media/covers/echecs-religion-et-interdit--angle-04.jpg",
     "coverHash": "b538ce04875110845749c376b044dce5f305e042a55663306a27dd385802be50",
     "video": {
@@ -4656,7 +4656,7 @@
     "bytes": 52788,
     "sha256": "b9ebd474142abefe8a63f57d5af343895ce92d0692721fbe20dd5b0854f74341",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceHash": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceHash": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "cover": "public/pinterest-media/covers/pourquoi-echecs-probleme-mathematique-impossible-et-ia--angle-04.jpg",
     "coverHash": "6cfbbe1a769d6181d225f0d191c41ac9e6dea21fb0bebb2fa46fe75ba39c3b40"
   },
@@ -5117,7 +5117,7 @@
     "bytes": 49595,
     "sha256": "3c64634992644a7e485076fac8b1b8e3c28fdf866c9f9a03db61507b41cd3b5e",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceHash": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceHash": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "cover": "public/pinterest-media/covers/echecs-et-enfants--angle-05.jpg",
     "coverHash": "ff50161ff227f8d0fec037b17a91f4be232f6d264183988d3a1b51bf65aafb9a"
   },
@@ -5237,7 +5237,7 @@
     "bytes": 50433,
     "sha256": "7b026be8ff0afbffc0581ec521454c68fbd341f22dd23157662a85f485aad1f6",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceHash": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceHash": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "cover": "public/pinterest-media/covers/echecs-religion-et-interdit--angle-05.jpg",
     "coverHash": "ff850ab7f1fd6e90730f8860f3a77c5d3b336d0860151333c6aeff036e19910c"
   },
@@ -5768,7 +5768,7 @@
     "bytes": 5200221,
     "sha256": "c295aedcb5894bbf58c2891fb93166d0d5de1a9ac3eeff217bf7c2d4713f2942",
     "sourceFile": "src/content/blog/esprit/psychologie-du-joueur-d-echecs.md",
-    "sourceHash": "c5c97aaebba3fa4819620057cd0fe2c150ef811d78c624e2f97cb1070e1c4294",
+    "sourceHash": "70253e1c7cac713636c0201cbfe27def51e3fa70399a9c04716cf638e1b027ae",
     "cover": "public/pinterest-media/covers/psychologie-du-joueur-d-echecs--angle-06.jpg",
     "coverHash": "f5406e2123e623c8de9e65172b5bcaea5c1732fdf3f066f27f41be4a409e7557",
     "video": {
@@ -5808,7 +5808,7 @@
     "bytes": 3869411,
     "sha256": "15832d5aca85425c2d32411529eac4455211fdb848bd90427db068ed14703a82",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif--angle-06.jpg",
     "coverHash": "532617d564b9064086fee46ac3a9b1a1e1e7de934f43bbf4490a5c1f42c0546c",
     "video": {
@@ -6568,7 +6568,7 @@
     "bytes": 4152466,
     "sha256": "5598c0c200c002f14a895edaa99070b9a50a06f7f42121048983556232384a9a",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceHash": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceHash": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "cover": "public/pinterest-media/covers/pourquoi-echecs-probleme-mathematique-impossible-et-ia--angle-06.jpg",
     "coverHash": "677cc755869bb2629c50a6d035e81d72e55002ac28f809df2270a9273d4cf890",
     "video": {
@@ -6746,7 +6746,7 @@
     "bytes": 49739,
     "sha256": "1498fbc4da37b0b929ea254f5d5ce3ff4f9e24743bfdb8d8f2f98aece90fe239",
     "sourceFile": "src/content/blog/esprit/psychologie-du-joueur-d-echecs.md",
-    "sourceHash": "c5c97aaebba3fa4819620057cd0fe2c150ef811d78c624e2f97cb1070e1c4294",
+    "sourceHash": "70253e1c7cac713636c0201cbfe27def51e3fa70399a9c04716cf638e1b027ae",
     "cover": "public/pinterest-media/covers/psychologie-du-joueur-d-echecs--angle-07.jpg",
     "coverHash": "1b4a198a4fb2496daee8b9cbc3bcafb9c75cd7cb7bc3b4526005889b75bf5d5d"
   },
@@ -6757,7 +6757,7 @@
     "bytes": 49476,
     "sha256": "7de81840906ad588f5e56ab0a81510a09e78c4ff4fc952af83fb0174ae35cb8b",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif--angle-07.jpg",
     "coverHash": "7ec200644e0de05c8451ee5eb30deb101e41c97034846ad5b9a1ef7a3a433ead"
   },
@@ -7008,7 +7008,7 @@
     "bytes": 4351896,
     "sha256": "d580fc630e95ce3028edb2dc84853796bac1cbbbd5856f4da575ab8eedb8ed07",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceHash": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceHash": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "cover": "public/pinterest-media/covers/echecs-et-enfants--angle-07.jpg",
     "coverHash": "bdb5e2e804bce1c66adbae2e010d208c39551e6ad973803bde8959abe12adace",
     "video": {
@@ -7128,7 +7128,7 @@
     "bytes": 5419633,
     "sha256": "5872136e22eb23965b5e63c5e7031be15d0c423bc89013160ec76ca9b5bfe08e",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceHash": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceHash": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "cover": "public/pinterest-media/covers/echecs-religion-et-interdit--angle-07.jpg",
     "coverHash": "bfbe62b7897e138093021b780f4ed44e9f08e6519d257404b1e1a302d6176a04",
     "video": {
@@ -7557,7 +7557,7 @@
     "bytes": 50530,
     "sha256": "54985aa3e83f8fe1f718a34579d450afd8e57912f634a15e846ca537e456250f",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceHash": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceHash": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "cover": "public/pinterest-media/covers/pourquoi-echecs-probleme-mathematique-impossible-et-ia--angle-07.jpg",
     "coverHash": "f1ff38069bebdb582518765e0d25e27511dc2f09c21bfcbefea07a658f24b188"
   },
@@ -7968,7 +7968,7 @@
     "bytes": 49654,
     "sha256": "08767caaea4af985957d6a997eca6c435a70ddc23ba4688c133c7e7f8965bd8d",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceHash": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceHash": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "cover": "public/pinterest-media/covers/echecs-et-enfants--angle-08.jpg",
     "coverHash": "6098c3cb20ea33041b8ef74793b1b1a888a604bbb4d315e816b9c8ef27cf11bb"
   },
@@ -8088,7 +8088,7 @@
     "bytes": 50051,
     "sha256": "ecc15bbb6cb032c4f4982f12dd8ca50834de4642ee2d4c0b3c8a177d9c39c585",
     "sourceFile": "src/content/blog/societe/echecs-religion-et-interdit.md",
-    "sourceHash": "a02534c8209e90bc931813507402c08ab82d36ff5c89bbb3fcd734103b498c9e",
+    "sourceHash": "c23887431e591ba85148620ca4c2bebf2b515ed289acc530e8af1eca179e4f6d",
     "cover": "public/pinterest-media/covers/echecs-religion-et-interdit--angle-08.jpg",
     "coverHash": "d0dd1af754f478eb11ed1dba90afb037983e43e3686f606fc9c11d2b1c7577e5"
   },
@@ -8561,7 +8561,7 @@
     "bytes": 5280735,
     "sha256": "fa7bf889dcc2bb120587f4d01c4de66e3c140c0a33d5f45f9a3c5f75949257d6",
     "sourceFile": "src/content/blog/esprit/psychologie-du-joueur-d-echecs.md",
-    "sourceHash": "c5c97aaebba3fa4819620057cd0fe2c150ef811d78c624e2f97cb1070e1c4294",
+    "sourceHash": "70253e1c7cac713636c0201cbfe27def51e3fa70399a9c04716cf638e1b027ae",
     "cover": "public/pinterest-media/covers/psychologie-du-joueur-d-echecs--angle-09.jpg",
     "coverHash": "69c941eb3d0088f56008319ec5827c6a5e57190074dffee90a42329ac889a2a4",
     "video": {
@@ -8601,7 +8601,7 @@
     "bytes": 3764858,
     "sha256": "d0587bb136f90e0d9ff131418c8ab8cfd5c0f5e95d4e8fc0102c4eb58a56c9b7",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif--angle-09.jpg",
     "coverHash": "1bcf1278f458ace679fac146ad44623aa86000ad6e57aaf34697969522c2c545",
     "video": {
@@ -9248,7 +9248,7 @@
     "bytes": 3081684,
     "sha256": "c1f0ccd7784787b1d8b5794700d6ffde4972a68dd52080d32396cfd4b4818e41",
     "sourceFile": "src/content/blog/science/pourquoi-echecs-probleme-mathematique-impossible-et-ia.md",
-    "sourceHash": "39a80bbab331a0e7532b1d3726fb389dcadc2aee4930df12217ae129ab514955",
+    "sourceHash": "5743ecf841d1b0b3a508bdaca9c1a822b498df720eb01fe5e03e37c3d89ec48a",
     "cover": "public/pinterest-media/covers/pourquoi-echecs-probleme-mathematique-impossible-et-ia--angle-09.jpg",
     "coverHash": "db62960939913a00e0755bea9c7624e7e2d48af791063b51a452830d9b2121f5",
     "video": {
@@ -9397,7 +9397,7 @@
     "bytes": 47474,
     "sha256": "c1dd323d20bee5f4fd3fb8087e9575fa5c8060ac80970f8ce9c160f83ff5ff28",
     "sourceFile": "src/content/blog/esprit/psychologie-du-joueur-d-echecs.md",
-    "sourceHash": "c5c97aaebba3fa4819620057cd0fe2c150ef811d78c624e2f97cb1070e1c4294",
+    "sourceHash": "70253e1c7cac713636c0201cbfe27def51e3fa70399a9c04716cf638e1b027ae",
     "cover": "public/pinterest-media/covers/psychologie-du-joueur-d-echecs--angle-10.jpg",
     "coverHash": "fbab82760413df3acd323e40512f91a8375840f3e0b61db32fdd1f2468146684"
   },
@@ -9408,7 +9408,7 @@
     "bytes": 49631,
     "sha256": "f80172398be0bee24aa7f708c0d7c2478d35f6f48e61d340f75f1520f0e37dad",
     "sourceFile": "src/content/blog/science/echecs-alzheimer-prevention-declin-cognitif.md",
-    "sourceHash": "1e16b02733f0ad06a00e2c2ca0544c94bdec36ea7d9abd724c9f41fa5e5540a9",
+    "sourceHash": "61dc1ebca4bab158caad119ef748ab989c43083bac43e822ac054c9ebdb919f8",
     "cover": "public/pinterest-media/covers/echecs-alzheimer-prevention-declin-cognitif--angle-10.jpg",
     "coverHash": "95c3c66807c7a3d3904c95708b15d0f459cb7547ff452a9115bd7eb02831c6e0"
   },
@@ -9637,7 +9637,7 @@
     "bytes": 4810898,
     "sha256": "58e13e9d8827ec91f98425d15b13bd7d65f9408eaad1cd80d56ab45282b1c113",
     "sourceFile": "src/content/blog/societe/echecs-et-enfants.md",
-    "sourceHash": "664e97e6c16c2281314121592628cd3324a0defe3c6b772c8c096d26f1308f1a",
+    "sourceHash": "292f1a4cbf52e266cd672c80abdb0d231f9b97404897760387db08c0c946f977",
     "cover": "public/pinterest-media/covers/echecs-et-enfants--angle-10.jpg",
     "coverHash": "2895b7c5765191db613a96c8f3869b3dd521a5270d1317b97d6a4450d287d47c",
     "video": {

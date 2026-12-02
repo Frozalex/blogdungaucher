@@ -5,7 +5,7 @@ title: "Chess and Streaming: How Twitch and YouTube Revolutionized the Game"
 excerpt: 'Live chess combines games, explanations and audience interaction. Nakamura, GothamChess and PogChamps:
   how streaming changes chess visibility and creators’ work.'
 seoTitle: "Chess and Streaming: How Twitch and YouTube Revolutionized the Game"
-seoDescription: "Chess streaming: Hikaru Nakamura, GothamChess, Botez, Chess.com and Twitch. How streaming transformed chess into a viral phenomenon and democratized the game."
+seoDescription: "What did PogChamps bring to chess on Twitch? Follow a game with the evaluation bar hidden, then see how viewer counts change the story a stream tells."
 enSlug: "chess-and-streaming"
 draft: false
 faq:

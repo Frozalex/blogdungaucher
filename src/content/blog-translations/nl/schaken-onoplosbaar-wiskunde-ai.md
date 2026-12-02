@@ -2,7 +2,7 @@
 title: "Waarom schaken een (bijna) onoplosbaar wiskundig probleem is - en hoe AI het toch aanpakt"
 frSlug: "pourquoi-echecs-probleme-mathematique-impossible-et-ia"
 excerpt: "De zettenboom explodeert, het getal van Shannon geeft duizeling, en toch corrigeert een motor je in seconden. Is schaken werkelijk 'onoplosbaar'? Hier is wat wiskunde, informatica en AI werkelijk doen onder de motorkap."
-seoTitle: "Schaken en AI: het wiskundig onmogelijke oplossen | Blog van een Linkshandige"
+seoTitle: "Schaken en AI: het wiskundig onmogelijke oplossen"
 seoDescription: "Is schaken wiskundig oplosbaar? Ontdek hoe AI het spel revolutioneerde en waarom motoren nu mensen verslaan bij elke gelegenheid."
 publishDate: "2026-04-09"
 category: "science"
