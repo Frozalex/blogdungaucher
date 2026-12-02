@@ -6,7 +6,7 @@ seoTitle: "Schaken en AI: het wiskundig onmogelijke oplossen"
 seoDescription: "Is schaken wiskundig oplosbaar? Ontdek hoe AI het spel revolutioneerde en waarom motoren nu mensen verslaan bij elke gelegenheid."
 publishDate: "2026-04-09"
 category: "science"
-tags: ["échecs", "mathématiques", "complexité", "EXPTIME", "nombre de Shannon", "arbre des coups", "minimax", "alpha-bêta", "moteur d'échecs", "IA", "Stockfish"]
+tags: ["schaken", "wiskunde", "complexiteit", "EXPTIME", "Shannongetal", "zettenboom", "minimax", "alfabèta", "schaakengine", "AI", "Stockfish"]
 draft: false
 faq:
   - question: "Zal schaken ooit 'opgelost' worden?"
