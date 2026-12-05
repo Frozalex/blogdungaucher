@@ -1,0 +1,16 @@
+services:
+  olympus:
+    image: node:22-alpine
+    user: node
+    working_dir: /app
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3084"
+      OLYMPUS_DATA: /var/lib/olympus
+    command: ["node", "serveur.mjs"]
+    volumes:
+      - .:/app:ro
+      - /var/lib/olympus:/var/lib/olympus
+    ports:
+      - "127.0.0.1:3084:3084"
+    restart: unless-stopped
