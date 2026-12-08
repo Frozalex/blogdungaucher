@@ -91,7 +91,7 @@
     "theorie-des-jeux-aux-echecs",
     "theorie-du-chaos-aux-echecs"
   ],
-  "updatedAt": "2026-12-07T20:43:55.593Z",
+  "updatedAt": "2026-12-08T18:27:01.914Z",
   "version": 2,
   "channels": {
     "ntfy": [
@@ -242,6 +242,7 @@
       "effet-de-halo-aux-echecs",
       "effet-dunning-kruger-aux-echecs",
       "effet-placebo-aux-echecs",
+      "effet-spectateur-aux-echecs",
       "faut-il-vraiment-etudier-les-ouvertures",
       "faux-souvenirs-aux-echecs",
       "formation-des-habitudes-aux-echecs",
