@@ -91,7 +91,7 @@
     "theorie-des-jeux-aux-echecs",
     "theorie-du-chaos-aux-echecs"
   ],
-  "updatedAt": "2026-12-08T18:27:01.914Z",
+  "updatedAt": "2026-12-10T22:45:09.480Z",
   "version": 2,
   "channels": {
     "ntfy": [
@@ -266,6 +266,7 @@
       "loi-de-murphy-aux-echecs",
       "manipulation-emotionnelle-aux-echecs",
       "mecanismes-de-defense-aux-echecs",
+      "memoriser-parties-aux-echecs",
       "minimax-aux-echecs",
       "neurones-miroirs-aux-echecs",
       "neuroplasticite-aux-echecs",
