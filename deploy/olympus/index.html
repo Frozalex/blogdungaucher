@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><title>Classement Olympus | Blog d’un Gaucher</title>
+  <link rel="stylesheet" href="/olympus/style.css"><script defer src="/olympus/app.js"></script>
+</head>
+<body>
+  <header><a href="/fr/">Blog d’un Gaucher</a><span id="live" role="status">Connexion au direct…</span></header>
+  <main>
+    <div class="top"><div><p>Olympus</p><h1>Classement</h1></div><div class="clock"><span id="phase">Avant le départ</span><strong id="clock">00:00</strong></div></div>
+    <table><caption class="sr">Classement des équipes</caption><thead><tr><th>Rang</th><th>Équipe</th><th>Points</th><th>Dernier point <small>(temps de jeu)</small></th></tr></thead><tbody id="board"></tbody></table>
+    <p class="hint">Les quatre premiers flags valent 1 point chacun. Le duel rapporte 2 points.</p>
+    <details id="history"><summary>Temps par épreuve</summary><div id="times"></div></details>
+    <section>
+      <form id="login"><label for="key">Code d’accès équipe ou jury</label><div class="row"><input id="key" type="password" maxlength="160" autocomplete="off" required><button>Entrer</button></div></form>
+      <div id="private" hidden><div class="row"><h2 id="who"></h2><button class="light" type="button" id="logout">Quitter</button></div>
+        <form id="send" hidden><label for="stage">Épreuve</label><select id="stage"></select>
+          <div id="word"><label for="answer">Flag trouvé</label><input id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="256"></div>
+          <div id="upload" hidden><label for="proof">Fichier Packet Tracer (.pkt, 4 Mio maximum)</label><input type="file" id="proof" accept=".pkt"></div>
+          <button id="submit">Envoyer</button>
+        </form>
+        <div id="jury" hidden><div class="row"><button id="begin">Lancer le parcours</button><button id="final">Lancer le duel de 15 minutes</button></div><div id="queue"></div></div>
+      </div>
+      <p id="feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</body></html>
