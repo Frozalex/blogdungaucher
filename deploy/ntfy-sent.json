@@ -91,7 +91,7 @@
     "theorie-des-jeux-aux-echecs",
     "theorie-du-chaos-aux-echecs"
   ],
-  "updatedAt": "2026-12-22T14:00:53.369Z",
+  "updatedAt": "2026-12-24T13:53:43.170Z",
   "version": 2,
   "channels": {
     "ntfy": [
@@ -241,6 +241,7 @@
       "echecs-vs-go-complexite-intelligence",
       "echecs-vs-jeux-video-cerveau",
       "echecs-vs-philosophie-pensee-strategique",
+      "echecs-vs-poker-strategie",
       "effet-barnum-aux-echecs",
       "effet-de-halo-aux-echecs",
       "effet-dunning-kruger-aux-echecs",
