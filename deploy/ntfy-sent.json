@@ -91,7 +91,7 @@
     "theorie-des-jeux-aux-echecs",
     "theorie-du-chaos-aux-echecs"
   ],
-  "updatedAt": "2026-12-28T16:40:25.898Z",
+  "updatedAt": "2026-12-29T15:01:32.403Z",
   "version": 2,
   "channels": {
     "ntfy": [
@@ -189,6 +189,7 @@
     "push": [
       "5-biais-cognitifs-blunder",
       "analyser-ses-parties",
+      "aversion-a-la-perte-aux-echecs",
       "biais-de-confirmation-aux-echecs",
       "biais-du-survivant-aux-echecs",
       "bienfaits-des-pauses-aux-echecs",
