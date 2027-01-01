@@ -4,18 +4,18 @@
 
 Les 152 fichiers de `src/content/blog-translations/nl/` ont chacun été rapprochés de leur source française par `frSlug` ; aucune source ne manque. Trois niveaux de lecture, à ne pas confondre :
 
-1. **Lecture intégrale des deux versions** : les vingt et un articles du groupe A seulement. Leurs écarts de fond sont confirmés.
+1. **Lecture intégrale des deux versions** : les vingt-six articles du groupe A seulement. Leurs écarts de fond sont confirmés, sauf pour `conformisme-schaken`, déjà conforme sur le fond.
 2. **Comparaison des titres, intertitres, nombres et noms propres** : les 97 autres articles publiés au 1er janvier 2027 (groupes B, C et E). Un écart y est un indice à vérifier à la lecture, pas une preuve d'erreur.
-3. **Mesures seules** (volume, nombre de sections, adresses citées) : les 34 articles programmés après cette date (groupe D). Aucun jugement de fond n'est porté.
+3. **Mesures seules** (volume, nombre de sections, adresses citées) : 29 des 34 articles programmés après cette date (groupe D). Aucun jugement de fond n'est porté.
 
 Un plan différent n'est pas une faute : une traduction peut avoir une section propre valable. Les colonnes d'adresses comptent les URL externes présentes d'un seul côté, liens encyclopédiques compris ; elles ne disent pas qu'une source est fausse. Les mots sont comptés sur le corps, hors adresses et balises, par un script de travail ; ils diffèrent légèrement des autres audits du dépôt.
 
 | Groupe | Contenu | Fichiers |
 | --- | --- | ---: |
-| A | Priorité traitée : santé et cognition, écarts confirmés (lots 1 à 4) | 21 |
+| A | Traités : santé, cognition et parutions de janvier 2027 (lots 1 à 5) | 26 |
 | B | Priorité 1 restante : santé, cognition ou psychologie, indices d'effets non démontrés ou de plan ancien | 16 |
 | C | Priorité 2 : autres écarts possibles de sources, de chiffres ou de plan | 65 |
-| D | Programmés, mesures seules | 34 |
+| D | Programmés, mesures seules | 29 |
 | E | Plan proche, ou réécrit récemment sur un plan propre : pas de priorité | 16 |
 
 ## A. Écarts confirmés, traités
@@ -70,6 +70,18 @@ Détail dans `traductions-nl-lot-4-2027-01-01.md`.
 | woede-ragequit-schaken | echecs-et-colere-ragequit | 2026-06-08 | 1689 / 1630 | 10 / 8 | 2 | 6 |
 | stress-toernooi-schaken | echecs-stress-tournoi | 2026-10-08 | 1724 / 1642 | 12 / 9 | 3 | 0 |
 | lichaam-en-schaken | echecs-et-le-corps | 2026-09-24 | 1659 / 1645 | 12 / 10 | 2 | 0 |
+
+### Lot 5
+
+Détail dans `traductions-nl-lot-5-2027-01-01.md`.
+
+| Traduction nl | Source fr | Publication | Mots fr / nl | H2 fr / nl | URL fr absentes | URL nl seules |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| schaken-versus-muziek | echecs-vs-musique-cerveau | 2027-01-04 | 1643 / 1668 | 11 / 8 | 2 | 2 |
+| ankervooroordeel-schaken | biais-d-ancrage-aux-echecs | 2027-01-05 | 1647 / 1727 | 11 / 6 | 2 | 1 |
+| conformisme-schaken | conformisme-aux-echecs | 2027-01-12 | 1682 / 1623 | 8 / 7 | 0 | 0 |
+| keuzeparadox-schaken | paradoxe-du-choix-aux-echecs | 2027-01-19 | 1687 / 1629 | 11 / 6 | 1 | 0 |
+| operante-conditionering-schaken | conditionnement-operant-aux-echecs | 2027-01-26 | 1721 / 1622 | 11 / 7 | 2 | 1 |
 
 ## B. Priorité 1 restante
 
@@ -174,11 +186,6 @@ Classés par nombre total d'adresses externes divergentes. Les textes Grand oral
 
 | Traduction nl | Source fr | Publication | Mots fr / nl | H2 fr / nl | URL fr absentes | URL nl seules |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| schaken-versus-muziek | echecs-vs-musique-cerveau | 2027-01-04 | 1643 / 1668 | 11 / 8 | 2 | 2 |
-| ankervooroordeel-schaken | biais-d-ancrage-aux-echecs | 2027-01-05 | 1647 / 1727 | 11 / 6 | 2 | 1 |
-| conformisme-schaken | conformisme-aux-echecs | 2027-01-12 | 1682 / 1623 | 8 / 7 | 0 | 0 |
-| keuzeparadox-schaken | paradoxe-du-choix-aux-echecs | 2027-01-19 | 1687 / 1629 | 11 / 6 | 1 | 0 |
-| operante-conditionering-schaken | conditionnement-operant-aux-echecs | 2027-01-26 | 1721 / 1622 | 11 / 7 | 2 | 1 |
 | zelfvervullende-profetie-schaken | prophetie-auto-realisatrice-aux-echecs | 2027-02-02 | 1649 / 1885 | 11 / 10 | 1 | 1 |
 | klassieke-conditionering-schaken | conditionnement-classique-aux-echecs | 2027-02-09 | 1663 / 1623 | 11 / 8 | 3 | 0 |
 | sociale-vergelijking-schaken | comparaison-sociale-aux-echecs | 2027-02-16 | 1646 / 1802 | 11 / 8 | 1 | 1 |
