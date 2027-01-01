@@ -1,165 +1,191 @@
 ---
-title: "Schaken en ruimtelijk inzicht: het brein dat in 3D ziet"
+title: "Schaken en ruimtelijk inzicht: wat de onderzoeken laten zien"
 excerpt: >-
-  8 zetten vooruit visualiseren zonder de stukken aan te raken. Mentaal varianten berekenen op een bord
-  dat alleen in je hoofd bestaat. Schaken doet een beroep op visualisatievaardigheden die de
-  neurowetenschap steeds preciezer begint te meten.
-seoTitle: "Schaken en ruimtelijk inzicht: hoe het schaakbord het visueel-ruimtelijke brein traint"
+  Een variant berekenen zonder de stukken te verplaatsen vraagt dat je je een veranderend bord voorstelt. Oogbewegingen,
+  beeldvorming en blindschaak verhelderen die vaardigheid, zonder een algemene ruimtelijke winst buiten schaken aan te
+  tonen.
+seoTitle: "Schaken en ruimtelijk inzicht: expertise en transfer"
 seoDescription: >-
-  Schaken en ruimtelijk inzicht: mentale rotatie, visualisatie, blindschaak. Hoe het spel visueel-ruimtelijke
-  vaardigheden ontwikkelt volgens de neurowetenschap.
+  Visualisatie, blindschaak en fMRI: wat onderzoek naar schaakexpertise laat zien, zonder hersenactiviteit met
+  aangetoonde transfer te verwarren.
 frSlug: echecs-et-vision-spatiale
 draft: false
 faq:
   - question: "Verbetert schaken echt het ruimtelijk inzicht?"
     answer: >-
-      Studies suggereren van wel. De meta-analyse van Tejada-Gallardo et al. (2021), gebaseerd op 17
-      studies, vindt een significant positief effect (ES = 0,54) van schaakpraktijk op ruimtelijk
-      redeneren. De effecten zijn duidelijker bij kinderen (6-12 jaar) dan bij volwassenen, wat wijst op
-      een optimaal ontwikkelingsvenster. Zoals bij andere cognitieve voordelen van schaken hangt de
-      overdracht echter af van de kwaliteit van de instructie.
+      Door te spelen ontwikkel je schaakvaardigheden. Dat bewijst geen algemene verbetering van het ruimtelijk inzicht.
+      Sala en Gobet (2017) benadrukken dat de geschatte effecten kleiner worden naarmate het protocol beter is en dat
+      actieve controlegroepen in schaakonderzoek bijzonder zeldzaam waren.
   - question: "Hoe visualiseren grootmeesters varianten?"
     answer: >-
-      Niet fotografisch: dat is een populaire mythe. Eye-tracking- en verbale protocolstudies (de Groot,
-      1946; Charness, 1992) tonen aan dat grootmeesters een schematische representatie behouden van de
-      stukken die *belangrijk* zijn voor de lopende variant, niet een volledig beeld van het bord. Ze
-      gebruiken 'ruimtelijke ankers' (sleutelstukken waarvan de positie precies wordt bijgehouden) terwijl
-      de rest schematischer wordt verwerkt.
+      De waarnemingen van Charness en collega's (2001) tonen een selectievere aandacht bij experts: ze kijken vaker naar
+      de relevante stukken en naar bepaalde lege velden. Dat zegt iets over de selectie van informatie, maar geeft geen
+      volledig beeld van hun mentale voorstelling tijdens het rekenen.
   - question: "Wat is mentale rotatie en waarom is het belangrijk bij schaken?"
     answer: >-
-      Mentale rotatie is het vermogen om een driedimensionaal object mentaal te draaien om het vanuit een
-      andere hoek te bekijken. Bij schaken past het anders toe: berekenen wat de tegenstander ziet vanaf
-      zijn kant van het bord (mentaal het perspectief omkeren), of visualiseren hoe een stelling evolueert
-      na meerdere zetten (temporele transformatie van de stelling). Deze twee bewerkingen activeren
-      vergelijkbare gebieden als klassieke mentale rotatie.
+      Bij mentale rotatie stel je je voor dat een voorwerp in het vlak of in de ruimte wordt gedraaid. Een variant
+      berekenen vraagt eerder dat je de plaats van de stukken en hun relaties bijwerkt. Die taken kunnen bepaalde
+      ruimtelijke eisen delen, maar zijn niet onderling verwisselbaar; transfer moet je testen.
   - question: "Is blindschaak nuttig voor visualisatie?"
     answer: >-
-      Ja, het is de meest directe oefening om visualisatie te ontwikkelen. Beginnen met eenvoudige
-      blindpartijen tegen jezelf (een opening uit het hoofd spelen, dan het bord heropenen om te
-      controleren) is toegankelijk vanaf een gemiddeld niveau. Volledige blindpartijen tegen een
-      tegenstander zijn voorbehouden aan sterke spelers (vanaf ongeveer 1600-1700 Elo), maar gedeeltelijke
-      oefeningen (5-10 eerste zetten blind) kunnen ruim daaronder worden beoefend.
+      Je kunt het gebruiken als oefening om je stellingen voor te stellen. Begin met enkele zetten van een bekende
+      opening en controleer daarna het bord. Er is hier geen gevalideerde Elo-grens en geen garantie op vooruitgang. Pas
+      de moeilijkheid aan wat je werkelijk kunt volgen.
   - question: "Helpt schaken kinderen bij ruimtelijke wiskunde?"
     answer: >-
-      Waarschijnlijk wel, via ruimtelijk redeneren. Ruimtelijke wiskunde (meetkunde, trigonometrie,
-      sommige aspecten van algebra) vereist een mentale representatie van vormen en hun transformaties.
-      Studies tonen aan dat kinderen die schaken beoefenen hun scores in meetkunde meer verbeteren dan in
-      pure rekenkunde. De link is ruimtelijk redeneren, een gemeenschappelijke component.
+      Op basis van de aangehaalde onderzoeken kun je dat niet beloven. De synthese van Sala en Gobet (2017) wijst op de
+      beperkte controles en levert geen bewijs van algemene ruimtelijke transfer. Leren schaken kan een doel op zich
+      zijn; een voordeel bij meetkunde vraagt om een eigen bewijs.
+heroImageAlt: Een zwevende maquette, teruggebracht tot enkele dragende balken, terwijl de rest van het gebouw ontbreekt.
 ---
 
-[Vishy Anand](https://nl.wikipedia.org/wiki/Viswanathan_Anand) speelde 8 schaakpartijen tegelijk, blind, zonder ook maar één bord te zien, en versloeg al zijn tegenstanders. In zijn hoofd: 8 verschillende stellingen, elk met tientallen stukken, afzonderlijke partijverhalen, plannen en tegenplannen, allemaal tegelijk vastgehouden gedurende uren.
+Kijk naar een stelling en stel je dan enkele halve zetten voor zonder de stukken aan te raken. De loper wisselt van diagonaal, een veld komt vrij, een toren wordt aangevallen: je moet relaties bijwerken, niet alleen een foto van het bord bewaren.
 
-Dit is geen magie. Het is [ruimtelijke visualisatie](/nl/blog/visualisatie-schaken/#visualisatietraining) tot het uiterste gedreven: een vaardigheid die schaken aantoonbaar ontwikkelt, en die de neurowetenschap steeds beter begint te begrijpen.
+Blindschaak drijft deze vaardigheid heel ver. Onderzoek naar waarneming en beeldvorming helpt dat werk te beschrijven; je kunt er niet uit afleiden dat schaken vanzelf alle ruimtelijke vermogens verbetert.
+
+## Kernpunten
+
+- De synthese van Sala en Gobet (2017) vermeldt een totaaleffect van 0,34 voor schaakinterventies, maar benadrukt de zwakke experimentele controles. Dit resultaat toont geen algemene ruimtelijke winst aan.
+- Atherton en collega's (2003) zien activiteit in frontale, pariëtale en occipitale gebieden tijdens het analyseren van stellingen. Dit onderzoek toont geen effect van training en geen transfer naar mentale rotatie aan.
+- Blindschaak doet een beroep op de mentale voorstelling van stellingen. Guinness documenteert de 48 simultaanpartijen van Timur Gareyev in december 2016.
+- De oogbewegingen die Charness en collega's (2001) registreren, tonen bij experts een gerichtere selectie van informatie. Je kunt er niet hun hele mentale beeld van een variant mee beschrijven.
+- De voorgestelde oefeningen richten zich op het voorstellen van stellingen. Stem de moeilijkheid af op wat je kunt volgen, zonder Elo-grens of optimale leeftijd uit deze onderzoeken af te leiden.
 
 ## Ruimtelijke cognitie: waar hebben we het over?
 
-Ruimtelijke cognitie duidt op het geheel van mentale vermogens die het mogelijk maken om ruimte te representeren, te transformeren en erin te navigeren: of die nu fysiek is (je oriënteren in een gebouw) of abstract (een moleculaire structuur visualiseren in scheikunde, een architectenplan lezen).
+Ruimtelijke cognitie is het geheel van mentale vermogens waarmee je je ruimte voorstelt, haar omvormt en erin navigeert: fysiek (je weg vinden in een gebouw) of abstract (je een molecuulstructuur voorstellen in de scheikunde, een bouwtekening lezen).
 
 Onderzoekers onderscheiden doorgaans meerdere componenten:
 
-**Ruimtelijke visualisatie:** Het vermogen om tweedimensionale of driedimensionale objecten mentaal te manipuleren: ze te draaien, samen te stellen, hun uiterlijk vanuit verschillende hoeken voor te stellen.
+**Ruimtelijke visualisatie:** het vermogen om twee- of driedimensionale voorwerpen mentaal te bewerken: ze draaien, samenvoegen, je voorstellen hoe ze er vanuit een andere hoek uitzien. We hebben een apart artikel over [visualisatie bij schaken](/nl/blog/visualisatie-schaken/).
 
-**Ruimtelijk geheugen:** Het vermogen om stellingen en configuraties te onthouden en op te roepen: waar de stukken zich bevonden aan het einde van het middenspel, wat de pionnenstructuur was 10 zetten geleden.
+**Ruimtelijk geheugen:** het vermogen om posities en configuraties te onthouden en op te halen: waar de stukken aan het einde van het middenspel stonden, hoe de pionnenstructuur er tien zetten geleden uitzag.
 
-**Ruimtelijk redeneren:** Het vermogen om ruimte te gebruiken om problemen op te lossen: afleiden dat een stuk op c5 bepaalde velden controleert, trajecten van stukken voorspellen, geometrische relaties tussen velden begrijpen.
+**Ruimtelijk redeneren:** het vermogen om ruimte te gebruiken om problemen op te lossen: afleiden welke velden een stuk op c5 beheerst, de banen van stukken voorspellen, de meetkundige relaties tussen velden begrijpen.
 
-Deze drie componenten worden allemaal aangesproken bij schaken, in verschillende mate afhankelijk van de spelfasen.
+Schaken doet een beroep op alle drie, in verschillende mate per fase van het spel.
 
-![De drie componenten van ruimtelijke cognitie bij schaken: visualisatie, geheugen en ruimtelijk redeneren, elk anders geactiveerd afhankelijk van de spelfase.](/images/echecs-vision-01-trois-composantes.svg)
+![Ruimtelijke taken uit elkaar houden.](/images/nl/echecs-vision-01-trois-composantes.svg)
 
-## De meta-analyse Tejada-Gallardo (2021)
+## Wat de meta-analyses werkelijk zeggen
 
-De meest rigoureuze studie naar de band tussen schaken en ruimtelijke cognitie is de meta-analyse van Tejada-Gallardo et al. (2021), gepubliceerd in *Educational Psychology Review*.
+Hier is eerlijkheid nodig, want de literatuur zegt niet wat we haar graag zouden laten zeggen.
 
-De auteurs selecteerden 17 studies die aan minimale methodologische kwaliteitscriteria voldeden, met kinderen en volwassenen van verschillende niveaus. Het totale effect op ruimtelijk redeneren is **ES = 0,54**: een middelgroot tot sterk effect, significant en robuust over de studies heen.
+In hun synthese uit 2017 nemen Giovanni Sala en Fernand Gobet de resultaten over van een meta-analyse van schaakinterventies: het totaaleffect is 0,34 standaardafwijking. Maar dat cijfer voegt protocollen samen waarvan de controles vaak tekortschieten.
 
-Belangrijke punten van deze meta-analyse:
+Dezelfde synthese vermeldt dat slechts één schaakonderzoek een actieve controlegroep gebruikte, met een effect van 0,10 standaardafwijking. Het cijfer 0,05 dat in dit verband soms opduikt, gaat over training van het werkgeheugen, niet over schaken. Je kunt het dus niet voorstellen als een aangetoond ruimtelijk effect van het spel.
 
-- Het effect is **sterker voor kinderen** (6-12 jaar) dan voor volwassenen, wat suggereert dat de ontwikkelingsperiode de ruimtelijke plasticiteit beïnvloedt
-- Het effect is **sterker voor interventiestudies** (schaaklessen) dan voor cross-sectionele studies (vergelijking spelers versus niet-spelers), wat eerder op causaliteit dan op eenvoudige selectie wijst
-- De **duur van de instructie** moduleert het effect: programma's van meer dan 30 uur produceren grotere effecten
+Voor jou blijft dit onderscheid wezenlijk: je een schaakbord leren voorstellen toont geen transfer aan naar meetkunde of het lezen van plattegronden. De onderzochte literatuur laat die belofte niet toe.
 
-Deze resultaten komen overeen met oudere gegevens. [Deborah Ferguson](https://www.researchgate.net/scientific-contributions/Deborah-Ferguson-2076774286) en collega's toonden al in 1995 aan dat kinderen in een schoolschaakprogramma hun scores op creatief denken en ruimtelijke visualisatie significant verbeterden ten opzichte van de controlegroep.
+## Wat grootmeesters werkelijk zien
 
-## Wat grootmeesters echt zien
+Het beeld van een grootmeester die een perfecte foto van het bord bewaart, verklaart slecht de selectie van informatie die in het laboratorium is waargenomen. Je moet wel onderscheid maken tussen wat onderzoekers meten en de metaforen waarmee we het vertellen.
 
-Het populaire idee dat grootmeesters een fotografisch geheugen van het bord hebben, is een mythe: als zodanig gedocumenteerd sinds het werk van [Adriaan de Groot](https://nl.wikipedia.org/wiki/Adriaan_de_Groot) in de jaren 1940 en sindsdien verfijnd.
+### Een schematische voorstelling, geen foto
 
-De werkelijkheid is interessanter.
+In het onderzoek van Charness en collega's (2001) kiezen de experts sneller en nauwkeuriger dan de gemiddelde spelers. Uit de oogbewegingen blijkt dat ze vaker naar de relevante elementen van de stelling kijken.
 
-### De schematische representatie, niet fotografisch
+Dat is een resultaat over visuele selectie. Het volstaat niet om aan te tonen dat stukken aan de rand uit hun geheugen verdwijnen, of dat alle grootmeesters hun varianten op dezelfde manier visualiseren. Het schema hieronder illustreert een selectiestrategie; het stelt geen hersenmeting voor.
 
-Studies van verbale protocollen (spelers hardop laten beschrijven wat ze denken tijdens het analyseren) en eye-tracking tonen aan dat experts niet uniform naar alle velden kijken: ze **saccaderen** naar de zones die relevant zijn voor hun lopende variant.
+![Geheugen voor het bord: meer dan een mentale foto.](/images/nl/echecs-vision-02-schematique-vs-photographique.svg)
 
-Neil Charness (Florida State University) heeft aangetoond dat grootmeesters een "gezuiverde" representatie opbouwen: de belangrijke stukken voor de lopende variant worden precies vastgehouden, de rest wordt schematischer verwerkt en kan zelfs onnauwkeurig worden teruggeroepen als ze midden in een berekening worden ondervraagd over perifere stukken.
+### Ruimtelijke chunks
 
-Dit is geen beperking: het is een efficiënte aanpassing. Een volledige en precieze representatie van alle 32 stukken behouden zou onnodig cognitieve middelen verbruiken. Het expertbrein maakt een intelligente selectie gebaseerd op relevantie.
+De "chunking"-theorie die in de synthese van Sala en Gobet (2017) aan bod komt, geldt ook voor de ruimtelijke dimensie. Vertrouwde elementen kun je groeperen in betekenisvolle configuraties: een rokade, een pionnenstructuur, een opstelling in het eindspel. Deze voorbeelden illustreren het idee van configuraties herkennen; ze zeggen niet dat elke expert precies dezelfde groepen verwerkt.
 
-![Vergelijking van de mentale representatie van het schaakbord: de beginner probeert een volledig fotografisch beeld (hoge belasting, vergeten stukken), de grootmeester behoudt een schematische representatie gericht op de kritieke stukken.](/images/echecs-vision-02-schematique-vs-photographique.svg)
+Dit kader helpt begrijpen hoe schaakkennis het geheugen voor een stelling kan ondersteunen. Je moet nog steeds de stukken en de veranderende velden volgen, en het meet op zichzelf niet welke voorstelling iemand bij blindschaak gebruikt.
 
-### De ruimtelijke chunks
+## Hersenactiviteit: de pariëtale cortex in actie
 
-De "chunking"-theorie van [Gobet & Simon](https://nl.wikipedia.org/wiki/Fernand_Gobet) is ook van toepassing op de ruimtelijke dimensie. Experts zien niet 16 zwarte stukken apart: ze zien "structuren": "lange rokade met intacte pionnen", "Carlsbad-structuur met dubbele open lijn", "eindspel K+P vs K". Deze ruimtelijke chunks worden als geheel herkend, niet stuk voor stuk gereconstrueerd.
+Het **visueel-ruimtelijke kladblok** (*visuospatial sketchpad*) is een functioneel onderdeel van het werkgeheugenmodel, geen anatomisch gebied. Het betreft visuele en ruimtelijke informatie, te onderscheiden van verbale verwerking.
 
-Dit verklaart waarom grootmeesters blind een stelling kunnen analyseren: ze hoeven niet elk stuk apart te onthouden. Ze onthouden betekenisvolle configuraties, elk met een interne logica die ze kunnen reconstrueren.
+Het fMRI-onderzoek van Atherton en collega's (2003) vergelijkt het analyseren van stellingen met een ruimtelijke taak met vergelijkbare visuele stimuli. Het meldt activiteit in frontale, pariëtale en occipitale gebieden.
 
-## Hersenactivering: de pariëtale cortex in actie
-
-fMRI-studies naar ruimtelijke cognitie tonen consequent de betrokkenheid van de **superieure pariëtale cortex**, de **premotorische cortex** en de **visueel-ruimtelijke werkgeheugenruimte** (fonologische lus van het Baddeley-model).
-
-Giorgio Cattaneo en collega's (2009) bestudeerden de hersencorrelaten van variantberekening bij schaken. Hun resultaten tonen een bilaterale activering van de superieure pariëtale cortex: hetzelfde gebied dat wordt geactiveerd bij klassieke mentale-rotatietaken.
-
-Dit resultaat is belangrijk: het suggereert dat variantberekening bij schaken (stukken mentaal zien bewegen) dezelfde circuits gebruikt als algemene ruimtelijke taken. Schaakpraktijk traint deze circuits dus op een gerichte manier.
-
-De studie van [Atherton et al. (2003)](https://www.sciencedirect.com/science/article/pii/S0926641003000418) had al verschillen in prefrontale en pariëtale activering tussen experts en beginners aangetoond bij het oplossen van schaakproblemen: experts activeren meer de dorsolaterale prefrontale cortex (planning) en minder de mediale temporale cortex (vorming van nieuwe herinneringen), wat overeenkomt met een "vloeiendere" en minder kostbare verwerkingsmodus.
+Dat zegt iets over de gebieden die in deze vergelijking actief zijn. Het meet geen vooruitgang door schaaklessen. Het onderzoek toont ook niet aan dat experts beter zijn dan beginners en evenmin transfer naar een test voor mentale rotatie: dat zijn andere vragen, die andere protocollen vergen.
 
 ## Blindschaak: de ultieme oefening
 
-Blindschaak (*blindfold chess*): spelen zonder het bord te zien, door zetten mondeling of in notatie te dicteren, vertegenwoordigt de meest directe oefening van ruimtelijke visualisatie bij schaken.
+Bij blindschaak (*blindfold chess*) speel je zonder het bord te zien, door de zetten te noemen. Je moet de stellingen en hun veranderingen in gedachten volgen.
 
-![De drie trainingsniveaus voor blinde visualisatie: van beginner (5-10 openingszetten) tot gevorderd (volledige partijen), met de historische records van Morphy, Pillsbury en Gareyev.](/images/echecs-vision-03-niveaux-aveugle.svg)
+![Visualisatie stap voor stap uitproberen.](/images/nl/echecs-vision-03-niveaux-aveugle.svg)
 
-Historisch gezien fascineerden blinde prestaties het publiek: [Paul Morphy](https://nl.wikipedia.org/wiki/Paul_Morphy) speelde 8 blindsimultaans in 1858. [Harry Nelson Pillsbury](https://en.wikipedia.org/wiki/Harry_Nelson_Pillsbury) speelde er 12 in 1900. Het huidige record, gevestigd door [Timur Gareyev](https://en.wikipedia.org/wiki/Timur_Gareyev) in 2016, is 48 gelijktijdige blindpartijen.
+Guinness documenteert een record van 48 blinde simultaanpartijen, gevestigd door Timur Gareyev op 3 en 4 december 2016. Dit beschrijft een schaakprestatie; het meet geen transfer naar andere ruimtelijke taken.
 
-Maar blindpartijen zijn niet voorbehouden aan grootmeesters. Ze zijn een schaalbaar trainingsinstrument:
+Maar blindschaak is niet voorbehouden aan grootmeesters. Hier volgt een mogelijke opbouw, af te stemmen op je fouten en niet op een niveau dat wetenschappelijk heet te zijn:
 
-**Beginners-/middenniveau:** De eerste 5-10 zetten van een bekende opening spelen zonder naar het bord te kijken, dan de stelling controleren. Oefening om theoretische structuren te verankeren in het ruimtelijk geheugen.
+**Beginner/gemiddeld:** speel de eerste 5-10 zetten van een bekende opening zonder naar het bord te kijken en controleer dan de stelling. Zo oefen je het verankeren van theoretische structuren in je ruimtelijk geheugen.
 
-**Middenniveau:** Eenvoudige tactische problemen oplossen zonder het bord te zien (het probleem wordt mondeling of in notatie beschreven). Dwingt tot ruimtelijke reconstructie vanuit de notatie.
+**Gemiddeld:** los eenvoudige tactische problemen op zonder het bord te zien (het probleem wordt beschreven in woorden of in notatie). Dat dwingt je de ruimte uit de notatie te reconstrueren.
 
-**Gevorderd niveau:** Volledige blindpartijen spelen tegen een zwakkere tegenstander. De vermindering van het niveauverschil compenseert de extra moeilijkheid van de visualisatie.
+**Gevorderd:** speel volledige blindpartijen tegen een zwakkere tegenstander. Het niveauverschil compenseert de extra moeilijkheid van het visualiseren.
 
-## Ruimtelijk inzicht en wiskunde: de link
+## Ruimtelijk inzicht en wiskunde: het verband
 
-Een vaak genoemd voordeel van schoolschaakprogramma's is de verbetering in wiskunde. Studies tonen aan dat dit voordeel groter is voor **ruimtelijke wiskunde** (meetkunde, trigonometrie, sommige aspecten van natuurkunde) dan voor rekenkunde of abstracte algebra.
+Een verband met meetkunde is een interessante hypothese: beide activiteiten vragen dat je je ruimtelijke relaties voorstelt. Maar alleen een gecontroleerd experiment kan nagaan of leren schaken de resultaten in meetkunde werkelijk verbetert. Gedeelde hersengebieden volstaan niet als bewijs.
 
-Dit resultaat is logisch: meetkunde en natuurkunde vereisen precies dezelfde bewerkingen van mentale rotatie, ruimtelijke decompositie en transformatie als variantberekening bij schaken. De overdracht is echt omdat beide domeinen dezelfde hersencircuits delen.
-
-[Lynn Friedman](https://www.researchgate.net/scientific-contributions/Lynn-Friedman-72399854) (1992) toonde in een meta-analyse over gender en ruimtelijke wiskunde aan dat meisjes de neiging hebben iets lagere scores te halen bij mentale rotatie: een kloof die verdwijnt met oefening. Gerichte schaakprogramma's voor meisjes hebben dus een dubbel belang: de genderkloof in ruimtelijke wiskunde verkleinen en de vertegenwoordigingskloof in schaakclubs verkleinen.
+De synthese van Sala en Gobet (2017) nodigt precies uit om deze hypothese te onderscheiden van de effecten op de getrainde taken. De oefeningen hieronder dienen dus om je visualisatie bij schaken te trainen, zonder belofte van algemene schoolwinst.
 
 ## Praktische oefeningen om visualisatie te ontwikkelen
 
-**1. De "mentale kaarten" van het schaakbord.** Zonder bord voor je, visualiseer mentaal het veld h8. Dan het veld c4. Trek dan mentaal het traject van een loper van a1 naar h8. Welke kleur heeft veld e5? Deze eenvoudige oefeningen trainen de cognitieve kaart van het schaakbord.
+**1. "Mentale kaarten" van het bord.** Stel je zonder bord voor je het veld h8 voor. Dan het veld c4. Volg daarna in gedachten de baan van een loper van a1 naar h8. Welke kleur heeft e5? Met deze oefeningen werk je aan coördinaten en banen van stukken.
 
-**2. Korte blinde varianten.** Neem een eenvoudige tactische stelling. Sluit je ogen. Visualiseer de eerste aanvalszet, dan het verdedigende antwoord, dan de volgende zet. Open je ogen en controleer. Verhoog geleidelijk de diepte.
+**2. Korte blinde varianten.** Neem een eenvoudige tactische stelling. Sluit je ogen. Visualiseer de eerste aanvalszet, dan het verdedigende antwoord, dan de volgende zet. Open je ogen en controleer. Vergroot de diepte stap voor stap.
 
-**3. Notatiedictee.** Laat een partner de eerste 15-20 zetten van een beroemde partij voorlezen (algebraïsche notatie), probeer de eindstelling te visualiseren, en vergelijk dan met het echte bord.
+**3. Notatiedictee.** Laat een partner de eerste 15-20 zetten van een beroemde partij voorlezen (algebraïsche notatie), probeer je de eindstelling voor te stellen en vergelijk dan met het echte bord.
 
-**4. Analyse zonder engine.** Een partij analyseren zonder engine, door eerst je varianten op papier te noteren, dwingt tot visualisatie van stellingen die nooit fysiek hebben bestaan. Het is een visualisatieoefening vermomd als analyse.
+**4. Analyse zonder engine.** Wie een partij eerst zonder engine analyseert en varianten op papier noteert, moet zich stellingen voorstellen die nooit op het bord hebben gestaan. Het is een oefening in ruimtelijke visualisatie, vermomd als analyse.
+
+## Visualiseer een verandering, geen foto
+
+Volg je een variant, dan verandert elke zet meerdere dingen: het vertrekveld wordt leeg, het aankomstveld verandert, een lijn kan opengaan en een geslagen stuk verdwijnt. Een heel levendig beginbeeld kan misleidend worden als je die veranderingen niet bijwerkt.
+
+**Geconstrueerde oefening.** Begin in de beginstelling en volg 1.e4 d5 2.exd5 Dxd5 3.Pc3 Da5. Antwoord zonder de stukken te verplaatsen: waar staat de zwarte dame? Welke pionnen zijn verdwenen? Welk wit paard is verplaatst? Het antwoord is a5; de witte e-pion en de zwarte d-pion; het paard van b1, nu op c3. De andere stukken hebben hun beginveld niet verlaten.
+
+Bij deze oefening hoef je niet de hele stelling te beoordelen. Ze scheidt de voorstelling van de stukken van het strategische oordeel. Klopt je gereconstrueerde stelling niet, schrijf een latere foute beoordeling dan niet meteen toe aan een gebrekkig begrip van de opening.
+
+Doe het daarna met een andere variant: het antwoord op dit voorbeeld onthouden volstaat niet om een bredere vaardigheid te controleren. Verzwaar telkens één element: de lengte van de variant, het aantal slagzetten of de verscheidenheid aan verplaatste stukken.
+
+## Een leeg veld kan de belangrijke informatie dragen
+
+In het [oogbewegingsonderzoek van Charness en collega's](https://pubmed.ncbi.nlm.nih.gov/11913751/) is visuele selectie meer dan het tellen van de bekeken stukken. Relaties tussen elementen en relevante velden horen bij het schaakprobleem. Dat levert nog geen foto op van de hele mentale voorstelling van elke deelnemer.
+
+Neem de vorige oefening er weer bij om te zien wat er op het bord speelt. Het vertrek van de zwarte d-pion opent een lijn; het paard dat b1 verlaat, maakt een veld vrij; de zwarte dame op a5 krijgt nieuwe relaties langs lijnen en diagonalen. Een goede beschrijving is dus meer dan zes coördinaten: ze volgt wat deze zetten mogelijk maken.
+
+Je kunt dit oefenen door na elke zet één vraag toe te voegen: welke lijn is er net veranderd? Zo houd je rekening met de lege ruimte. Het is geen opdracht om de oogbewegingen van experts na te doen: de waargenomen blikrichting is een resultaat, geen kant-en-klare oefening.
+
+## Twee meetkundige oefeningen met uitwerking
+
+**Kleur van de velden.** Neem a1 als donker veld. Nummer je de lijnen a=1, b=2 enzovoort, dan hoort een even som van lijn + rij bij een donker veld en een oneven som bij een licht veld. Zo geeft e5 5+5=10, dus donker; c4 geeft 3+4=7, dus licht. Deze regel is een houvast voor coördinaten, geen bewijs van cognitieve verbetering buiten het spel.
+
+**Paardtocht op een leeg bord.** Van b1 naar c3 volstaat één sprong: twee rijen en één lijn. Van b1 naar b3 volstaan twee sprongen: b1-d2-b3. Eén sprong b1-b3 is onmogelijk, want het paard verandert dan niet van lijn. Het voorbeeld laat zien waarom je het aankomstveld en de reglementaire zet moet controleren, en je niet alleen een vloeiende beweging moet voorstellen.
+
+Controleer daarna bij beide oefeningen op een bord. Spreekt de uitwerking je beeld tegen, zoek dan de precieze stap. Een coördinatenfout vraagt om een andere correctie dan een vergeten geslagen stuk.
+
+## Stem de oefening af op het soort fout
+
+Ken je de velden maar haal je de takken door elkaar, keer dan tussen twee varianten altijd terug naar de beginstelling. Vergeet je wat er is geslagen, begin dan met weinig stukken en noem uitdrukkelijk wat verdwijnt. Volg je de zetten goed zonder de dreigingen te begrijpen, voeg dan een vraag over aanval of verdediging toe in plaats van de variant te verlengen.
+
+Ook duur en moeilijkheid moet je aanpassen. Aan een korte sessie met begrepen correcties kun je meer hebben dan aan een blindpartij die je al snel niet meer kunt reconstrueren. Het doel is te zien wat standhoudt en wat bezwijkt, niet je kracht te bewijzen met een maximale lengte.
+
+Blind rekenen is trouwens niet verplicht om van schaken te genieten of beter te worden. Je kunt op een bord analyseren en de stukken geleidelijk minder verplaatsen als de oefening helder wordt. Het aangehaalde onderzoek legt geen enkel vast traject op.
 
 ## Een route uit het hoofd nalopen
 
-Zet op een leeg bord een wit paard op b1. Laat iemand de bestemming e5 noemen. Probeer eerst de route via c3 te vinden. Na b1 naar c3 kun je e4 bereiken, maar vanaf e4 ligt e5 niet op één paardensprong. Toch is er een korte route via c3: het paard bereikt vanaf c3 het veld e4 of d5, en vanaf die velden kun je verder zoeken. Neem nu als andere bestemming e4. Daar kom je vanaf b1 via c3 in twee sprongen. De moeilijkheid zit soms in het loslaten van de eerste bestemming terwijl het oude beeld nog op je netvlies staat.
+Zet op een leeg bord een wit paard op b1. Laat iemand de bestemming e4 noemen. Via c3 kom je er in twee sprongen, en via d2 ook. Neem nu e5 als bestemming. Het ligt één rij verder, maar twee sprongen volstaan niet meer: elke paardensprong verandert de kleur van het veld, en b1 is licht terwijl e5 donker is. Je hebt dus een oneven aantal sprongen nodig. In drie sprongen lukt het bijvoorbeeld via d2 en f3. Begin je met c3, dan kom je er niet in drie. De moeilijkheid zit soms in het loslaten van de eerste route terwijl het oude beeld nog op je netvlies staat.
 
-Probeer een tweede opgave met een loper op c1 en een eigen pion op d2. Vraag eerst welke velden de loper langs de diagonaal naar h6 beheerst. Geen enkel veld voorbij de pion: de lijn is afgesloten. Verplaats de pion in gedachten van d2 naar d3. Spreek de nieuw geopende velden langzaam uit en zet daarna de stukken neer om te controleren. Wie direct h6 zegt maar onderweg e3 vergeet, ziet de richting goed en verliest een tussenliggend veld.
+Probeer een tweede opgave met een witte loper op c1 en een eigen pion op d2. Vraag eerst welke velden de loper langs de diagonaal naar h6 kan bereiken. Geen enkel: de pion sluit de lijn af. Verplaats de pion in gedachten van d2 naar d3. Spreek de nieuw geopende velden langzaam uit (d2, e3, f4, g5 en h6) en zet daarna de stukken neer om te controleren. Wie direct h6 zegt maar onderweg e3 vergeet, ziet de richting goed en verliest een tussenliggend veld.
 
-Wissel bij het nakijken je veldenkaart om met die van een clubgenoot. Maak een onderscheid tussen verkeerde sprongen, obstakels die zijn vergeten en velden die slechts andersom zijn benoemd. Een gedraaid bord kan namelijk een notatiefout uitlokken terwijl de voorgestelde route als vorm wel klopt. Zo eindigt de oefening met een aanwijzing voor je volgende diagram. Een totaalscore voor ruimtelijke intelligentie kun je uit deze twee kleine opdrachten niet afleiden.
+Wissel bij het nakijken je veldenkaart om met die van een clubgenoot. Maak een onderscheid tussen verkeerde sprongen, obstakels die zijn vergeten en velden die alleen verkeerd zijn benoemd. Een gedraaid bord kan namelijk een notatiefout uitlokken terwijl de voorgestelde route als vorm wel klopt. Zo eindigt de oefening met een aanwijzing voor je volgende diagram. Een totaalscore voor ruimtelijke intelligentie kun je uit deze twee kleine opdrachten niet afleiden.
+
+## Waar houdt op wat je kunt concluderen?
+
+Los je meer nieuwe varianten op, dan kun je vooruitgang in deze schaaktaak vaststellen. Wil je een betere mentale rotatie, betere schoolmeetkunde of een betere oriëntatie in een gebouw aankondigen, dan moet je elk van die vermogens meten met een passende vergelijking.
+
+Het [fMRI-onderzoek van Atherton en collega's](https://experts.umn.edu/en/publications/a-functional-mri-study-of-high-level-cognition-i-the-game-of-ches/) zegt iets over activiteit tijdens de onderzochte taak. Dat een gebied bij meerdere activiteiten betrokken is, volstaat niet om vast te stellen dat training in de ene de andere verbetert. Je werk aan visualisatie heeft al een precies nut als je berekeningen er beter controleerbaar door worden; het heeft geen grotere belofte nodig om de moeite waard te zijn.
 
 ## Bronnen
 
-- Tejada-Gallardo, C., Blasco-Belled, A., Torrelles-Nadal, C., & Alsinet, C. (2021). Effects of school-based multicomponent positive psychology interventions on well-being and distress in adolescents. *Educational Psychology Review*, 33, 1689-1720.
-- Cattaneo, Z., Postma, A., & Vecchi, T. (2006). Gender differences for spatial- and object-location memory in the real world. *British Journal of Psychology*, 97(3), 339-352.
-- Charness, N., Reingold, E. M., Pomplun, M., & Stampe, D. M. (2001). The perceptual aspect of skilled performance in chess: Evidence from eye movements. *Memory & Cognition*, 29(8), 1146-1152.
-- Atherton, M., Zhuang, J., Bart, W. M., Hu, X., & He, S. (2003). A functional MRI study of high-level cognition. *Cognitive Brain Research*, 16(1), 26-31.
-- Gobet, F., & Simon, H. A. (1996). Templates in chess memory: A mechanism for recalling several boards. *Cognitive Psychology*, 31(1), 1-40.
-- Ferguson, R. (1995). Chess in education research summary. *Chess in Education Research Summary*. Paper presented at the Chess in Education, A Wise Move Conference, New York.
+- Sala, G. en Gobet, F. (2017). *Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training*. Current Directions in Psychological Science, 26(6), 515-520. [Volledige tekst](https://journals.sagepub.com/doi/10.1177/0963721417712760): effecten en beperkingen van de experimentele controles, en een synthese over het herkennen van configuraties.
+- Charness, N., Reingold, E. M., Pomplun, M. en Stampe, D. M. (2001). *The perceptual aspect of skilled performance in chess: Evidence from eye movements*. Memory & Cognition, 29(8), 1146-1152. [Samenvatting en DOI](https://pubmed.ncbi.nlm.nih.gov/11913751/).
+- Atherton, M., Zhuang, J., Bart, W. M., Hu, X. en He, S. (2003). *A functional MRI study of high-level cognition. I. The game of chess*. Cognitive Brain Research, 16(1), 26-31. [Vermelding en samenvatting van de universiteit van de auteurs](https://experts.umn.edu/en/publications/a-functional-mri-study-of-high-level-cognition-i-the-game-of-ches/).
+- Guinness World Records (2016). *Most simultaneous blindfolded chess games (total games)*. [Recordpagina van Gareyev](https://www.guinnessworldrecords.de/world-records/72345-most-simultaneous-blindfolded-chess-wins).

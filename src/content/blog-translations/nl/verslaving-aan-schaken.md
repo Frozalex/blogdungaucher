@@ -107,7 +107,7 @@ Je verliest een partij, begint meteen opnieuw en raakt nog meer geërgerd. In de
 
 Je hoeft niet te vertellen dat "de amygdala het stuur overneemt". We hebben hier geen enkele meting om het cortisol van een blitzsessie met dat van een eerste parachutesprong te vergelijken. Die vergelijking mag niet als medisch bewijs dienen.
 
-Het praktische signaal is een verandering in je gedrag: sneller spelen zonder na te denken, de tegenstander uitschelden, het slapengaan weer uitstellen of alleen doorgaan om punten terug te winnen. Zeker als je [slaap opoffert](/nl/blog/schaken-en-slaap/#wat-slaapdeprivatie-doet-met-berekening), is dat de moeite van het opmerken waard. Een pauze geeft afstand; ze garandeert geen overwinning als je weer begint en vervangt geen hulp als de moeilijkheden aanhouden.
+Het praktische signaal is een verandering in je gedrag: sneller spelen zonder na te denken, de tegenstander uitschelden, het slapengaan weer uitstellen of alleen doorgaan om punten terug te winnen. Zeker als je [slaap opoffert](/nl/blog/schaken-en-slaap/#waakzaamheid-en-beslissen-wat-de-onderzoeken-bekijken), is dat de moeite van het opmerken waard. Een pauze geeft afstand; ze garandeert geen overwinning als je weer begint en vervangt geen hulp als de moeilijkheden aanhouden.
 
 ![Voorbeeld van een spiraal van frustratie en opnieuw beginnen na een nederlaag; in dit schema wordt geen cortisol en geen hersengebied gemeten.](/images/nl/echecs-addiction-03-tilt-spiral.svg)
 

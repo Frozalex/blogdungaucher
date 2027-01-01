@@ -1,147 +1,114 @@
 ---
 title: "Burnout bij schaken: wanneer het spel dat je liefhebt je leegzuigt"
 excerpt: >-
-  Burnout bij schaken is echt. Het is geen luiheid of gebrek aan passie. Het is een diepe uitputting die
-  zowel de jonge wonderkind als de ijverige clubspeler treft. Hoe je het herkent, begrijpt en eruit komt.
-seoTitle: "Burnout bij schaken: uitputting herkennen en overwinnen"
+  Je hebt geen zin meer om te spelen en trainen wordt een verplichting. Hoe je die uitputting bekijkt, je spel aanpast en
+  steun zoekt, zonder jezelf op basis van een lijst signalen een diagnose te geven.
+seoTitle: "Burnout bij schaken: uitputting en druk begrijpen"
 seoDescription: >-
-  Burnout bij schaken uitgelegd: symptomen, oorzaken en herstelstrategieën. Hoe je het plezier van het
-  spelen terugvindt na competitieve uitputting.
+  Uitputting bij sporters en burnout op het werk: nuttig onderscheid voor schakers, vragen om de balans op te maken en
+  manieren om de druk te verlagen.
 frSlug: burnout-chess
 draft: false
 heroImageAlt: Een zittende figuur voor de laatste gloeiende resten van een vuur.
 ---
 
-Je opent Chess.com. De knop "Spelen" staat er, net als gisteren. Net als eergisteren. Je kijkt er dertig seconden naar. Je sluit het tabblad.
+Je opent je schaakplatform. De knop "Spelen" staat er, net als gisteren. Je kijkt ernaar en sluit het tabblad.
 
-Je zegt tegen jezelf dat je vanavond terugkomt. Je weet dat het niet zo is.
+Drie maanden eerder las je voor je plezier analyses. Nu vermoeit het idee van een partij je. Deze scène is een voorbeeld, geen diagnose. Toch verdient ze een vraag: welke plaats heeft het spel in je leven ingenomen?
 
-Drie maanden eerder speelde je 8 partijen per dag en las je voor de lol analyses op forums. Nu geeft het idee om een partij te openen je dezelfde vermoeidheid als op een zondagavond naar je mailbox kijken.
+## Over welke uitputting gaat het?
 
-Het is niet dat je niet meer van schaken houdt. Het is je brein dat de kraan heeft dichtgedraaid.
+De WHO behoudt de term burnout in de ICD-11 voor aan de werkcontext en deelt die niet in als ziekte. Je kunt deze definitie dus niet rechtstreeks op alle hobby's toepassen.
 
-## Drie symptomen die Christina Maslach in 1976 isoleerde en die je op Chess.com beleeft
+De sportpsychologie gebruikt ook het begrip uitputting bij sporters. Gustafsson, DeFreese en Madigan (2017) beschrijven drie dimensies: fysieke en emotionele uitputting, een verminderd gevoel iets te bereiken en minder waarde hechten aan de sport. Ze wijzen op de beperkingen van diagnostische criteria en op het gebrek aan onderzoek naar interventies.
 
-Het woord *burnout* werd in 1974 bedacht door Herbert Freudenberger, in een studie over vrijwilligers van een verslavingscentrum die zich uitputten op het werk. Enkele jaren later formaliseert psychologe Christina Maslach (Berkeley) het rond drie dimensies die ze vandaag nog meet met haar *Maslach Burnout Inventory*.
+Deze dimensies kunnen helpen om over je ervaring te praten. Je kunt er niet uit besluiten: "drie signalen gedurende twee maanden = burnout". Weinig zin, een rating die stilstaat of een week vermoeidheid volstaat niet om de oorzaak aan te wijzen.
 
-De drie symptomen zijn niet onderhandelbaar: je hebt **alle drie** nodig om van burnout te spreken.
+![Drie dimensies uit het onderzoek naar uitputting bij sporters, als houvast voor een gesprek en niet als diagnose.](/images/nl/burnout-01-reperes.svg)
 
-**1. Emotionele uitputting.** Een vermoeidheid die niet verdwijnt met rust. Je slaapt acht uur, je wordt leeg wakker. Bij schaken: je hebt geen energie meer om een boek te openen, een becommentarieerde partij te bekijken, of zelfs op "Spelen" te klikken.
+## Wanneer het spel een verplichting wordt
 
-**2. Depersonalisatie (of cynisme).** Een emotionele afstand tot wat je vroeger leuk vond. Bij schaken: *"het is maar een stom spel"*, *"het heeft toch geen zin"*, *"ik verspil mijn tijd"*. Cynisme beschermt: het maakt het minder pijnlijk om de investering op te geven.
+Vraag je af wat je ertoe aanzet de volgende partij te beginnen. Heb je er zin in? Wil je punten terugwinnen? Ben je bang je trainer teleur te stellen of je plaats in het team te verliezen? De antwoorden kunnen door elkaar lopen.
 
-**3. De afname van het gevoel van effectiviteit.** Het gevoel dat je inspanningen niet meer lonen. Bij schaken: je Elo stagneert, je maakt al zes maanden dezelfde fouten, je vordert niet meer ondanks 15 uur studie per week. Je begint je af te vragen of je gewoon *beperkt* bent.
+Het overzicht van Gustafsson en collega's bekijkt onder meer sociale druk, motivatie en [perfectionistische zorgen](/nl/blog/perfectionisme-schaken/). Het stelt geen aantal uren per week vast waarboven een schaker gedoemd zou zijn om op te branden.
 
-Slechts één van deze symptomen = tijdelijke dip. Alle drie samen, over meerdere maanden = echte burnout.
+Je kunt naar je werkelijke agenda kijken. Wat heb je opgegeven om nog een opening te bestuderen? Past die keuze nog bij je? Hetzelfde volume kan een heel andere plaats innemen, afhankelijk van je verplichtingen en je situatie.
 
-## Waarom schaken zijn beste leerlingen bijzonder goed opbrandt
+## Kijk zonder van de lijst een test te maken
 
-Sport en intellectueel werk hebben hun koninklijke wegen naar burnout. Schaken heeft specifieke.
+Enkele vragen om een gesprek met een vertrouwenspersoon voor te bereiden:
 
-### 15 uur studie per week: boven de drempel van duurzaamheid
+- Wanneer is je zin om te spelen veranderd?
+- Gaat de vermoeidheid alleen over schaken of ook over andere activiteiten?
+- Welke rol spelen de rating, de verwachtingen van je omgeving en de wedstrijden?
+- Kun je een sessie of een toernooi nog weigeren?
+- Wat zou je graag terugvinden: rust, vrijheid, gedeeld plezier?
 
-Vanaf een bepaald niveau (zeg 1600-1800 Elo online) wordt vooruitgang duur. Openingstheorie, dagelijkse tactiek, technische eindspelen, analyse van je eigen partijen met de engine, studie van klassiekers. Een ambitieuze speler overschrijdt gemakkelijk **10 tot 20 uur per week** aan studie, exclusief speeltijd.
+Je hoeft de antwoorden niet op te tellen tot een score. Houdt de uitputting aan, lijd je eronder of hindert ze ook je dagelijks leven, dan kan een zorgprofessional je helpen de oorzaken te zoeken. Het spel verklaart niet noodzakelijk alles wat je voelt.
 
-Ter vergelijking: een atleet op regionaal niveau traint 8-12 uur. Behalve dat hij slaapt tussen de sessies door. Jij studeert *bovenop* je echte baan.
+## Verlaag de druk in je eigen tempo
 
-Dit volume, volgehouden zonder variatie of herstel, is precies het recept voor sportburnout dat Henrik Gustafsson in 2007 modelleerde voor jonge eliteatleten.
+Er bestaat hier geen enkel protocol dat drie weken, twee maanden of zes maanden stoppen oplegt. De duur en de vorm van een verandering hangen af van je situatie. Een pauze is een mogelijkheid; minder verplichtingen of een ander kader zijn er ook.
 
-### Een openbare rangschikking die nooit slaapt
+Kies een concrete maatregel die je kunt terugdraaien: een wedstrijd uit je agenda halen, opgelegde sessies opschorten, de meldingen van het platform uitzetten of tijd vrijhouden voor iets zonder ratingdoel. Het zijn opties om te bespreken, geen behandelingen die dit artikel bevestigt.
 
-Bij schaken is je niveau een getal. Dat getal is openbaar. Het beweegt bij elke partij. Iedereen kan het zien. En jij, jij denkt alleen maar aan het verdedigen ervan.
+Ben je minderjarig en komt de druk van trainingen of wedstrijden, praat dan met een volwassene die je vertrouwt. Ook de organisatie van het spel kan veranderen: niet alles rust op jouw vermogen om nog meer te verdragen.
 
-Elke partij wordt een bedreiging voor je Elo in plaats van een leermogelijkheid. De opgebouwde stress over 30, 50, 100 partijen per maand is enorm, en stil. Je voelt het niet bij één partij. Je voelt het over 6 maanden.
+![Drie mogelijkheden om te bespreken: minder verplichtingen, weer eigen keuzes maken en steun zoeken.](/images/nl/burnout-02-ajuster.svg)
 
-### De permanente sociale vergelijking
+## Hervatten zonder dezelfde dwang te herstellen
 
-Forums, online rangschikkingen, Twitch, YouTube: je ziet voortdurend spelers die sneller vorderen dan jij. Een kind van 12 dat 2200 Elo passeert. Een volwassene van 35 die weer bij nul begint en 400 punten wint in een jaar. Een streamer die je belachelijk maakt zonder het zelfs te weten.
+Wil je weer spelen, begin dan met een vorm die je zelf kiest: een vriendschappelijke partij, een studie die je mooi vindt of een gesprek in de club. Je hoeft niet meteen met gewonnen Elo-punten te bewijzen dat de pauze nuttig was.
 
-Dit is wat Festinger *opwaartse sociale vergelijking* noemde: chronische blootstelling aan onbereikbare referenties. In kleine doses motiveert dit. In grote, continue doses demoraliseert het.
+Beschrijf wat je wilt veranderen voordat je de vroegere verplichtingen hervat. Bijvoorbeeld: een sessie kunnen afzeggen, niet meer tot diep in de nacht studeren, of zelf het volgende toernooi kiezen. Spreek met je omgeving een moment af om het er weer over te hebben, in plaats van een verplichte datum waarop je weer op je beste niveau moet zijn.
 
-### Het mechanische deel dat uiteindelijk overheerst
+Je kunt ook beslissen de pauze voort te zetten. Van een spel houden verplicht je niet om het zonder onderbreking te spelen.
 
-Het achter elkaar oplossen van puzzels. Het uit het hoofd leren van openingsvarianten tot zet 20. De herhaling van referentie-eindspelen. Al deze blokken zijn nuttig. Maar ze zijn **mechanisch**, niet creatief.
+## Vermoeidheid, teleurstelling en uitputting zijn niet hetzelfde
 
-Wanneer het mechanische deel meer dan 70% van je schaaktijd overschrijdt, ben je niet meer aan het spelen. Je bent gegevens aan het invoeren. En dat is precies wat onderzoek naar motivatie een ineenstorting van intrinsieke motivatie noemt.
+Na een nare avond door een nederlaag kun je de volgende dag weer met plezier spelen. Vermoeidheid kan meerdere activiteiten raken, los van schaken. Minder interesse kan ook betekenen dat je smaak verandert. Het loont deze mogelijkheden te onderscheiden, want ze vragen niet allemaal om dezelfde aanpassing.
 
-## Vier profielen die al in de rode zone zitten zonder het te weten
+In de sportliteratuur worden de drie dimensies van hierboven met vragenlijsten onderzocht. Met een vragenlijst kun je antwoorden vergelijken en in de tijd volgen; ze geeft niet vanzelf een individuele diagnose. Het overzicht van Gustafsson en collega's benadrukt juist dat een goed vastgestelde klinische grens ontbreekt en dat een groot deel van het onderzoek, vaak cross-sectioneel, beperkingen heeft.
 
-Burnout treft niet willekeurig. Vier profielen zijn overmatig blootgesteld.
+Het verband tussen druk en uitputting betekent dus niet dat elke ambitieuze speler gevaar loopt of dat een zwaar programma per se slecht is. Het gaat ook om keuze: kun je over de belasting praten, een doel aanpassen en een wedstrijd weigeren zonder dat je relaties eronder lijden?
 
-**[De perfectionist op 1700 Elo](/nl/blog/perfectionisme-schaken/).** Hij mikt op 2000. Elke verloren partij is een persoonlijke mislukking. Elke fout is bewijs van zijn onbekwaamheid. Onmogelijke normen, chronische spanning, continu verbrande middelen. Kans op burnout over 2 jaar: zeer hoog.
+## Breng de verborgen belasting in kaart
 
-**De opgejaagde junior.** Betrokken ouders, ambitieuze club, waakzame bond. Zijn motivatie wordt steeds meer extern. De zelfdeterminatietheorie (Edward Deci & Richard Ryan, 1985) voorspelt precies wat er gaat gebeuren: instorting in de adolescentie, vaak definitieve opgave. Het geval is massaal gedocumenteerd bij junior tennissers en zwemmers: schaken ontsnapt er niet aan.
+De uren achter het bord vertellen niet alles. Bij een wedstrijd kunnen een reis, kosten, late voorbereiding, overleg met het team en de volgende dag weer werken horen. Bij hetzelfde speelvolume kunnen die omstandigheden heel verschillend wegen.
 
-**De volwassene die twee levens leidt.** Hij heeft een echte baan, een echt gezin, en probeert naar 2000 Elo te klimmen met uren die hij van zijn slaap steelt. Vermoeidheid stapelt zich niet lineair op: het stapelt zich spiraalsgewijs op. Hij houdt het 18 maanden vol. Dan 3 weken waarin niets meer werkt.
+Hier volgt een voorgestelde oefening om de balans op te maken. Maak in een echte week onderscheid tussen sessies die je kiest, verplichtingen die nodig zijn en verplichtingen die je alleen aanhoudt uit angst om iemand teleur te stellen. Noteer ook wat ze verdringen: slaap, maaltijden, relaties, studie. Je berekent geen medische score, maar maakt zichtbaar over welke beperkingen te praten valt.
 
-**De speler die al 8 maanden op een plateau zit.** Hetzelfde studievolume als voorheen. Dezelfde intensiteit. En de Elo die niet meer beweegt. Het gevoel van effectiviteit brokkelt af. Dit is een van de meest voorkomende triggers voor burnout bij schaken: precies omdat het het moment is waarop de inspanning ophoudt lonend te lijken.
+Fictief voorbeeld: een speler wil zijn team behouden, individuele lessen blijven volgen en aan elk lokaal open toernooi meedoen. Op zichzelf is geen enkele verplichting absurd. Samen slokken ze al zijn vrije avonden op. Een ontspanningstechniek toevoegen lost het agendaconflict niet op. Een verplichting schrappen of verplaatsen kan het organisatorische probleem directer aanpakken.
 
-## Hoe je een tijdelijke dip van echte burnout onderscheidt
+## Zin om te spelen of behoefte om te herstellen?
 
-Je hebt het recht om moe te zijn. Je hebt het recht op weken zonder zin. Dat is geen burnout, dat is het leven.
+Je kunt een partij willen beginnen omdat je van het spel houdt, en ook omdat je een reeks nederlagen wilt uitwissen. Die motieven lopen door elkaar. Het wordt moeilijk als stoppen onmogelijk is zolang de teller niet terug is op zijn beginstand.
 
-| Criterium | Tijdelijke dip | Burnout |
-|---|---|---|
-| **Duur** | 1 tot 3 weken | 2 maanden en meer |
-| **Rust** | Een week niet spelen volstaat | Rust verandert niets |
-| **Cynisme** | Afwezig | Aanwezig en groeiend |
-| **Identiteit** | "Ik heb minder zin" | "Het is waardeloos, het heeft geen zin" |
-| **Bij terugkeer** | Plezier intact | Aanhoudende afkeer |
+Een grens die je voor de sessie bepaalt, kan de keuze verhelderen: een eindtijd, een afspraak daarna, of geen automatische revanche. Het is een organisatorische optie, zonder garantie dat ze uitputting voorkomt. Overschrijd je de grens regelmatig, kijk dan wat er op het moment van stoppen gebeurt in plaats van er meteen een strengere regel aan toe te voegen.
 
-De concrete signalen die je in beweging moeten brengen:
-- Chess.com of een boek openen roept fysieke weerstand op (zwaarte, lichte afkeer).
-- Je speelt "op de automatische piloot" zonder betrokkenheid, alleen om de geplande partijen af te maken.
-- Toernooien worden ervaren als angstaanjagende verplichtingen, niet als kansen.
-- Een overwinning geeft je niets meer, zelfs niet tegen iemand die sterker is.
-- Het idee om volledig te stoppen komt meer dan één keer per week bij je op.
+Je kunt ook een band met schaken houden zonder rating: een idee doorgeven in de club, een studie bekijken, een vriendschappelijke partij spelen. Tijdens een onderbreking hoeft dat allemaal niet. Het heeft alleen zin als je het zelf kiest en als het niet dezelfde prestatieplicht oproept.
 
-Drie of vier signalen die continu aanwezig zijn over meerdere maanden = echte burnout. Beweeg.
+## Praat met je omgeving over de organisatie
 
-## Het enige uittredingsprotocol dat werkt (en het begint met stoppen)
+In een nuttig gesprek gaat het over feiten: "Door de laatste twee wedstrijden had ik geen enkele avond rust" is bruikbaarder dan "Ik ben zwak". Je kunt zeggen wat je vraagt: minder reizen, een les onderbreken, niet meer elke week je rating bespreken. Je omgeving hoeft niet al je interpretaties te delen om een grens te horen.
 
-De eerste stap zal je absurd lijken, en precies daarom werkt het.
+Ben je trainer, stel dan doelen voor die je kunt herzien en een moment waarop de speler kan zeggen dat de belasting niet meer past. Begeleid je een minderjarige, vraag dan wat die wil behouden en wat die wil veranderen. Gebrek aan zin los je niet altijd op met een nieuw ratingdoel.
 
-**Stop. Volledig. Voor een bepaalde duur.**
+Het aangehaalde overzicht bekijkt organisatorische en relationele factoren; het rechtvaardigt geen belofte dat een pauze met een vaste duur of een nieuwe mentale methode alle gevallen behandelt. Houdt het lijden aan, dan kun je in een consult andere mogelijke oorzaken en persoonlijke behoeften laten onderzoeken.
 
-Niet "minder spelen". Niet "gas terugnemen". *Stoppen*: Chess.com niet openen, geen becommentarieerde partij bekijken, geen schaakboek lezen, geen enkele tactische puzzel doen. Gedurende minimaal:
-- **3 weken** voor een matige burnout (cynisme aanwezig sinds 2-3 maanden)
-- **2 maanden** voor een ernstige burnout (cynisme sinds 6 maanden+, fysieke afkeer)
-- **6 maanden en meer** voor gevallen waarin je 10+ jaar in strakke competitie speelde
+## Keer terug op voorwaarden, niet op een datum voor revanche
 
-Dit is geen intuïtie. Het is het principe van actieve rust in de sportfysiologie. Na een chronische overschrijding van de herstelcapaciteit is het enige protocol dat werkt volledige onthechting vóór de wederopbouw. *Doorduwen* door de burnout heen verergert het systematisch.
+Kies voordat je hervat wat het spelen leefbaarder zou maken: een lichtere agenda, tijden die met je slaap te verenigen zijn, een duidelijk recht om een toernooi te weigeren, of een ander trainingskader. Je kunt een eerste proef afspreken en er daarna weer over praten, zonder te beloven dat je naar het vroegere volume terugkeert.
 
-### Tijdens de onthechting
+Kijk evenzeer naar je dagelijks leven als naar de score. Kun je weer kiezen wanneer je begint en stopt? Laat het spel ruimte voor de rest? Een overwinning bewijst niet dat alles is opgelost; een nederlaag bewijst niet dat de terugkeer is mislukt. Zo komt de rating niet opnieuw centraal te staan in een aanpak die het spelen juist vol te houden wil maken.
 
-Vermijd actief schaken: zelfs geen YouTube-highlights, zelfs geen blik op de rangschikkingen. Je bent niet met vakantie: je bent aan het herstellen.
+## Onderhandel over een plaats als reserve in de club
 
-Investeer de vrijgekomen tijd in iets anders. Regelmatige fysieke activiteit. Een creatie (muziek, schrijven, tekenen). Sociaal contact zonder schaken. Het doel is niet om je af te leiden: het is om **bronnen van voldoening te herstellen die niet van een Elo afhangen**.
+Stel dat je nog van de analyseavonden houdt, maar dat de verplaatsingen met het team op zondag je zwaar vallen. Zeg je alleen "ik neem een pauze", dan kan de teamcaptain daar weinig mee. Hij kan denken dat je de club verlaat, terwijl je vooral je zondagen terug wilt. Je zou kunnen schrijven: "Reken de komende drie uitwedstrijden niet op mij. Ik kom graag op woensdag naar de club als ik er zin in heb. Ik neem weer contact op voor de inschrijvingen van januari." Nu weet hij wanneer hij een andere speler moet zoeken en wanneer het gesprek verdergaat.
 
-Stel jezelf één vraag, en slechts één: *waarom ben ik hier terechtgekomen?* Niet om jezelf te geselen. Om het exacte mechanisme te identificeren (druk van de rangschikking? onhoudbaar tempo? identiteit te sterk vervlochten met het spel?) dat bij terugkeer moet worden ontmanteld.
+Misschien stelt hij voor dat je reserve wordt. Ga concreet na wat dat inhoudt. Moet je elke zaterdagavond bereikbaar blijven? Kun je een invalbeurt diezelfde ochtend nog weigeren? Een plaats die minder veeleisend lijkt, kan nog steeds je hele weekend vastleggen. Bevalt de afspraak, zet dan de datum voor een evaluatie in je agenda en laat de eerste weken voorbijgaan zonder een rating te noteren. Bij die afspraak kan de eerste vraag heel eenvoudig zijn: heeft de verandering je de zondagen teruggegeven die je zocht?
 
-### De terugkeer, die radicaal anders moet zijn
+## Bronnen
 
-Herbeginnen zoals voorheen = binnen 3 maanden opnieuw opbranden. De terugkeer verloopt volgens drie strikte regels.
-
-**Plezier vóór prestatie.** Vriendschappelijke partijen zonder Elo. Problemen gekozen om hun schoonheid, niet hun moeilijkheid. Een Tal-Botvinnik-partij herspeeld om het spektakel, zonder analyse.
-
-**Intrinsieke motivatie vóór competitie.** Deci & Ryan hebben 40 jaar lang laten zien dat intrinsieke motivatie (spelen om het spel zelf) de enige duurzame is. Herstel deze vóór elke terugkeer naar geklasseerde competitie.
-
-**Veel lager volume dan het vorige regime.** Als je 8 partijen per dag speelde, hervat dan met 2 per week. Als je 15 uur studeerde, hervat dan met 2 uur. De opbouw moet geleidelijk verlopen over 2-3 maanden.
-
-## Vier regels om de vorige sectie niet te hoeven lezen
-
-Preventie is minder kostbaar dan herstel. Vier niet-onderhandelbare regels.
-
-**1. Diversifieer wat je bij schaken doet.** Niet alleen studeren. Speel, kijk, vertel, onderwijs (zelfs een beginner). Het monoregime is de vruchtbaarste bodem voor burnout.
-
-**2. Plafonneer je wekelijkse tijd.** Stel een maximumgetal in (12u? 15u?), respecteer het. Chronische overschrijding is de belangrijkste oorzaak van burnout bij volwassenen.
-
-**3. Houd een leven buiten de 64 velden.** Vrienden, passies, sport, lezen zonder verband. Hoe meer je identiteit geconcentreerd is op schaken, hoe meer een slechte reeks je zal slopen. Identiteitsdiversificatie dempt de schokken.
-
-**4. Herevalueer je motivatie elke 3 maanden.** Vraag jezelf oprecht af: *waarom speel ik?* Als het antwoord overwegend extern wordt (Elo, imago, verwachtingen van iemand), is dat een signaal om te herbalanceren voordat het te laat is.
-
-Bobby Fischer won het wereldkampioenschap in 1972 in Reykjavik. Hij speelde de daaropvolgende twintig jaar geen enkele geklasseerde partij meer. Niemand weet precies welk deel van deze stilte aan de ziekte toebehoorde en welk deel aan pure burnout, maar de uitputting na 1972 is gedocumenteerd in alle directe getuigenissen. De top van de carrière viel samen met de instorting van de zin. Dit is geen geïsoleerd geval. Het is een patroon.
-
-**Na het lezen:** als je jezelf herkent in de beschreven uitputting, leg jezelf **twee weken** zonder online partij op; bij terugkeer, **één** trage partij per dag maximum de eerste week, zonder Elo-doel.
-
----
+- Wereldgezondheidsorganisatie (2019). *Burn-out an occupational phenomenon: International Classification of Diseases*. WHO. [Definitie en reikwijdte](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases).
+- Gustafsson, H., DeFreese, J. D. en Madigan, D. J. (2017). *Athlete burnout: Review and recommendations*. Current Opinion in Psychology, 16, 109-113. [Manuscript in de universitaire databank](https://ray.yorksj.ac.uk/id/eprint/2245/1/Gustafsson%2C%20DeFreese%2C%20%26%20Madigan%20%28in%20press%29.pdf).

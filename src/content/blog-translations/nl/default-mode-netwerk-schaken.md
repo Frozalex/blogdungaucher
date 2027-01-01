@@ -1,198 +1,124 @@
 ---
 title: "Het default mode netwerk bij schaken: wat je brein doet als je niet berekent"
 frSlug: "reseau-mode-defaut-aux-echecs"
-excerpt: "De klok tikt. Je berekent geen varianten. Je gedachten dwalen af naar je vorige partij, de toernooistand, de geur van koffie. Dat is geen concentratiefout, dat is het default mode netwerk aan het werk. Wat het voor je doet, tegen je doet, en hoe je het kunt sturen."
-seoTitle: "Default mode netwerk bij schaken: wat je brein doet als je niet berekent | Blog van een Linkshandige"
-seoDescription: "DMN, mind-wandering, incubatie: waarom je brein 'default mode' gaat tussen zetten, wat het je oplevert, wat het je kost, en hoe je dit systeem kunt sturen."
+excerpt: "De klok loopt en je gedachten dwalen af. Het default mode netwerk helpt om over bepaalde mentale activiteiten na te denken, maar verklaart niet elke afleiding of elke fout bij schaken."
+seoTitle: "Default mode netwerk en schaken: denken en aandacht"
+seoDescription: "DMN, spontaan denken en pauzes bij schaken: onderscheid beleving en hersenactiviteit, begrijp de onderzoeken en keer terug naar een vraag op het bord."
 publishDate: "2026-10-12"
 category: "science"
 tags: ["default mode netwerk", "DMN", "schaken", "neurowetenschappen", "mind-wandering", "ruminatie", "incubatie"]
 draft: false
 faq:
   - question: "Wat is het default mode netwerk precies?"
-    answer: "Het default mode netwerk (DMN) is een stelsel van hersengebieden dat actief wordt als je niet gefocust bent op een externe taak. Het werd ontdekt door Marcus Raichle in 2001 en verbruikt ongeveer 20% van de energie die je brein verbruikt, zelfs in rust. Het is de motor achter dagdromen, autobiografisch denken en mentale simulaties van de toekomst."
-  - question: "Hoe beïnvloedt het DMN de kwaliteit van mijn schaakspel?"
-    answer: "Op twee manieren: ten eerste kan het je helpen via incubatie, waarbij onbewuste herverbinding van schaakkennis tijdens rust inzichten oplevert die je met gefocust rekenen niet had gevonden. Ten tweede kan het je schaden via ruminatie en dwaalgedachten die het precieze calcul verstoren op kritieke momenten."
-  - question: "Waarom blunder je vaker in vertrouwde posities?"
-    answer: "Juist omdat de positie vertrouwd lijkt, blijft het DMN actief en schakel je niet over naar gefocust rekenwerk. Je speelt 'automatisch', maar een tactisch detail ontgaat je. Dit is een klassieke blundervorm: het DMN heeft de controle niet afgegeven op het moment dat dat nodig was."
-  - question: "Kan meditatie het DMN bij schaken verbeteren?"
-    answer: "Ja. Studies van Brewer et al. (2011) tonen aan dat ervaren mediteerders een sterkere deactivatie van het DMN vertonen tijdens gefocuste taken, en sneller terugkeren naar een niet-ruminatieve rusttoestand na inspanning. Voor schakers is dit een directe training van de schakelflexibiliteit tussen focusmodus en rust."
-  - question: "Wat is het verschil tussen mind-wandering en ruminatie?"
-    answer: "Mind-wandering is mentaal afdwalen in het algemeen, met neutrale of positieve inhoud. Ruminatie is mind-wandering met negatieve, repetitieve inhoud die blijft cirkelen. Bij schaken is ruminatie gevaarlijker: het DMN blijft hyperactief en deactiveert niet correct als de volgende taak start, wat de concentratie in de volgende rondes schaadt."
-  - question: "Hoe stuur ik mijn DMN actief tijdens een partij?"
-    answer: "Vijf bewezen technieken: (1) een expliciete pre-zet checklist (bedreigingen, koningsveiligheid, pionstructuur, tempo), (2) bewuste ademhaling van 3-5 keer tussen de zetten, (3) het benoemen van intrusieve gedachten zonder er in mee te gaan, (4) korte geplande pauzes in rustige posities, en (5) een partijdagboek bijhouden direct na de partij om ruminatie te ontladen."
+    answer: "Het is een groep hersengebieden waarvan de activiteit samenhangt en die onder meer betrokken is bij denken dat op innerlijke inhoud is gericht. Het is geen schakelaar die aangaat zodra je stopt met rekenen, en bij afdwalende gedachten spelen ook andere netwerken mee."
+  - question: "Komt een blunder door het default mode netwerk?"
+    answer: "Dat kun je niet aan een partij aflezen. Een te snel gespeelde zet kan komen door een gemiste dreiging, een onderbroken berekening, een gewoonte of tijdsdruk. Je notatieformulier meet geen hersenactiviteit."
+  - question: "Wat is het verschil tussen afdwalen en piekeren?"
+    answer: "Bij afdwalen kunnen je gedachten vrij van onderwerp wisselen. Bij piekeren blijven ze aan één thema vastzitten, zoals een gemiste zet. Vraag je af of de gedachte nieuwe informatie oplevert; zo niet, keer dan terug naar een concrete vraag over de stelling."
+heroImageAlt: Een volledig lege kamer waarin alle lampen op volle sterkte branden.
 ---
 
-Je kijkt naar de stelling. Zeven minuten op de klok, de tegenstander neemt de tijd. Je hebt al drie kandidaatzetten geïdentificeerd. Je rekent niets meer. Toch is je hoofd niet leeg. Het dwaalt af naar je verlies van gisteren, naar de Elo-punten die dit resultaat je zou opleveren, naar een melodie die je vanochtend hoorde. Je keert terug naar de stelling, de tegenstander heeft gespeeld, je antwoordt snel en slecht.
+Je kijkt naar de stelling. Zeven minuten op de klok, je tegenstander neemt de tijd. Je hebt al drie kandidaatzetten gevonden. Je gedachten dwalen af naar de nederlaag van gisteren en dan naar de toernooistand. Je keert terug naar het bord en antwoordt te snel.
 
-Wat er net is gebeurd is geen simpele afleiding. Het is de activatie van een hersensysteem dat laat werd ontdekt en dat een enorm deel van je mentale activiteit bij schaken inneemt: het [default mode netwerk](https://nl.wikipedia.org/wiki/Default_mode_netwerk), ook wel *Default Mode Network* (DMN). Dit begrijpen verandert hoe je lange partijen speelt.
+Deze scène beschrijft een ervaring die je misschien herkent. Je kunt er niet aan zien welk hersennetwerk actief was. Dat is het eerste onderscheid om vast te houden als het over het default mode netwerk, of DMN, gaat.
 
-## De ontdekking van een systeem dat actief wordt als je niets doet
+## Een hersennetwerk en een persoonlijke ervaring
 
-Het verhaal begint met een experimentele verrassing. Aan het einde van de jaren negentig bestudeerde [Marcus Raichle](https://en.wikipedia.org/wiki/Marcus_Raichle), neuroloog aan de Universiteit van Washington, het zuurstofverbruik van het brein tijdens cognitieve taken. Hij had een referentieconditie, een "baseline" nodig: een rusttoestand waarin proefpersonen niets bijzonders deden in de scanner. Hij verwachtte dat deze baseline rustig en neutraal zou zijn.
+Christoff en collega's (2016) onderscheiden spontaan denken van de neurale processen die het ondersteunen. Het DMN is onder meer betrokken bij activiteiten die op innerlijke inhoud gericht zijn, maar bij afdwalende gedachten spelen ook andere netwerken mee. Het is geen schakelaar die aangaat zodra je stopt met rekenen.
 
-In plaats daarvan werden sommige hersengebieden massaal actief als proefpersonen niets deden. Erger nog: diezelfde gebieden werden *gedeactiveerd* zodra de proefpersonen een precieze cognitieve taak moesten uitvoeren. Een heel hersennetwerk leek voorkeur te geven aan rust boven activiteit.
+Je kunt aan een variant denken zonder naar de stukken te kijken en toch helemaal bij de partij zijn. Omgekeerd kun je naar het bord staren en aan het avondeten denken. "Innerlijk" en "niet ter zake" betekenen dus niet hetzelfde.
 
-Gepubliceerd in 2001 (Raichle et al., *PNAS*) leidde dit resultaat tot een concept dat centraal is geworden in de neurowetenschappen: het default mode netwerk. Een systeem dat in zekere zin de "actieve slaapstand" van het brein vormt. En dat ongeveer 20% van de energie verbruikt die het brein verbruikt, zelfs als je niets doet.
+## Waar de naam vandaan komt
 
-## De betrokken hersengebieden
+De uitdrukking gaat terug op een artikel van Marcus Raichle en collega's uit 2001. Hun uitgangspunt was een meetprobleem: wie wil zeggen dat een hersengebied bij een taak actiever of minder actief wordt, heeft een ijkpunt nodig. Met positronemissietomografie bekeken ze welk deel van de aangevoerde zuurstof het brein gebruikt bij mensen die wakker zijn en rusten, bijvoorbeeld met gesloten ogen.
 
-Het DMN is niet één zone maar een netwerk van verspreide gebieden. De drie belangrijkste knooppunten zijn:
+Die verhouding bleek in rust opvallend gelijkmatig over het brein. Tegen die achtergrond kreeg een andere waarneming betekenis: bij uiteenlopende doelgerichte taken daalt de activiteit van een vaste groep gebieden steeds onder dat rustniveau. De auteurs zien daarin een aanwijzing voor een georganiseerde standaardtoestand, een *default mode*, die tijdens bepaalde doelgerichte activiteiten wordt onderbroken.
 
-- De **mediale prefrontale cortex** (mPFC), vooral het voorste deel: zetel van het zelf-referentieel denken, het "narratieve zelf".
-- De **precuneus** en de posterieure cingulaire cortex: betrokken bij autobiografisch geheugen en mentale beeldvorming.
-- De **temporopariëtale junctie** (TPJ) aan beide zijden: geassocieerd met perspectiefname en de theory of mind.
+Let op wat daar niet staat. Het onderzoek gaat niet over schaken en vertelt niet waaraan de deelnemers dachten. Dat gebieden gemiddeld minder actief worden tijdens een taak, betekent ook niet dat ze bij elke gedachte aan de partij uitgaan, of dat een speler ze met wilskracht moet onderdrukken om goed te rekenen.
 
-Daarnaast zijn er verbindingen met de hippocampus (geheugen) en de temporale pool (semantische concepten). Deze gebieden communiceren intensief met elkaar in rust en schakelen gecoördineerd over naar "uit" als een aandachtsveeleisende taak begint.
+## Wat het cijfer 46,9 % betekent
 
-Deze coördinatie heet **functionele connectiviteit**: zelfs zonder stimulus oscilleren de gebieden van het DMN in fase. Dit is de signatuur die het mogelijk maakte om het netwerk in kaart te brengen.
+Killingsworth en Gilbert (2010) verzamelen via de telefoon antwoorden in het dagelijks leven. In de geanalyseerde steekproef komt afdwalen voor in 46,9 % van de antwoorden. Het zijn verklaringen over aandacht en stemming, geen metingen met beeldvorming.
 
-## Het DMN, mind-wandering en het dwalende brein
+Dit resultaat betekent niet dat het DMN de helft van je bewuste leven inneemt, en ook niet dat een speler de helft van zijn bedenktijd verliest. Je kunt er geen vier uur spelen mee omrekenen naar twee uur afleiding.
 
-De hoofdfunctie van het DMN, die in de meeste beeldvormingsstudies van de afgelopen vijftien jaar terugkeert, is **mind-wandering**: geestelijk afdwalen. Als je je niet concentreert op een externe taak, gaat je brein niet uit. Het *dwaalt*.
+## Een pauze kan helpen, zonder één bewezen mechanisme
 
-Een baanbrekende studie (Killingsworth & Gilbert, *Science*, 2010) toonde aan dat mensen gemiddeld ongeveer **47% van hun waaktijd** denken aan iets anders dan waar ze mee bezig zijn. Bijna de helft van ons bewuste leven wordt ingenomen door het DMN.
+De meta-analyse van Sio en Ormerod (2009) vindt een incubatie-effect: een probleem opzijleggen kan het later makkelijker oplosbaar maken. Het effect verschilt per taak en per omstandigheid. Hun werk meet het DMN niet tijdens schaakpartijen.
 
-Dit afdwalen heeft drie hoofdvormen:
+Pak je een trainingsstelling na een pauze weer op en komt er een idee, dan kun je dat idee onderzoeken. Je hoeft niet te beweren dat je brein de oplossing onbewust heeft gevonden of dat het default mode netwerk de oorzaak is. De variant moet nog steeds standhouden tegen de antwoorden van je tegenstander.
 
-- **Prospectie**: denken aan de toekomst, scenario's anticiperen, plannen.
-- **Retrospectie**: het verleden herspelen, malen, analyseren wat er is gebeurd.
-- **Mentale constructie**: hypothetische situaties, dialogen, abstracte combinaties bedenken.
+## Een fout onthult geen storing van het DMN
 
-Bij schaken zijn deze drie vormen tegelijkertijd onmisbaar en gevaarlijk.
+Een te snel gespeelde zet kan meerdere verklaringen hebben: een dreiging die je niet zag, een onderbroken berekening, een gewoonte die niet past of tijdsdruk. Met de aangehaalde publicaties kun je fouten niet op basis van het notatieformulier indelen als "blunders van het DMN".
 
-## Bij schaken: drie zones waar het DMN actief wordt
+Ook motieven herkennen in een bekende stelling is niet vanzelf afdwalen. Een snelle zet kan goed of slecht zijn; aan de snelheid alleen kun je het mechanisme in de hersenen niet aflezen.
 
-Tijdens een klassieke partij berekent je brein niet voortdurend. Het wisselt af tussen momenten van gefocuste aandacht (variantenberekening, tactische verificatie) en momenten waarop het DMN de overhand neemt.
+## Keer terug naar een vraag op het bord
 
-**Als je wacht op de zet van de tegenstander in een lange partij.** Vijf minuten kunnen verstrijken tussen twee zetten bij een klassiek tempo. Je brein houdt de intense rekenspanning niet de hele tijd vol. Je ziet de stelling, houdt de varianten vaag in je hoofd, maar je DMN wordt actief: je denkt terug aan de zet die je net speelde, je kijkt vooruit naar de toernooistand, je herinnert je dat je vanavond je moeder moet bellen.
+Houd het in je eigen spel bij wat je kunt waarnemen. Merk je dat je aan de stand denkt, dan kun je de afleiding benoemen en terugkeren naar een vraag: wat dreigt de laatste zet? Welke verdediging ben ik vergeten? Wat gebeurt er als mijn tegenstander de ruil weigert?
 
-**Als je weet dat je nog veel tijd op je klok hebt.** De uitvoerende controle ontspant en het DMN komt naar boven. Dit is statistisch het moment waarop grootmeesters de meeste "automatische" zetten spelen, soms uitstekend (deskundige kennis werkt efficiënt in gedeeltelijke DMN-modus), soms zwak.
+Deze routine is een voorstel om mee te werken. Ze wordt niet aan Kotov toegeschreven als techniek om het DMN te sturen en belooft niet een hersennetwerk uit te schakelen.
 
-**Tussen de partijen van een toernooi.** Tijdens de maaltijd, bij het wandelen, bij het wachten op de loting voor de volgende ronde. Deze periodes worden volledig gedomineerd door het DMN, en juist hier speelt een belangrijke functie zich af: **incubatie**.
+Noteer na de partij een moment waarop je aandacht veranderde, de gespeelde zet en de gedachte die je bezighield. Vergelijk die indruk daarna met de analyse van de stelling. Misschien kun je een rekenfout onderscheiden van een zet die je zonder controle speelde; een neurale verbinding meet je er niet mee.
 
-## Incubatie: het onzichtbare werk van het DMN
+## Piekeren en herstel
 
-[Henri Poincaré](https://nl.wikipedia.org/wiki/Henri_Poincaré) beschreef in *Wetenschap en methode* (1908) hoe zijn beste wiskundige inzichten kwamen terwijl hij *niet* aan een probleem dacht. Bij het instappen in een bus, bij het wandelen langs zee, op het moment dat de gefocuste aandacht losliep. Honderd jaar later gaven de neurowetenschappen een naam aan dit fenomeen: **incubatie**.
+Komt dezelfde gemiste zet steeds terug, dan kun je een moment vrijmaken om hem te analyseren en daarna iets anders kiezen. Wandelen, over iets anders praten of gewoon rusten zijn persoonlijke opties. Hier geldt geen verplichte twintig minuten om "het DMN te laten werken".
 
-Gedragsstudies (Sio & Ormerod, 2009) bevestigden dat voor complexe, slecht gestructureerde problemen, pauzes waarin de geest afdwaalt de kwaliteit van de daarna gevonden oplossingen significant verbeteren. Bij schaken is dit mechanisme massaal aanwezig:
+Lees voor de bredere context over [pauzes](/nl/blog/voordelen-van-pauzes-bij-schaken/), [slaap](/nl/blog/schaken-en-slaap/) en [meditatie](/nl/blog/meditatie-en-schaken/). Die onderwerpen hebben hun eigen methoden en beperkingen; je kunt ze niet tot één netwerk herleiden.
 
-- Complexe openingen die je de dag ervoor niet begreep, lijken 's ochtends helderder.
-- Posities die je intensief hebt geanalyseerd voor het slapengaan worden "doorgewerkt" tijdens de slaap en bij het wakker worden.
-- Oplossingen die je 30 minuten gefocust analysewerk hadden weerstaan, kunnen na een volledige pauze in 10 seconden opduiken.
+### Wat onderzoek naar piekeren en meditatie wel en niet zegt
 
-Het DMN speelt een sleutelrol in dit proces omdat het vrij geheugenelementen herverbindt die in de focusmodus niet samen worden geactiveerd. Het maakt associaties die de uitvoerende aandacht niet tolereert, omdat ze absurd of irrelevant lijken. Maar sommige van deze associaties zijn precies de oplossingen die je zocht.
+Hamilton en collega's (2015) brengen in een meta-analyse onderzoek naar depressie samen. Ze vinden daar een sterkere functionele verbinding tussen het DMN en een deel van de prefrontale cortex, een verbinding die vaak samenhangt met de mate van depressief piekeren. Dat gaat over mensen met een depressie. Een speler die na een nederlaag een avond blijft malen, krijgt er geen diagnose door, en het onderzoek toont niet aan dat piekeren de volgende partij via dit netwerk bederft. Blijft het malen aanhouden of drukt het op je dagelijks leven, dan is een zorgprofessional een beter adres dan een artikel over schaken.
 
-Zie ook het artikel over [schaken en slaap](/nl/blog/schaken-en-slaap/): de geheugenconsolidatie in de REM-slaap deelt mechanismen met het wakende DMN.
+Brewer en collega's (2011) vergelijken ervaren mediteerders met mensen zonder die ervaring. Tijdens de meditatie zijn de belangrijkste knooppunten van het DMN bij de ervaren groep relatief minder actief. Zo'n vergelijking tussen groepen laat niet zien dat meditatie het verschil heeft veroorzaakt, en niemand speelde een partij. Je kunt mediteren omdat het je bevalt, maar uit dit onderzoek volgt geen dosis van enkele minuten per dag die je rekenwerk verbetert.
 
-## Het DMN werkt het concrete calcul tegen
+## Hoe verbinden onderzoekers denken met hersenactiviteit?
 
-Maar het DMN is niet alleen je bondgenoot. Het staat in directe competitie met de uitvoerende aandachtsnetwerken die nodig zijn om een precieze variant te berekenen.
+Een functioneel netwerk groepeert gebieden waarvan de activiteit in de onderzochte omstandigheden statistisch samenhangt. Het is geen klein orgaan met één taak. Twee gebieden kunnen samen variëren zonder dat een beeld toont welke precieze gedachte door het hoofd van de deelnemer gaat.
 
-Het **uitvoerende aandachtsnetwerk** (dorsolaterale prefrontale cortex, superieure pariëtale cortex) en het DMN zijn **anti-gecorreleerd**: als de een stijgt, daalt de ander. Dit is zelfs een indicator van goed cognitief functioneren: mensen die hun DMN niet kunnen uitschakelen als een moeilijke taak begint (zoals bij ADHD, zie ook [schaken en ADHD](/nl/blog/schaken-en-adhd/)) presteren slechter op gefocuste taken.
+De synthese van [Christoff en collega's](https://www.upaya.org/wp-content/uploads/2020/04/Christoff-et-al.-NRN-2016.pdf) stelt voor om gedachten te onderscheiden naar wat ze begrenst: sommige volgen een gekozen doel, andere worden gevangen door een zorg, weer andere bewegen vrijer. Ze beschrijft ook wisselwerkingen tussen netwerken. Met dit kader kom je los van de simpele tegenstelling tussen een brein dat werkt en een brein dat niets zou doen.
 
-Bij schaken heeft deze anti-correlatie twee praktische gevolgen:
+Aan het bord kun je dit onderscheid op je beleving toepassen zonder te doen alsof je je neuronen meet. Je een gunstig eindspel voorstellen is een gerichte simulatie. Voortdurend aan een blunder terugdenken is een gedachte die sterk aan één thema vastzit. Van een herinnering naar vakantieplannen gaan lijkt meer op afdwalen. Deze drie ervaringen zijn innerlijk, maar vragen niet noodzakelijk om dezelfde praktische reactie.
 
-- Als je een lange variant begint te berekenen, moet je DMN uitschakelen. Als dat niet lukt (intrusieve gedachten, angst voor het resultaat, mentale vermoeidheid), wordt je berekening onbetrouwbaar.
-- Omgekeerd kost het energie om het DMN door wilskracht te onderdrukken. Dat is waarom intensief rekenen vermoeiend is: je handhaaft een onnatuurlijke hersenhouding.
+## Drie toernooiscènes, drie verschillende vragen
 
-Dit inzicht verandert hoe je fouten in een lange partij leest. Als een sterke speler een blunder begaat in tijdnood, is dat niet alleen omdat hij geen tijd heeft. Het is ook omdat zijn vermogen om de anti-correlatie DMN/uitvoerend te handhaven, bezwijkt onder vermoeidheid.
+**Fictieve situaties met een didactisch doel.** In de eerste wacht je op de zet van je tegenstander en stel je je de eindspelen na een dameruil voor. Je rekent geen lange tactische variant meer, maar je denkwerk dient nog steeds de partij. Jezelf verwijten dat je niet elk stuk aanstaart, zou hier een slechte definitie van concentratie zijn.
 
-## De blunders van het DMN: als de geest afdwaalt
+In de tweede ga je een fout van tien zetten eerder na. Je weet wat je had moeten spelen, maar voert hetzelfde proces opnieuw: "Hoe heb ik dat kunnen missen?" Een nuttige analyse moet nieuwe informatie opleveren. Herhaalt de gedachte alleen het oordeel, probeer er dan een taak voor nu van te maken: welke middelen heb ik nog in deze stelling?
 
-Een specifieke categorie schaakfouten kan worden toegeschreven aan een disfunctie van het DMN. Niet zijn over-engagement, maar zijn **slechte kalibrering**: het schakelt niet uit op het juiste moment, of het schakelt in op storende inhoud.
+In de derde loop je vooruit op je volgende ronde en vergeet je dat je tegenstander net een toren heeft verplaatst. Het waarneembare probleem is de breuk tussen zijn laatste beslissing en jouw antwoord. De stelling opnieuw opnemen helpt meer dan raden welk netwerk weer "aansprong".
 
-**De blunder in de routine.** Je zit in een stelling die je goed kent, je DMN blijft actief omdat de stelling geen duidelijke inspanning vraagt. Maar er duikt een tactisch detail op, je dominante DMN detecteert het niet, je speelt automatisch en verliest.
+Het verschil zit dus minder in de aanwezigheid van een gedachte dan in haar functie. Bereidt ze een beslissing voor? Herhaalt ze een thema zonder nieuw onderzoek? Laat ze je nodige informatie verliezen?
 
-**De blunder onder ruminatie.** Je hebt zojuist een winst gemist in de vorige fase. Je DMN herkauwt dat moment, activeert opnieuw de herinnering aan de teleurstelling en het spijt. Deze interne activiteit vervuilt je perceptie van de huidige stelling. Je speelt onder invloed van een negatieve stemming.
+## Een nieuw idee moet de proef van het bord doorstaan
 
-**De blunder door voortijdige prospectie.** Je begint je het verdere verloop van het toernooi, de Elo-punten, de titel voor te stellen. Je DMN simuleert een aangename toekomst. De huidige stelling verliest aan saillantie. Je mist het voor de hand liggende.
+**Geconstrueerd voorbeeld.** Speel vanuit de beginstelling 1.e4 e5 2.Pf3 Pc6 3.Lc4 Pd4. Het idee 4.Pxe5 komt op: de pion lijkt voor het grijpen. Controleer echter 4...Dg5, dat tegelijk het paard op e5 en de pion op g2 aanvalt. Deze reglementaire variant beweert niet de beste zet van beide kanten vast te stellen; ze laat zien dat je bij een ingeving het antwoord van de tegenstander moet meenemen.
 
-Deze drie patronen hebben een gemeenschappelijke signatuur: het DMN is niet op het juiste moment gedeactiveerd.
+Die controle blijft dezelfde, of het idee nu na een pauze, tijdens een wandeling of meteen achter het bord opkomt. Waar het vandaan lijkt te komen, bewijst niet dat het goed is. Bepaal eerst wat de zet verplaatst, wat hij vrijgeeft en wat de andere kant kan afdwingen. Daarna kun je het idee om schaakredenen aanvaarden of laten varen.
 
-## Als het DMN giftig wordt: ruminatie
+Bewaar bij het trainen de eerste ingeving in je notities en houd haar gescheiden van de gecontroleerde variant. Zo weet je of de vooruitgang komt doordat je een nieuwe kandidaatzet vindt of doordat je hem beter beoordeelt. Dat zijn twee verschillende bijdragen, ook als ze binnen enkele seconden op elkaar volgen.
 
-De donkere kant van het DMN, die vooral in de psychiatrie is bestudeerd, is **ruminatie**. Als de inhoud van het mind-wandering negatief en repetitief is, raakt het DMN in een lus die depressieve en angstige toestanden versterkt.
+## Kijk naar je afhaakmomenten zonder jezelf voortdurend te bewaken
 
-Bij schaken neemt ruminatie typische vormen aan:
+Hier volgt een voorstel om jezelf te observeren, te doen na de partij. Kies één precies moment en vul vier dingen in: de stelling, de gedachte die je bezighield, de genomen beslissing en het antwoord dat je niet had onderzocht. "Ik was de hele partij afgeleid" geeft weinig houvast; "op zet 18 telde ik de punten in de stand en zag ik de dreiging op mijn dame over het hoofd" beschrijft iets waaraan je kunt werken.
 
-- "Hoe heb ik die zet kunnen spelen?" herhaald gedurende de vijf volgende zetten.
-- "Ik ga dit toernooi verliezen" terwijl er nog meerdere rondes te spelen zijn.
-- "Ik ben niet echt van dit niveau" dat het vertrouwen en de besluitvorming verstoort (zie ook [impostorsyndroom bij schaken](/nl/blog/impostersyndroom-bij-schaken/)).
+Houd je routine tijdens een officiële partij kort en volg de notatieregels: het observatieschrift en de opmerkingen wachten tot het einde. Je hoeft niet bij elke zet een mentale taak toe te voegen. Een vraag als "Wat heeft zijn laatste zet veranderd?" moet je weer aan het werk zetten en daarna achter de analyse van de stelling verdwijnen.
 
-Beeldvormingsstudies (Hamilton et al., 2015) toonden bij mensen die vatbaar zijn voor ruminatie een **hyperconnectiviteit van het DMN**: de gebieden communiceren te veel en te sterk vergeleken met een controlegroep. Het ruminerende DMN is op zichzelf gericht en deactiveert niet meer correct als de taak hervat.
+Vergelijk ook situaties waarin je gedachten afdwaalden zonder fout met fouten die je maakte terwijl je je geconcentreerd voelde. Zo voorkom je dat elke fout een bewijs van afleiding wordt. Zelfobservatie blijft onvolmaakt, maar wordt nuttiger als ze tegenvoorbeelden toelaat.
 
-Voor de schaker is de inzet concreet: als je een slechte partij verlaat met ruminatie, zal je disfunctionele DMN de volgende partij verstoren. Daarom hebben herstelprotocollen tussen rondes een meetbaar effect op prestaties.
+### Een afleiding dateren op het notatieformulier
 
-## De invloed op mentale vermoeidheid
+Je komt thuis van een toernooi en denkt dat je verloor omdat je naar een andere tafel keek. Misschien kun je terugvinden wanneer je opstond en welke zet er bij je terugkeer was gespeeld. Het is moeilijker om alles te reconstrueren waaraan je voor de blunder dacht. Maak een schema met drie vakken: de gebeurtenis buiten het bord, de redenering die je je herinnert en de zet die werkelijk is gespeeld. Ontbreekt er iets, laat het vak dan leeg. Een aannemelijke verklaring over je hersenen vult dat gat niet.
 
-Mentale vermoeidheid in een lange partij is geen glucosetekort in het brein, zoals lang werd gedacht. Neuroimaging-studies suggereren eerder dat het verband houdt met de herhaalde inspanning om de anti-correlatie tussen DMN en uitvoerende netwerken te handhaven.
+Dit onderscheid verandert hoe je de draad weer oppakt. Stond je op in de tijd van je tegenstander, dan kwam je misschien terug bij een veranderd bord. Je eerste taak is dan uitzoeken wat zijn laatste zet heeft vrijgegeven of aangevallen. Bleef je zitten om een andere tak te berekenen, dan moet je eerder terug naar de huidige stelling. Zo leidt dezelfde fout op het formulier tot twee verschillende controles. Bij de volgende sessie kun je hun nut vergelijken aan de dreigingen die je herkent, zonder activiteit toe te schrijven aan een hersennetwerk dat je niet hebt gemeten.
 
-Hoe meer lange varianten je berekent, hoe meer je brein het DMN moet onderdrukken. Deze onderdrukking heeft een neuronale kosten. Na 4 of 5 uur klassiek spel wordt de onderdrukking ineffectief: het DMN komt terug ondanks jou, en het calcul verliest aan precisie.
+## Bronnen
 
-Dat is waarom een speler die over de duur "sterk" lijkt niet noodzakelijk meer energie heeft. Hij heeft vaak geleerd om zijn modi slimmer **af te wisselen**: het DMN laten opkomen in rustige posities (waar het weinig schade aanricht), en het agressief onderdrukken alleen op kritieke momenten. Dit is een economie van neuronaal beheer.
-
-## Je DMN sturen: praktische protocollen
-
-Het DMN is geen vijand om te elimineren. Het is een systeem om te orkestreren. Enkele protocollen hebben een solide neurowetenschappelijke basis:
-
-**De expliciete pre-zet check.** Voor elke zet dwingt een korte mentale checklist ("onmiddellijke bedreigingen, koningsveiligheid, pionstructuur, tempo") een overgang naar uitvoerende netwerken. Je onderdrukt het DMN niet uit pure wilskracht: je legt het een taak op die het automatisch deactiveert. Dit is de techniek die [Alexander Kotov](https://nl.wikipedia.org/wiki/Aleksander_Kotov) aanbeveelde in *Think Like a Grandmaster* (1971), een pre-neurowetenschappelijk inzicht in dit mechanisme.
-
-**Bewuste ademhaling tussen zetten.** Drie tot vijf keer diep ademhalen werft de prefrontale cortex en stabiliseert de activiteit van de anterieure cingulaire cortex. Gedurende deze seconden kalmeert het DMN en wordt de overgang naar focusmodus vloeiender. Dit is geen mystiek: het is een door EEG gemeten netwerkovergang (Tang et al., 2015).
-
-**Het externaliseren van ruminaties.** Als een intrusieve gedachte terugkomt tijdens de partij, hem mentaal benoemen ("dit is de gedachte over de gemiste zet uit de vorige ronde") en bewust loslaten, dwingt prefrontale activiteit en doorbreekt de DMN-lus. Techniek uit de cognitieve therapie, gevalideerd door neuroimaging.
-
-**Geplande pauzes.** In een toernooi zorgen korte pauzes (3-5 minuten) tussen intense inspanningen ervoor dat het DMN op een gecontroleerde manier naar boven komt. Dit verschilt van "30 minuten niet nadenken" tussen rondes: het is een tactisch gebruik van cognitieve rust om incubatie mogelijk te maken zonder in ruminatie te belanden.
-
-**Het post-partij dagboek.** Direct na een partij schrijven legt terugkerende gedachten vast en externaliseert ze. Het DMN, verlost van de noodzaak om te blijven malen, kalmeert sneller. Dat is waarom spelers die een snelle analysenotitie bijhouden na elke partij minder intrusieve ruminatie rapporteren voor de volgende ronde.
-
-## Meditatie, mindfulness en het DMN: wat studies laten zien
-
-Meditatietechnieken (al besproken in [meditatie en schaken](/nl/blog/meditatie-en-schaken/)) hebben een gedocumenteerd effect op het DMN. Beeldvormingsstudies (Brewer et al., 2011) toonden bij ervaren mediteerders een **sterkere deactivatie van het DMN** tijdens gefocuste taken, en een **sneller herstel** naar een niet-ruminatieve toestand na inspanning.
-
-Dit maakt meditatie niet tot een wondermiddel, maar tot een oefening die specifiek de schakelflexibiliteit tussen DMN en uitvoerende netwerken traint. Voor een schaker die zijn vermogen wil verbeteren om snel te wisselen tussen gefocuste analyse en actieve rust (en omgekeerd), is dit waarschijnlijk de meest direct nuttige cognitieve training.
-
-Drie tot tien minuten dagelijkse oefening volstaat om na enkele weken meetbare effecten te zien op de DMN-connectiviteit.
-
-## Consolidatie na de partij
-
-Een laatste functie van het DMN betreft wat er *na* de partij gebeurt. Gedurende de uren die volgen, blijft je brein de partij "verwerken" zonder dat je je er bewust van bent. Dit is **offline consolidatie**, die deels afhangt van het wakende DMN en van slaap.
-
-Deze consolidatie verklaart verscheidene fenomenen die schakers kennen:
-
-- De gemiste zet van de dag ervoor keert 's ochtends in een andere vorm terug, soms met het juiste antwoord.
-- Een openingsvariante die je net voor het slapengaan hebt geanalyseerd, wordt beter onthouden dan dezelfde variant die je overdag hebt bestudeerd.
-- Combinaties keren in dromen terug in symbolische vorm, een teken dat het DMN ze opnieuw heeft verwerkt.
-
-Om dit mechanisme te benutten: overstelp het post-partij moment niet met andere intense mentale taken. Laat het DMN zijn werk doen. Wandelen, niet-actieve muziek luisteren, twintig minuten uit het raam staren na een lange partij is geen verloren tijd. Het is een directe neurowetenschappelijke investering in de kwaliteit van je leerproces.
-
-## Het DMN en individuele verschillen
-
-Niet alle hersenen hebben hetzelfde DMN. Meerdere profielen zijn geïdentificeerd in de neurowetenschappen:
-
-- **Sterke deactivators**: mensen die hun DMN efficiënt uitschakelen zodra een taak begint. Vaak goed in lang calcul en langdurige gefocuste taken.
-- **Persisterende DMN-ers**: mensen wiens DMN actief blijft ook tijdens taken. Soms geassocieerd met een hoger creatief niveau, maar ook met ongelijkmatigere concentratieprestaties en een verhoogd risico op ADHD.
-- **Hypergeconnecteerde DMN-ers**: verhoogd risico op ruminatie, depressie, angst. Maar soms ook geassocieerd met productieve introspectie.
-
-Geen van deze profielen is "beter" voor schaken. Het profiel "sterke deactivator" wint in korte en tactisch scherpe partijen, het profiel "persisterend DMN" kan creatiever zijn in vloeiende strategische posities. Je profiel kennen helpt vooral bij het kiezen van de juiste beheersprotocollen.
-
-**Na het lezen:** herken tijdens je volgende lange partij *drie* momenten waarop je aandacht afdwaalde en benoem mentaal wat je DMN bezighield. Je onderdrukt niets: je observeert. Deze simpele metacognitie verzwakt de grip van ruminaties op de volgende zetten.
-
----
-
-## Kernpunten
-
-- Het DMN wordt actief als je niet gefocust bent op een externe taak. Het verbruikt ongeveer 20% van je hersenenergie en neemt bijna de helft van je waaktijd in beslag.
-- Bij schaken grijpt het massaal in tijdens het wachten op de tegenstander, in vertrouwde posities, en tussen de rondes van een toernooi.
-- Nuttige functies: incubatie, geheugenconsolidatie, strategische prospectie. Schadelijke functies: ruminatie, angstige prospectie, blunders in routineposities.
-- Het DMN is anti-gecorreleerd met uitvoerende aandachtsnetwerken: lang calcul handhaven vereist onderdrukking, wat kostbaar is en mentale vermoeidheid verklaart in lange partijen.
-- Enkele protocollen sturen het: pre-zet checklist, bewuste ademhaling, externaliseren van ruminaties, geplande pauzes, meditatie, post-partij dagboek.
-
-### Bronnen en referenties
-
-- **Raichle, M. E., MacLeod, A. M., Snyder, A. Z., Powers, W. J., Gusnard, D. A., & Shulman, G. L.** [*A Default Mode of Brain Function.*](https://www.pnas.org/doi/10.1073/pnas.98.2.676) *PNAS*, 98(2), 676-682, 2001. (Het grondleggende artikel dat het netwerk identificeerde.)
-- **Killingsworth, M. A., & Gilbert, D. T.** [*A Wandering Mind Is an Unhappy Mind.*](https://www.science.org/doi/10.1126/science.1192439) *Science*, 330(6006), 932, 2010. (Over de prevalentie van mind-wandering in het dagelijks leven.)
-- **Sio, U. N., & Ormerod, T. C.** [*Does Incubation Enhance Problem Solving? A Meta-Analytic Review.*](https://psycnet.apa.org/record/2009-00378-008) *Psychological Bulletin*, 135(1), 94-120, 2009. (Meta-analyse over de rol van incubatie bij probleemoplossing.)
-- **Hamilton, J. P., Farmer, M., Fogelman, P., & Gotlib, I. H.** [*Depressive Rumination, the Default-Mode Network, and the Dark Matter of Clinical Neuroscience.*](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(15)00263-1/abstract) *Biological Psychiatry*, 78(4), 224-230, 2015. (Over het DMN bij depressieve ruminatie.)
-- **Brewer, J. A., Worhunsky, P. D., Gray, J. R., Tang, Y. Y., Weber, J., & Kober, H.** [*Meditation Experience Is Associated with Differences in Default Mode Network Activity and Connectivity.*](https://www.pnas.org/doi/10.1073/pnas.1112029108) *PNAS*, 108(50), 20254-20259, 2011. (Effecten van meditatie op de DMN-connectiviteit.)
-- **Tang, Y. Y., Hölzel, B. K., & Posner, M. I.** [*The Neuroscience of Mindfulness Meditation.*](https://www.nature.com/articles/nrn3916) *Nature Reviews Neuroscience*, 16(4), 213-225, 2015. (Referentieoverzicht over de neurale basis van mindfulness.)
+- Christoff, K., Irving, Z. C., Fox, K. C. R., Spreng, R. N. en Andrews-Hanna, J. R. (2016). *Mind-wandering as spontaneous thought: a dynamic framework*. Nature Reviews Neuroscience, 17, 718-731. [Artikel](https://www.upaya.org/wp-content/uploads/2020/04/Christoff-et-al.-NRN-2016.pdf).
+- Raichle, M. E., MacLeod, A. M., Snyder, A. Z., Powers, W. J., Gusnard, D. A. en Shulman, G. L. (2001). *A default mode of brain function*. PNAS, 98(2), 676-682. [Artikel](https://www.pnas.org/doi/10.1073/pnas.98.2.676).
+- Hamilton, J. P., Farmer, M., Fogelman, P. en Gotlib, I. H. (2015). *Depressive Rumination, the Default-Mode Network, and the Dark Matter of Clinical Neuroscience*. Biological Psychiatry, 78(4), 224-230. [Samenvatting](https://pubmed.ncbi.nlm.nih.gov/25861700/).
+- Brewer, J. A., Worhunsky, P. D., Gray, J. R., Tang, Y. Y., Weber, J. en Kober, H. (2011). *Meditation experience is associated with differences in default mode network activity and connectivity*. PNAS, 108(50), 20254-20259. [Artikel](https://www.pnas.org/doi/10.1073/pnas.1112029108).
+- Killingsworth, M. A. en Gilbert, D. T. (2010). *A Wandering Mind Is an Unhappy Mind*. Science, 330, 932. [Artikel en supplement](https://greatergood.berkeley.edu/images/uploads/A_Wandering_Mind_Is_an_Unhappy_Mind.pdf).
+- Sio, U. N. en Ormerod, T. C. (2009). *Does Incubation Enhance Problem Solving? A Meta-Analytic Review*. Psychological Bulletin, 135, 94-120. [Artikel](https://gwern.net/doc/psychology/writing/2009-sio.pdf).

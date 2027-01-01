@@ -1,148 +1,128 @@
 ---
-title: "Schaken en slaap: waarom de nacht ook jouw partij speelt"
+title: "Schaken en slaap: waarom ook de nacht een rol speelt"
 excerpt: >-
-  Een grootmeester die slecht slaapt speelt vanaf het tweede uur ongeveer 10% slechter. Wat onderzoek naar
-  de neurowetenschap van slaap zegt over geheugenconsolidatie, cognitief herstel en schaakprestaties.
-seoTitle: "Schaken en slaap: hoe cognitief herstel je vooruitgang stimuleert"
+  Waakzaamheid, leren en herstel: wat slaaponderzoek helpt begrijpen, met een onderzoek bij schakers en de grenzen van
+  beloften over prestaties.
+seoTitle: "Slaap en schaken: waakzaamheid, leren en herstel"
 seoDescription: >-
-  REM-slaap, geheugenconsolidatie, slaapdeprivatie en schaakprestaties: wat de neurowetenschap zegt over
-  de nacht als onzichtbare training.
+  Slaap en voorbereiding op schaken: onderzoek naar waakzaamheid, beslissen en leren, houvast voor rust en de grenzen
+  van beloofde vooruitgang.
 frSlug: echecs-et-sommeil
 draft: false
 faq:
-  - question: "Hoeveel uur slaap heb je nodig om te presteren bij schaken?"
+  - question: "Hoeveel slaap moet je voor een toernooi inplannen?"
     answer: >-
-      Gegevens over cognitieve prestatie wijzen op 7 tot 9 uur voor een volwassene (Walker, 2017; NSF Sleep
-      Foundation). Onder 6 uur verslechteren de uitvoerende functies (berekening, onderdrukking van
-      foutieve antwoorden, planning) meetbaar. Voor een serieus toernooi telt de regelmaat van de slaap
-      (dezelfde bedtijd en opstaantijd) zwaarder dan de ruwe duur.
-  - question: "Verbetert een dutje echt de prestatie bij schaken?"
+      De CDC noemen minstens zeven uur voor volwassenen van 18 tot 60 jaar; de behoefte verschilt onder meer per
+      leeftijd. Dit algemene gezondheidsadvies garandeert geen schaakprestatie.
+  - question: "Kies je een dutje van twintig of van negentig minuten?"
     answer: >-
-      Ja, voor het herkenningsgeheugen van stellingen en aanhoudende waakzaamheid. Het dutje van 20-30
-      minuten (de 'power nap') verbetert de aandacht en vermindert slaperigheid zonder slaapinertie te
-      creëren. Het dutje van 90 minuten maakt een volledige REM-cyclus mogelijk, nuttiger voor de
-      consolidatie van complexe procedures (varianten). Vermijd dutjes na 15u om de nachtslaap niet te
-      verstoren.
-  - question: "Is voorbereiding op schaken voor het slapengaan effectief?"
+      Die duren horen bij verschillende gewoonten, niet bij twee versies van dezelfde regel. Op basis van de besproken
+      bronnen kun je geen beter geheugen voor stellingen beloven en geen ideale duur voor elke speler aanwijzen.
+  - question: "Staat een partij van vijf uur gelijk aan twintig uur zonder slaap?"
     answer: >-
-      Ja: het is een van de best gedocumenteerde toepassingen van geheugenconsolidatie. Eindspelen of
-      tactische thema's bestuderen in de 30-60 minuten voor het slapengaan stelt het brein bloot aan het
-      materiaal dat tijdens de daaropvolgende diepe slaap zal worden geconsolideerd. Vermijd echter blitz
-      laat op de avond: angst voor resultaten en het felle scherm verstoren het inslapen.
-  - question: "Wat gebeurt er cognitief na een lange avondpartij?"
-    answer: >-
-      Een avondpartij van 5 uur veroorzaakt een niveau van cognitieve vermoeidheid dat overeenkomt met 20
-      uur wakker zijn voor rekenfuncties (schatting gebaseerd op gegevens van Harrison & Horne). Het brein
-      verbruikt in toernooien ongeveer 20% extra calorieën (fMRI-studies). Herstel vereist een volledige
-      goede nacht: een pauze van 2 uur is niet genoeg.
-  - question: "Hebben grootmeesters bijzondere slaaproutines?"
-    answer: >-
-      Verschillende getuigenissen komen overeen: de meeste spelers van hoog niveau beschermen hun slaap in
-      toernooien even nauwgezet als hun openingsvoorbereiding. Magnus Carlsen vermijdt zoveel mogelijk
-      avondpartijen. Anand gebruikt oordopjes en een slaapmasker op reis. Sommige spelers melden het
-      gebruik van melatonine om tijdsverschillen tijdens internationale toernooien te beheersen.
+      Nee, het aangehaalde onderzoek stelt die gelijkstelling niet vast. Hoelang je wakker bent, hoe moe je je voelt en
+      hoe moeilijk de partij is, zijn verschillende variabelen.
 heroImageAlt: Een lege werkplaats bij nacht met gereedschap en stapels papier.
 ---
 
-Stel je voor dat je een onzichtbare coach hebt die je openingsrepertoire consolideert terwijl je slaapt, die de tactische patronen die je vandaag hebt bestudeerd verbindt met die je al jaren kent, en die interferenties wist tussen de varianten die je net hebt geleerd en de oude. Deze coach bestaat. Het is je slaap.
+Je partij eindigt laat. Je zou kunnen gaan slapen, maar een stelling blijft door je hoofd spoken. Je opent de analyse, daarna nog een partij. De volgende dag kost het je moeite om varianten vast te houden.
 
-De neurowetenschap van slaap heeft sinds de jaren 2000 spectaculaire vooruitgang geboekt, en de conclusies zijn bijzonder relevant voor schaakspelers: weinig cognitieve activiteiten doen tegelijk zo'n beroep op geheugensystemen: declaratief geheugen voor varianten, procedureel geheugen voor herkenningspatronen, ruimtelijk geheugen voor de geometrie van het bord.
+Slaap hoort bij de voorbereiding op een toernooi. Om er juist over te praten moet je wel vermijden elk laboratoriumresultaat om te rekenen in Elo-punten of in een percentage gevonden combinaties.
 
-## De architectuur van slaap: wat je brein echt doet 's nachts
+## Kernpunten
 
-Een nacht slaap is geen uniform blok. Ze is georganiseerd in **cycli van ongeveer 90 minuten**, elk met meerdere stadia:
+- Slaaptekort kan de waakzaamheid en bepaalde beslissingen verstoren; de aangehaalde onderzoeken meten geen universeel percentage verloren rekenkracht bij schaken.
+- Harrison en Horne (2000) publiceren een overzicht over beslissen, geen experiment dat een daling van 20-25 % bij schaken aantoont.
+- Dinges en collega's (1997) onderzoeken een week met slechts 4-5 uur slaap per nacht, niet zomaar een verlies van 1-2 uur in alle situaties.
+- Een kort en een lang dutje zijn verschillende interventies; een optimale duur voor schaken is hier niet aangetoond.
 
-**Lichte non-REM-slaap (N1-N2)**: overgang waken-slapen en eerste verwerkingsstadium. Recente herinneringen worden "gereactiveerd": het brein speelt de ervaringen van de dag op hoge snelheid opnieuw af.
+## Waakzaamheid en beslissen: wat de onderzoeken bekijken
 
-**Diepe non-REM-slaap (N3: deltagolven)**: consolidatie van declaratieve herinneringen (feiten, varianten, theorie). Hier verankeren bestudeerde openingen zich in het langetermijngeheugen. Dit stadium overheerst vroeg in de nacht.
+Yvonne Harrison en James Horne (2000) geven een overzicht van de effecten van slaaptekort op beslissen. Ze bespreken onder meer de eisen van complexe taken en de beperkingen van de gebruikte tests. Hun artikel gaat niet over een daling van 20-25 % in het rekenwerk van schakers.
 
-**REM-slaap (Rapid Eye Movement)**: consolidatie van procedurele herinneringen en verbindingen tussen patronen. Dit is het stadium van integratie: het brein verbindt wat het net geleerd heeft met wat het al weet. REM overheerst laat in de nacht (laatste 2 uur), wat verklaart waarom het wekken met een wekker kortsluiting veroorzaakt in een bijzonder waardevolle fase.
+Voor je eigen spel telt dat onderscheid: moeite om je aandacht erbij te houden meet je niet op dezelfde manier als moeite om een eindspel te begrijpen. Je kunt er geen enkele vermoeidheidsfactor op toepassen.
 
-Voor een schaakspeler zijn de implicaties concreet: **de eerste 6 uur slaap consolideren de theorie** (varianten, karakteristieke plannen van een pionnenstructuur); **de laatste 2 uur REM-slaap integreren patroonherkenning**: precies wat een intuïtieve speler onderscheidt van een puur berekenende speler.
+## Herhaald slaaptekort: wees precies over het protocol
 
-![Architectuur van een nacht slaap in cycli van 90 minuten: N3-slaap (deltagolven, groene achtergrond) domineert vroeg in de nacht om varianten te consolideren, terwijl REM (amberkleurige achtergrond) domineert laat in de nacht om patronen te integreren. Het onderbreken van het wakker worden ontneemt de meest waardevolle REM-fasen.](/images/echecs-sommeil-01-architecture-nuit.svg)
+Dinges en collega's (1997) onderzoeken een week waarin de slaap tot 4-5 uur per nacht beperkt is. Ze zien de waakzaamheid afnemen en de slaperigheid toenemen. Dit protocol is veel preciezer dan "meerdere dagen achter elkaar een of twee uur verliezen".
 
-## Wat slaapdeprivatie doet met berekening
+Je kunt er ook geen foutencurve per toernooironde mee tekenen. Een grafiek met een plotselinge stijging in de vierde ronde zou een extrapolatie voorstellen als een waargenomen gegeven.
 
-[John Harrison](https://www.birmingham.ac.uk) en Jim Horne (Loughborough Sleep Research Centre) voerden in 2000 een fundamentele studie uit (*Neuropsychologia*) naar de effecten van slaapdeprivatie op uitvoerende functies. Hun resultaten zijn direct relevant voor schaakspelers:
+## Maak echt plaats om te slapen
 
-- **Cognitieve flexibiliteit** (vermogen om van het ene plan naar het andere over te schakelen): significant verslechterd na een nacht zonder slaap
-- **Onderdrukking** (vermogen om een duidelijk verkeerd antwoord af te wijzen ten gunste van een beter): een van de eerste functies die worden aangetast
-- **Werkgeheugen** (een variant in het hoofd houden tijdens berekening): verminderd na 24 uur wakker zijn
+De CDC raden volwassenen van 18 tot 60 jaar minstens zeven uur slaap aan en geven andere richtwaarden voor andere leeftijden. Kwaliteit en regelmaat tellen ook. Het zijn algemene gezondheidsadviezen, geen protocol dat een overwinning moet garanderen.
 
-Dit laatste punt is bijzonder belangrijk. Het werkgeheugen is [de bottleneck van de berekening bij schaken](/nl/blog/werkgeheugen-en-schaken/): het is het geheugen dat het mogelijk maakt de eindstelling van een variant in gedachten te houden terwijl de takken worden verkend. Een verslechterd werkgeheugen betekent kortere varianten, verkeerd geëvalueerde stellingen, blunders op dreigingen die berekend maar niet vastgehouden zijn.
+Bekijk voor een toernooi de tijden: reis, maaltijd, het vermoedelijke einde van de laatste ronde en het opstaan de volgende dag. Verkort een late analyse de tijd die je hebt om te slapen, noteer dan de stelling en pak haar later weer op. Je hoeft niet de hele partij te begrijpen voordat je het scherm uitzet.
 
-![Effect van slaapdeprivatie op de drie belangrijkste uitvoerende functies bij schaken: onderdrukking van verkeerde antwoorden verslechtert het eerst, gevolgd door cognitieve flexibiliteit, dan werkgeheugen. Bij 24 uur wakker zijn, cognitief equivalent aan een alcoholpromillage van 0,10% (Harrison en Horne, 2000; Walker, 2017).](/images/echecs-sommeil-02-privation-fonctions.svg)
+## Een dutje is geen inwisselbare kleine nacht
 
-[Matthew Walker](https://www.humansleepscience.com), in *Why We Sleep* (2017), vat decennia van onderzoek samen: na 17-19 uur wakker zijn is de cognitieve prestatie gelijk aan een alcoholpromillage van 0,05%. Na 24 uur komt het overeen met 0,10%: boven de wettelijke rijlimiet in de meeste landen. Een belangrijke partij spelen na een doorwaakte nacht is spelen in staat van lichte dronkenschap.
+Een wakkere pauze, een kort dutje en een langere slaapperiode zijn niet hetzelfde. Het effect hangt ook af van het moment, de voorafgaande slaap en de onderzochte taak. Dit artikel legt dus geen regel van twintig of negentig minuten op voor alle spelers.
 
-### Het geval van toernooien van 5 dagen
+Het belooft ook geen verbetering van 34 % van het geheugen voor stellingen na een dutje: wat hier besproken wordt, ondersteunt dat cijfer niet voor schaken. Plan tijd om wakker te worden en naar de ronde te gaan; probeer geen ongewone indeling uit op de dag van een belangrijke wedstrijd.
 
-Klassieke open toernooien (5 tot 9 ronden verspreid over evenveel dagen, vaak met avondpartijen) creëren een bijzonder verraderlijke situatie van **cumulatieve slaapschuld**.
+## Leren: vermijd kortsluitingen over slaapstadia
 
-Het onderzoek van [David Dinges](https://www.med.upenn.edu/sleeplab/) (University of Pennsylvania) naar chronische slaaprestrictie toont aan dat een verlies van slechts 1-2 uur per nacht over meerdere dagen een cognitieve verslechtering veroorzaakt die net zo ernstig is als totale deprivatie van een nacht, maar de proefpersonen onderschatten systematisch hun eigen verslechtering. Ze denken minder moe te zijn dan ze werkelijk zijn.
+Je kunt niet elke variant aan de diepe slaap toeschrijven en elk tactisch motief aan de remslaap, alsof het twee losse vakjes zijn. Algemeen onderzoek naar slaap en geheugen toont niet aan dat je een penning de volgende dag gegarandeerd sneller herkent als je die 's avonds bestudeert.
 
-In een toernooi vertaalt zich dat in een speler die zich "een beetje moe" voelt in ronde 7, maar wiens rekenfouten verdubbeld zijn ten opzichte van de rondes 1-3. Subjectieve vermoeidheid is een slechte rechter van cognitieve vermoeidheid.
+Houd je training eenvoudig: noteer wat je hebt bestudeerd en pak de stellingen na een tussentijd weer op. Kijk naar de antwoorden die je werkelijk vindt, in plaats van een verstreken nacht als bewijs van leren te zien.
 
-![Cumulatieve slaapschuld over 9 toernooironden: de werkelijke rekenfouten (amberkleurige curve) lopen op vanaf ronde 4, terwijl de subjectief gevoelde vermoeidheid (grijze curve, stippellijn) langzaam toeneemt, de speler onderschat systematisch zijn eigen verslechtering (Dinges et al., 1997).](/images/echecs-sommeil-04-dette-cumulative.svg)
+## Tussen twee rondes
 
-## REM-slaap en herkenning van schaakpatronen
+Een korte rust kan je goeddoen, maar vervangt niet vanzelf een ingekorte nacht. Probeer te bepalen wat je nodig hebt: stilte, eten, beweging, een gesprek of rust. Maak van elke vrije tussentijd geen verplichte analyse.
 
-De studie van [Robert Stickgold](https://stickgoldlab.hms.harvard.edu) (Harvard) en Matthew Walker over procedureel geheugen onthulde een contra-intuïtief fenomeen: deelnemers die sliepen tussen twee trainingssessies op een sequentieherkenningstaak verbeterden hun prestaties met 20% bij de volgende sessie, zelfs als ze tussendoor niet hadden geoefend. Slaap alleen produceerde een verbetering.
+Komen slaapproblemen terug of verstoren ze je dagen, praat er dan over met een zorgprofessional. Een toernooikalender verklaart niet noodzakelijk het hele probleem.
 
-Het mechanisme: tijdens REM speelt het brein **de sequenties versneld opnieuw af**, consolideert de meest efficiënte representaties en snoeit parasitaire verbindingen. Voor een schaakspeler is dit precies wat de herkenning van tactische patronen nodig heeft: zuivere structuren, zonder interferentie van secundaire varianten.
+Het artikel over [pauzes](/nl/blog/voordelen-van-pauzes-bij-schaken/) gaat over de indeling van sessies terwijl je wakker bent; dit artikel gaat over de plaats van slaap en de grenzen van wat je op schaken kunt toepassen.
 
-Een concreet voorbeeld: als je 's middags 20 tactische stellingen bestudeert met het thema "pen", en dan normaal slaapt, zul je de volgende dag pennen sneller herkennen in nieuwe stellingen, zelfs zonder de oefeningen te hebben herhaald. Dit is REM-consolidatie in actie.
+## Eén onderzoek gaat rechtstreeks over schakers
 
-[Sara Mednick](https://www.saramednick.com) (UC Riverside) kwantificeerde dit effect in een studie uit 2003 gepubliceerd in *Nature Neuroscience*: een groep met een dutje van 90 minuten (inclusief een REM-fase) na een leersessie van visuele taken verbeterde zijn prestaties met 34% ten opzichte van de groep zonder dutje, en overtrof zelfs de groep die van een volledige nacht had geprofiteerd.
+Moen, Olsen en Hrozanova (2020) volgden **14 Noorse spelers gedurende 120 dagen** met een apparaat dat slaap meet. Ze vergeleken de profielen van spelers wier FIDE-rating steeg met die van spelers wier rating daalde. Tussen de groepen zijn verschillen in slaap waargenomen, maar de auteurs wijzen op de kleine steekproef en op meerdere slaapvariabelen zonder significant verschil.
 
-![Vergelijking van de drie condities van Mednick et al. (2003): de groep zonder dutje gaat 10% achteruit, de groep met een dutje van 90 minuten gaat 34% vooruit, gelijk aan de groep met een volledige nacht. Een dutje met een REM-fase volstaat om het leren te consolideren.](/images/echecs-sommeil-03-sieste-retention.svg)
+Ongeveer 40 % van de mogelijke gegevens ging verloren, vooral door verbindingsproblemen met het apparaat. Trainingsbelasting en dagelijkse stress werden niet gecontroleerd, dutjes evenmin. Dit observationele onderzoek toont dus niet aan dat meer van een bepaald slaapstadium punten zou opleveren. Het laat vooral zien dat het de moeite loont slaap in de echte omstandigheden van het spel te onderzoeken, met vollediger metingen en meer deelnemers.
 
-## Slaap en schaakintuïtie
+De rating zelf vat partijen tegen verschillende tegenstanders samen. Een verandering in Elo meet niet rechtstreeks het geheugen of de nauwkeurigheid van elke beslissing. De keuze van de prestatiemaat hoort bij de interpretatie.
 
-Het begrip schaakintuïtie: het "gevoel" van de grootmeester die een "natuurlijke" zet speelt zonder expliciete berekening, wordt vaak als mysterieus gepresenteerd. Dat is het niet: het is ultrasnelle patroonherkenning, verankerd in tienduizenden uren praktijk.
+## Houd waakzaamheid, rekenen en leren uit elkaar
 
-Wat minder bekend is, is dat slaap een centrale speler is in de opbouw van deze intuïtie. [Ullrich Wagner](https://www.uni-marburg.de) en collega's (2004, *Nature*) toonden aan dat slaap de ontdekking van **verborgen regels** in herkenningstaken vergemakkelijkt: regelmatigheden die de deelnemers niet expliciet hadden geïdentificeerd maar die het brein tijdens de slaap had geïntegreerd.
+Waakzaamheid gaat onder meer over aandacht vasthouden in de tijd. Rekenen vraagt dat je varianten opbouwt en bijwerkt. Leren veronderstelt dat je informatie bewaart en opnieuw gebruikt. Deze dimensies beïnvloeden elkaar, maar een onderzoek naar de ene levert niet vanzelf cijfers voor de andere.
 
-Toegepast op schaken: spelers die voldoende slapen na lange en complexe partijen ontwikkelen een fijnere positionele intuïtie dan degenen die partijen aan elkaar rijgen zonder herstel. De bewuste analyse na de partij is nodig, maar slaap doet een deel van het synthesewerk voor jou.
+Fictief voorbeeld: je kent de techniek om met een toren mat te zetten, maar mist na een lange dag een schaak van opzij. De kennis kan er zijn terwijl de toepassing mislukt. Andere situatie: je voelt je fris, maar hebt de oppositie nooit geleerd. Rust vervangt geen technische studie. Dit onderscheid voorkomt dat slaap een universele verklaring wordt voor winst en verlies.
 
-## Het slaapprotocol voor toernooien
+Wil je controleren of je iets hebt geleerd, pak dan een stelling zonder de oplossing weer op en daarna een verwante stelling. Wil je op je waakzaamheid letten, noteer dan liever de momenten waarop je vergeet de directe dreiging te controleren. Deze persoonlijke observaties sturen je werk; ze zijn geen klinische slaaptests.
 
-Hier is een praktisch protocol, gebaseerd op beschikbare gegevens, om het cognitief herstel in toernooien te optimaliseren:
+## Bouw je planning op vanaf het tijdstip waarop je opstaat
 
-### Voor het toernooi (D-7 tot D-1)
-- **Regulariseer de tijden**: sta elke dag op dezelfde tijd op en ga op dezelfde tijd slapen. De regelmaat van het circadiane ritme is belangrijker dan de ruwe slaapduur.
-- **Vermijd late blitzpartijen** in de week voor het toernooi: ze verstoren het inslapen door cognitieve opwinding en schermlicht.
-- **Bestudeer het repertoire vroeg op de avond** (voor 22u) om de non-REM-slaap tijd te geven om te consolideren.
+Hier volgt een voorbeeld van een mogelijke voorbereiding. Moet je vroeg weg, reken dan niet alleen uit hoe laat je naar bed wilt. Tel ook de maaltijd, de reis, het klaarleggen van je spullen en een overgang na de ronde mee. De tijd in bed is niet precies de tijd die je slaapt.
 
-### Tijdens het toernooi
-- **Dutjesstrategie**: als de rondes het toelaten, verbetert een dutje van 20-30 minuten na de lunch de waakzaamheid voor een middagpartij. Niet langer dan 30 minuten om slaapinertie te vermijden (gevoel van verwarring bij het wakker worden).
-- **Kamerhygiëne**: totale duisternis, koele temperatuur (18-19°C is optimaal voor diepe slaap), oordopjes indien nodig. De investering in slaap compenseert ruimschoots elk extra voorbereidingswerk ten koste van rust.
-- **Omgaan met na de partij**: na een lange of emotioneel beladen partij is het moeilijk om onmiddellijk in slaap te vallen. Plan een decompressieroutine: korte wandeling, licht lezen, de belangrijkste ideeën van de partij noteren om het werkgeheugen "leeg te maken" voor het slapengaan.
+Je kunt een analyse bewaren zonder haar dezelfde nacht af te maken: noteer het nummer van de kritieke zet, je bedoeling en een vraag om te controleren. De inhoud van de partij gaat niet verloren als je het diepere onderzoek uitstelt. Je voorkomt alleen dat de analyse steeds ten koste gaat van je slaapkans.
 
-### De regel van de 8 uur onderweg
-Voor toernooien in het buitenland met tijdsverschil: pas de bedtijd geleidelijk aan met 1 uur per dag in de 3 dagen voor vertrek. Melatonine (0,5 mg, in te nemen 30 minuten voor de gewenste bedtijd, onder medisch advies) kan de resynchronisatie van het circadiane ritme vergemakkelijken.
+De richtwaarden van de CDC verschillen per leeftijd: voor jongeren van 13 tot 17 jaar is dat 8 tot 10 uur, voor volwassenen van 18 tot 60 jaar minstens zeven uur. Het zijn algemene aanbevelingen; ze bepalen niet hoeveel slaap je nodig hebt om een bepaald tempo te spelen.
 
-## Wat de pro's doen dat amateurs niet weten
+## Na een slechte nacht: pas je aan zonder een ramp te voorspellen
 
-Spelers van hoog niveau behandelen slaap als een volwaardig onderdeel van de training: niet als een luxe of tijdverspilling.
+Een ingekorte nacht vertelt je de uitslag van de ronde niet. Maak van "ik ben moe" geen zekerheid dat je verliest. Je kunt de praktische beperkingen opnieuw bekijken, een eenvoudige controlemethode aanhouden en je bedenktijd op de stelling afstemmen.
 
-**Magnus Carlsen** heeft in verschillende interviews zijn absolute prioriteit voor slaap in toernooien beschreven. Hij arriveert systematisch meerdere dagen voor de start om te wennen aan de tijdzone en weigert sociale verplichtingen die zijn rust aantasten.
+Even misleidend is de belofte dat een mentale techniek of een dutje het slaaptekort helemaal uitwist. Plan ruimte na het wakker worden en vermijd ongewone experimenten op een wedstrijddag. Ernstige slaperigheid kan ook onderweg een probleem zijn; de organisatie van je reis telt mee als je beslist of je een drukke dag voortzet.
 
-**Viswanathan Anand**, bekend om zijn lange loopbaan op het hoogste niveau (wereldkampioen van 2007 tot 2013), beschreef in zijn autobiografie *Mind Master* (2019) hoe het beheer van slaap en herstel in de loop der jaren steeds centraler is geworden in zijn voorbereiding.
+Komen de moeilijkheden terug, dan raden de CDC aan er met een zorgprofessional over te praten. Een slaapdagboek kan dat gesprek voorbereiden: tijden, wakker worden, dutjes, vermoeidheid overdag. Het is niet de bedoeling dat je op basis van een schaakartikel zelf een stoornis behandelt.
 
-**Garry Kasparov** beschrijft in *How Life Imitates Chess* toernooivermoeidheid als "de onzichtbare vijand": het verslechtert prestaties op een verraderlijke manier, ver voordat de speler zich ervan bewust is.
+## Bekijk een week in plaats van één partij
 
-Deze getuigenissen komen overeen met de wetenschappelijke gegevens: op het niveau waar de technische voorbereiding maximaal is, wordt slaapmanagement een belangrijk competitief onderscheid.
+Wil je je spel beter organiseren, kijk dan naar meerdere dagen: wanneer je sessies vallen, hoe laat ze eindigen, wat je de volgende dag moet doen en hoe moe je je voelt. Houd overwinningen én nederlagen in je overzicht. Kies je alleen de nachten voor een blunder, dan krijg je een gekleurd beeld van het verband.
+
+Het praktische doel is slaap een realistische plaats in je training te geven. Je hoeft geen Elo-handicap per verloren uur te berekenen en niet elke nacht te bewaken als een extra prestatie. Een samenhangende voorbereiding verbindt studie, gelegenheid om te herstellen en aandacht voor het dagelijks leven.
+
+### De beperkingen van een ochtendronde in kaart brengen
+
+Noteer in je agenda hoe laat je werkelijk van huis moet. Reken dan vanaf het vertrek terug naar het wakker worden, met de reis, het ontbijt en het materiaal dat je moet klaarleggen. Veel denkbeeldige planningen beginnen bij het tijdstip van de eerste ronde en vergeten wat er allemaal klaar moet zijn als de arbiter de klokken start. Je wint wat ruimte door de route en je tas de avond ervoor klaar te leggen. Of deze indeling werkt, beoordeel je met een praktische vraag: kon je op tijd komen en rustig gaan zitten? Uit één sportief resultaat kun je niet afleiden wat slaap aan die dag heeft bijgedragen.
+
+### Je eigen toernooidag terugkijken
 
 Wil je je eigen toernooidag terugkijken, noteer dan samen met je bedtijd ook de begintijd van de ronde, reistijd en speelduur. Een slaperige middag na een vroege trein vertelt iets anders dan een korte nacht voorafgaand aan een online partij vanuit huis. Leg bij het naspelen één stelling klaar waarin je je vermoeid voelde. Had je daar nog voldoende bedenktijd? Was er een eenvoudige verdediging die je zelfs nu moeilijk ziet? Zulke controlevragen houden de verklaring eerlijk. Een schaakformulier en een slaapdagboek kunnen je helpen de volgende reis slimmer te plannen. Ze kunnen geen precieze oorzaak aan een losse blunder toekennen.
 
 ## Bronnen
 
-- Harrison, Y., & Horne, J. A. (2000). The impact of sleep deprivation on decision making: A review. *Journal of Experimental Psychology: Applied*, 6(3), 236-249.
-- Mednick, S., Nakayama, K., & Stickgold, R. (2003). Sleep-dependent learning: A nap is as good as a night. *Nature Neuroscience*, 6(7), 697-698.
-- Stickgold, R., & Walker, M. P. (2013). Sleep-dependent memory triage: Evolving generalization through selective processing. *Nature Neuroscience*, 16(2), 139-145.
-- Wagner, U., Gais, S., Haider, H., Verleger, R., & Born, J. (2004). Sleep inspires insight. *Nature*, 427(6972), 352-355.
-- Walker, M. (2017). *Why We Sleep: Unlocking the Power of Sleep and Dreams*. Scribner.
-- Dinges, D. F., Pack, F., Williams, K., Gillen, K. A., Powell, J. W., Ott, G. E., ... Pack, A. I. (1997). Cumulative sleepiness, mood disturbance, and psychomotor vigilance performance decrements during a week of sleep restricted to 4-5 hours per night. *Sleep*, 20(4), 267-277.
-- Anand, V., & Gautham, S. (2019). *Mind Master: Winning Lessons from a Champion's Life*. Hachette India.
+- Moen, F., Olsen, M. en Hrozanova, M. (2020). *Associations Between Sleep Patterns and Performance Development Among Norwegian Chess Players*. Frontiers in Psychology, 11, 1855. [Volledige tekst](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01855/full).
+- Harrison, Y. en Horne, J. A. (2000). *The Impact of Sleep Deprivation on Decision Making: A Review*. Journal of Experimental Psychology: Applied, 6, 236-249. [Overzicht](https://gwern.net/doc/zeo/2000-harrison.pdf).
+- Dinges, D. F., et al. (1997). *Cumulative Sleepiness, Mood Disturbance, and Psychomotor Vigilance Performance Decrements During a Week of Sleep Restricted to 4-5 Hours per Night*. Sleep, 20, 267-277. [Artikel](https://fatiguemanagersnetwork.org/wp-content/uploads/Dinges-et-al.1997_Cumulative-Sleepiness-Mood-Disturbance-and-Psychomotor-Vigilance-Performance-Decrements-Due-to-Sleep-Restriction.pdf).
+- Centers for Disease Control and Prevention (2024). *About Sleep*. CDC. [Richtwaarden per leeftijd](https://www.cdc.gov/sleep/about/index.html).
