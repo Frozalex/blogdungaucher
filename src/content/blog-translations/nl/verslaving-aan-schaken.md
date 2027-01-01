@@ -1,153 +1,176 @@
 ---
-title: "Verslaving aan schaken: wanneer het spel een drug wordt"
+title: "Verslaving aan schaken: als het spel te veel plaats inneemt"
 excerpt: >-
-  Het is 3 uur 's nachts. Je hebt beloofd dat dit de laatste partij was, maar je begint er nog een. Kun
-  je echt verslaafd raken aan schaken? Ontleding van een stille afhankelijkheid.
-seoTitle: "Verslaving aan schaken: begrijpen en overwinnen"
+  Doorspelen ondanks vermoeidheid, slaap opofferen, de controle verliezen: hoe je passie van problematisch schaken
+  onderscheidt, zonder automatische diagnose of kortsluitingen over dopamine.
+seoTitle: "Verslaving aan schaken: problematisch spelen herkennen"
 seoDescription: >-
-  Verslaving aan schaken: 47 partijen in één nacht, obsessieve rating, dopaminecirkel. Creëert schaken
-  echt een verslaving? Signalen en oplossingen.
+  Online schaken: onderscheid passie, controleverlies en klinische stoornis. Over gaming disorder, de grenzen van
+  dopamineverklaringen en hulp vragen.
 frSlug: les-echecs-et-l-addiction
 draft: false
+faq:
+  - question: "Kun je verslaafd zijn aan schaken?"
+    answer: >-
+      Schaken kan gepaard gaan met controleverlies en belangrijke gevolgen. Dat leid je niet af uit een rating of een
+      aantal partijen. De gaming disorder in de ICD-11 gaat over digitale games of videogames; of die op iemand van
+      toepassing is, vraagt om een klinische beoordeling, geen automatisch etiket.
+  - question: "Hoeveel uur spelen wijst op een verslaving?"
+    answer: >-
+      Geen enkele universele urengrens volstaat voor een diagnose. Je moet kijken naar de controle over het spelen, de
+      prioriteit ervan en de gevolgen. Reflectievragen kunnen helpen om een consult voor te bereiden, maar "drie keer ja"
+      op een lijstje in een blog is geen gevalideerde test.
+  - question: "Veroorzaakt blitz dopaminepieken die met een drug te vergelijken zijn?"
+    answer: >-
+      De besproken bronnen tonen die vergelijking niet aan. Met onderzoek naar beloningssignalen kun je de dopamine van
+      een speler na elke overwinning niet meten, en je verklaart er op zichzelf niet mee waarom stoppen moeilijk is.
+  - question: "Moet je twaalf maanden wachten voordat je hulp zoekt?"
+    answer: >-
+      Nee. De gebruikelijke duur in de definitie van de WHO vraagt niet dat je wacht met hulp zoeken. Lijden, herhaald
+      controleverlies of gevolgen voor slaap, studie, werk of relaties zijn reden genoeg om er met een zorgprofessional
+      over te praten.
+  - question: "Is langzamer spelen of minder partijen genoeg om ervan af te komen?"
+    answer: >-
+      Het zijn mogelijke persoonlijke aanpassingen, geen gevalideerde behandelingen van schaakverslaving. Een langzaam
+      tempo kan het spelen ook verlengen. Houden de grenzen geen stand of zijn de gevolgen groot, dan is begeleiding door
+      een professional beter dan een universele regel.
 heroImageAlt: Een zeegroene band vormt lussen rond een stoel en een zandloper.
 ---
 
-Het is 3 uur 's nachts. Het blauwige scherm brandt in je oogleden; de teller van **vandaag** toont **47 gespeelde partijen**. Je rating is net onder de drempel gezakt die je jezelf had gezworen nooit meer los te laten. Je zegt tegen jezelf: *"Nog eentje maar, die alles weer rechtzet."* Want er is geen sprake van eindigen op een nederlaag.
+Het is 3 uur 's nachts. De teller staat op **47 gespeelde partijen**. Je rating is net onder de grens gezakt die je wilde vasthouden. Je zegt tegen jezelf: *"Nog eentje maar, die alles weer rechtzet."* Eindigen met een nederlaag lijkt opeens onmogelijk.
 
-Komt deze scène je bekend voor? Deze film wordt elke nacht door duizenden **spelers** opnieuw afgespeeld op [Chess.com](https://www.chess.com), [Lichess](https://lichess.org) en andere **internet**servers gewijd aan het **schaakspel**.
+Deze scène is een **fictief voorbeeld**, geen statistiek over de spelers van [Chess.com](https://www.chess.com) of [Lichess](https://lichess.org). Ze stelt een concrete vraag: wat doe je als een zelfgekozen activiteit ten koste begint te gaan van slaap, relaties of werk?
 
-Schaken, dat "nobele spel der koningen", befaamd om zijn discipline en de koelbloedigheid van de berekening... **Misschien** kan **te veel** **tijd** op de 64 vakjes toch omslaan in een echte dwangmatigheid? Niet in de zin dat een gezellige partij op zondag tussen vrienden je leven verwoest, maar in de zin dat competitief online spelen een kringloop kan installeren die je brein niet altijd onderscheidt van andere extreme bekrachtigers. We zullen de feiten zonder moraalpreek presenteren, met wat de wetenschap erover zegt.
+Schaken kan een veeleisende passie zijn, een sociaal leven en een blijvend plezier. Veel spelen bewijst nog geen verslaving. Omgekeerd maakt de reputatie van intellectueel spel een aanhoudend controleverlies niet onschuldig. Om er zinvol over te praten moet je **betrokkenheid, problematisch spelen en een klinische diagnose** uit elkaar houden, zonder van elke zin in revanche een ziekte te maken.
 
-## De gebroken mythe: nee, verslaving is niet "voorbehouden" aan drugs
+## Afhankelijkheid bestaat niet alleen bij middelen
 
-Lange tijd dacht men dat verslaving vooral de fles of het poeder was. Een **spel** op een scherm? Een intellectuele bezigheid? Dat "telt" niet. **Misschien** uit snobisme, waarschijnlijk uit onwetendheid.
+De [Wereldgezondheidsorganisatie](https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder) beschrijft in de ICD-11 een stoornis die verband houdt met digitale games of videogames, de *gaming disorder*. Centraal staan moeite om het spelen te beheersen, een groeiende prioriteit voor deze activiteit en doorgaan ondanks negatieve gevolgen. De impact op het leven moet groot zijn; het beeld is normaal gesproken minstens twaalf maanden aanwezig.
 
-De moderne psychiatrie zegt iets anders: immateriële gedragingen kunnen neurologische en levensdisfuncties produceren die vergelijkbaar zijn met die van klassieke drugs; niet identiek in sociale of gezondheidsernst, maar reëel op het niveau van hersencircuits en controle.
+Dat betekent niet dat je een jaar moet wachten om hulp te vragen. Het betekent ook niet dat elke lange sessie onder deze stoornis valt. Duur, omstandigheden en gevolgen vragen om een klinische beoordeling. De categorie is op zichzelf geen onderzoek naar hoe vaak "schaakverslaving" voorkomt.
 
-De [Wereldgezondheidsorganisatie](https://nl.wikipedia.org/wiki/Wereldgezondheidsorganisatie) (WHO) heeft de gamestoornis (*Gaming Disorder*) officieel opgenomen in de [ICD-11](https://www.who.int/news/item/25-09-2018-who-releases-new-international-classification-of-diseases-(icd-11)) in **2019**, naast stoornissen door middelengebruik. Concreet: het klinische kader erkent dat je de controle kunt verliezen, het spel boven al de rest kunt stellen, en kunt doorgaan ondanks schade, ook zonder naald of glas.
+Nog een onderscheid: de [American Psychiatric Association](https://www.psychiatry.org/patients-families/internet-gaming) beschrijft de *Internet Gaming Disorder* in de DSM-5-TR als een aandoening die meer onderzoek vraagt. De status en de criteria vallen dus niet samen met die van de ICD-11. Met een blogartikel kun je deze diagnose niet stellen en deze categorieën niet automatisch op een schaker toepassen.
 
-De hersenen "moraliseren" **niets** over het beloningscircuit: een reeks pieken veroorzaakt door **partijen** in snelle formats, door ratings, door rematches, kan resoneren met andere intense bekrachtigingskringen. Dit betekent niet dat korte bedenktijden en cocaïne "hetzelfde" zijn, sociaal of juridisch; het betekent dat het leermechanisme kan rijmen in de zin van het beloningscircuit, niet in morele zin.
+Het goede vertrekpunt is eenvoudiger: **kun je nog kiezen wanneer je speelt en wanneer je stopt, en wat kost het spelen je in je leven?** Die vraag geldt ook voor spelers bij wie geen diagnostische grens wordt bereikt.
 
-Online schaken voegt een laag toe: helse tempo's (Bullet, **Blitz**), **live Elo**, badges, permanente gemeenschap. Kortom: neuronale fastfood. Het houten bord op woensdagavond heeft **niets** daarmee te maken.
+## Beloning en gewoonten: wat je kunt uitleggen zonder een brein te verzinnen
 
-## De neurobiologie: waarom je brein je in de val lokt (zonder oordeel)
+### Dopamine is geen teller van overwinningen
 
-### De dopaminecirkel
+De kortsluiting "overwinning → dopaminepiek → verslaving" spreekt aan, maar gaat te ver. Het werk van [Schultz, Dayan en Montague (1997)](https://www.gatsby.ucl.ac.uk/~dayan/papers/sdm97.pdf) legt een verband tussen dopaminesignalen en het leren voorspellen van beloningen, onder meer in experimenten met primaten. Het meet geen dosis dopamine na elk mat in een app. Meer hierover lees je in [dopamine en schaken](/nl/blog/dopamine-en-schaken/).
 
-Overwinning → dopamine → gevoel van vooruitgang → zin om opnieuw te beginnen → **nieuwe** partij → nieuwe piek (of nieuwe frustratie om "uit te wissen"). Je [striatum](https://nl.wikipedia.org/wiki/Striatum), hub van het [beloningscircuit](/nl/blog/dopamine-en-schaken/), wordt geactiveerd wanneer het mat valt, wanneer je tijd wint op de klok, wanneer je precies op het juiste **moment** klikt.
+Bij schaken kunnen plezier in een mooie zet, verrassing en de wens om een rating terug te winnen bijdragen aan de motivatie. Daaruit kunnen we niet afleiden hoe het striatum van een lezer eraan toe is, hoe sterk een "piek" is of dat het effect gelijkstaat aan dat van een middel. **Een algemene verklaring van leren is geen neurologische meting van blitz.**
 
-Het is niet dat je "zwak" bent. Het is dat je brein precies doet wat de evolutie het heeft geleerd: signalen najagen die op succes lijken.
+Het [I-PACE-model van Brand en collega's (2019)](https://pubmed.ncbi.nlm.nih.gov/31247240/) stelt voor om de wisselwerking te onderzoeken tussen persoonlijke kenmerken, emoties, verwachtingen, gevoeligheid voor signalen en gedragscontrole. Dit theoretische kader helpt hypothesen te formuleren; het toont niet aan dat elke melding van een platform schaakverslaving uitlokt.
 
-Onderzoeker [Matthias Brand](https://nl.wikipedia.org/wiki/Matthias_Brand) (Universiteit van Duisburg-Essen) benadrukt: een groot **deel** van de verslaving komt **niet** van het plezier tijdens de **partij**, maar van de anticipatie: het icoontje van de app zien, de melding horen, *cue reactivity*, reactiviteit op signalen. Daar begint vaak de craving.
+![Didactisch schema van een mogelijke opeenvolging van resultaat, zin in revanche en een nieuwe partij; het stelt geen dopaminemetingen voor.](/images/nl/echecs-addiction-01-boucle-dopamine.svg)
 
-![De dopaminecirkel van verslaving aan online schaken: overwinning, dopaminepiek, zin om opnieuw te beginnen, nieuwe partij, nieuwe piek of frustratie om uit te wissen, een zelfversterkende cyclus.](/images/echecs-addiction-01-boucle-dopamine.svg)
+### Onzekerheid kan zin geven in nog een partij
 
-### De variabele beloning: de val is de onzekerheid
+Je kent de uitslag van de volgende partij niet. Na een frustrerende nederlaag kan het vooruitzicht om "het goed te maken" aantrekkelijker worden dan de zin om de stelling te bestuderen. Omdat je meteen een nieuwe tegenstander vindt, blijft er weinig tijd om je af te vragen of je echt verder wilt.
 
-Het mechanisme van het *variable reward schedule*, getheoretiseerd door [Burrhus Frederic Skinner](https://nl.wikipedia.org/wiki/Burrhus_Frederic_Skinner), is het casino: je weet niet of de volgende ontmoeting een verpletterende zege wordt, een belachelijke **nederlaag**, of een strakke wedstrijd tegen een onbekende die hoger dan jouw rating staat.
+Zo kun je de ervaring van een speler lezen. Het bewijst niet dat schaken een casinoprotocol of een experimenteel schema met variabele ratiobekrachtiging nabootst. Een partij vraagt beslissingen, vaardigheden en een tegenstander. Om resultaten over gokken of middelen rechtstreeks op schaken toe te passen zijn passende onderzoeken nodig.
 
-Op [Lichess](https://lichess.org) of Chess.com heb je geen controle over de pairing: de onvoorspelbaarheid houdt je brein in staat van paraatheid. Het NIDA heeft gedocumenteerd hoe dit soort onzekerheid dwangmatig leren versterkt in andere contexten; het principe is overdraagbaar naar het ritme van online **partijen**.
+![Voorbeeld van onzekere uitslagen van een partij en de zin om opnieuw te spelen; deze illustratie stelt geen klinisch mechanisme vast dat eigen is aan schaken.](/images/nl/echecs-addiction-02-recompense-variable.svg)
 
-![Het mechanisme van variabele beloning van Skinner bij online schaken: overwinning, nederlaag, strakke wedstrijd, verpletterende zege, de onvoorspelbaarheid van het resultaat houdt het brein alert en versterkt dwangmatig leren.](/images/echecs-addiction-02-recompense-variable.svg)
+### Wanneer de zin moeilijk te onderbreken wordt
 
-### Craving: minder voor het plezier, meer om de leegte tot zwijgen te brengen
+Zin hebben om te spelen na een drukke dag is op zichzelf niet verontrustend. Anders wordt het als je uitgeput toch weer begint, telkens spijt hebt van de sessie of je eigen grenzen niet meer kunt aanhouden.
 
-Het verschil tussen zin en behoefte, dat ken je: je begint een partij terwijl je doodmoe bent, niet voor de kick, maar om het ongemak van niet **spelen** niet meer te voelen. Je [prefrontale cortex](https://nl.wikipedia.org/wiki/Prefrontale_cortex), verondersteld te remmen, wordt soms overspoeld door de urgentie van "ik moet opnieuw beginnen."
+Je kunt die moeite beschrijven zonder te beweren dat de prefrontale cortex is "kortgesloten". Wat je ervaart, je gewoonten en de gevolgen die je ziet, zijn al nuttige informatie om het probleem te begrijpen en erover te praten.
 
-## Drie valstrikken specifiek voor online schaken
+## Drie situaties om op te letten bij online schaken
 
-Dr. George Imataka en collega's (2024, *Journal of Clinical Medicine*) beschrijven de factoren die mensen dieper in game-cirkels duwen. Online **partijen** vinken ze allemaal af, met een bijna beledigende precisie.
+Deze voorbeelden zijn geen specifieke symptomen en geen gevalideerde lijst van oorzaken. Ze nodigen je uit om te bekijken wat het spelen voor je betekent.
 
-### Het getal dat je definieert: wanneer Elo een kooi wordt
+### Het getal dat je bepaalt: als de rating te veel plaats inneemt
 
-De [Elo-rating](https://nl.wikipedia.org/wiki/Elo-systeem) was een statistisch hulpmiddel. Online wordt het een egospiegel: "Ik ben een 1600."
+Een rating geeft sportieve resultaten een plaats. Ze meet niet wat je waard bent en ook niet hoe intelligent je bent. Toch kan de stap van "mijn rating is 1600" naar "ik ben een 1600" elke schommeling erg zwaar maken.
 
-In de context van verslaving is de omslag precies: je speelt niet meer om te **leren**, je speelt om het etiket te beschermen. De fixatie op het Elo-**punt** heeft het **spel** vervangen.
+Begin je een partij om een daling uit te wissen in plaats van omdat je zin hebt om te spelen, noteer dan die motivatie. Vergelijk dat met een sessie rond een stelling of een geanalyseerde partij. Het artikel [Psychologie van de schaker](/nl/blog/psychologie-schaker/) gaat dieper in op die verhouding tot resultaten. Je hoeft de rating niet te verbieden, maar wel na te gaan welke plaats ze inneemt.
 
-### De gemeenschap als anker, het vertrek als breuk
+### De gemeenschap als band
 
-Chess.com is niet alleen een pairing-machine: clubs, toernooien, vrienden, forums, een kleine **wereld** waarin je bestaat. Stoppen kan aanvoelen als afscheid van een **wereld** waarin je jezelf herkende. De angst om iets te missen (*FOMO*) kleeft aan de muur.
+Onlineclubs, vrienden en toernooien kunnen [een echte bron van contact](/nl/blog/schaken-en-eenzaamheid/) zijn. Ze kunnen een pauze ook moeilijk maken als je bang bent een ontmoeting te missen of je groep teleur te stellen.
 
-### Spelen om er niet te zijn: cognitieve ontsnapping
+Zeg je partners tot hoe laat je speelt, of stel iets voor buiten het platform: zo kun je die spanning bekijken. Een gemeenschap hebben is geen teken van ziekte; het wordt een probleem als je je andere verplichtingen niet meer kunt nakomen.
 
-Onderzoeker Saket Singh verkent in zijn werk over het brein van schakers hoe dit **schaakspel** sterk het [default mode network](https://nl.wikipedia.org/wiki/Default_mode_network) beïnvloedt: tijdens een partij daalt het geluid van de **wereld**. Werkstress, angst, piekeren verdwijnen achter 64 vakjes.
+### Spelen om de rest op afstand te houden
 
-Geweldig... tot de **dag** waarop het schaakbord verdovend wordt: je speelt niet meer om vooruit te gaan, je speelt om er niet te zijn.
+Een partij kan op een zware dag een welkome pauze zijn. Wordt ze de enige manier om een zorg, eenzaamheid of een conflict te verdragen, dan is het nuttig ook naar die context te kijken.
 
-Wanneer Chess.com een kruk wordt, is het niet langer de hobby die je ontspant, het is de cirkel die je vasthoudt.
+We leiden uit een beeldvormingsonderzoek niet af dat het "default mode network" de zorgen van een speler uitschakelt. De opluchting die je voelt en de moeilijkheden die na de sessie terugkomen, verdienen een eigen beschrijving. Angst of sombere gevoelens die ermee samengaan bewijzen ook niet wat er het eerst was.
 
-## De tilt: zwarte humor en een goed gedocumenteerde spiraal
+## Tilt: beschrijf de spiraal zonder verzonnen cortisolmeting
 
-Je verliest een domme **partij**. Je begint meteen opnieuw. Je verliest minder goed. Je begint opnieuw. Je verliest nog slechter.
+Je verliest een partij, begint meteen opnieuw en raakt nog meer geërgerd. In de taal van spelers is *tilt* het moment waarop frustratie op je beslissingen en op de zin om door te gaan drukt.
 
-De stress stijgt, het cortisol schiet omhoog; dr. Elke van der Meer (Humboldt Berlijn) heeft stressniveaus gemeten bij **korte tempo's** die vergelijkbaar zijn met... een parachutist voor zijn eerste sprong. Onder druk laat de [prefrontale cortex](https://nl.wikipedia.org/wiki/Prefrontale_cortex) los; de [amygdala](https://nl.wikipedia.org/wiki/Amygdala_(hersenen)) neemt het over. Je **speelt** snel en slecht. Matthias Brand koppelt dit aan de executieve functies bij problematisch gebruik.
+Je hoeft niet te vertellen dat "de amygdala het stuur overneemt". We hebben hier geen enkele meting om het cortisol van een blitzsessie met dat van een eerste parachutesprong te vergelijken. Die vergelijking mag niet als medisch bewijs dienen.
 
-**Wrede paradox:** hoe meer je het **laatste** verloren **punt** wilt terugwinnen, hoe dieper je wegzakt, en hoe meer de **nederlagen** zich opstapelen.
+Het praktische signaal is een verandering in je gedrag: sneller spelen zonder na te denken, de tegenstander uitschelden, het slapengaan weer uitstellen of alleen doorgaan om punten terug te winnen. Zeker als je [slaap opoffert](/nl/blog/schaken-en-slaap/#wat-slaapdeprivatie-doet-met-berekening), is dat de moeite van het opmerken waard. Een pauze geeft afstand; ze garandeert geen overwinning als je weer begint en vervangt geen hulp als de moeilijkheden aanhouden.
 
-![De tiltspiraal bij online schaken: nederlaag, stijgend cortisol, onmiddellijke herstart, overbelaste prefrontale cortex, verslechterd spel, elke nederlaag voedt de volgende.](/images/echecs-addiction-03-tilt-spiral.svg)
+![Voorbeeld van een spiraal van frustratie en opnieuw beginnen na een nederlaag; in dit schema wordt geen cortisol en geen hersengebied gemeten.](/images/nl/echecs-addiction-03-tilt-spiral.svg)
 
-## Ben je echt in de rode zone? (welwillende zelftest)
+## De balans opmaken zonder jezelf een diagnose te geven
 
-Verslaving is geen kwestie van "X **uur**" op de teller. Het is de relatie tot het **spel**. Stel jezelf deze vragen zonder oordeel, gewoon om te zien:
+Hier volgen vragen om over na te denken, **geen gevalideerde screeningstest**:
 
-1. Speel je zelfs als je **nergens** zin in hebt?
-2. Mis je verplichtingen (**lessen**, werk, slaap) door schaken?
-3. Ben je geïrriteerd als je geen **uur** kunt vinden om te spelen?
-4. Heb je geprobeerd te **minderen** en lukt het niet?
-5. Speel je vooral om spanning te kalmeren in plaats van voor plezier?
+1. Speel je regelmatig langer dan je van plan was?
+2. Lijden slaap, lessen, werk of relaties eronder?
+3. Mislukken je pogingen om te minderen telkens weer?
+4. Ga je door ondanks gevolgen die je duidelijk herkent?
+5. Is schaken je enige manier geworden om spanning te laten zakken?
 
-**Drie ja's of meer** → wat je hier leest, gaat direct over jou. Dit is geen schaamtelabel: het is een signaal om het kader bij te stellen en **misschien** met een professional te praten.
+Er bestaat geen regel "drie keer ja = verslaving". Een grote moeilijkheid kan een consult rechtvaardigen zonder dat je een willekeurige score haalt. Omgekeerd volstaat het niet dat je je in één vraag herkent om een stoornis vast te stellen.
 
-De criteria van de [DSM-5](https://nl.wikipedia.org/wiki/DSM-5) en de ICD-11 komen samen op één idee: controleverlies, prioriteit aan het **spel**, **doorgaan ondanks de gevolgen**. Leugens over de bestede **tijd**, [opgeofferde slaap](/nl/blog/schaken-en-slaap/#wat-slaapdeprivatie-doet-met-berekening), prikkelbaarheid bij onthouding: alarmsignalen.
+Noteer enkele precieze situaties als je een gesprek met een professional voorbereidt: begin- en eindtijd, geplande grens, slaap, gemiste verplichtingen, hoe je je voor en na het spelen voelde. Een arts of een professional in de geestelijke gezondheidszorg kan het geheel bekijken, ook moeilijkheden die ermee samengaan. **Het doel is passende hulp krijgen, niet jezelf een etiket opplakken.**
 
-**Kwetsbaardere profielen**: Daria Kuss (Nottingham Trent) toont hoe angst, depressie of ADHD naar hyperstimulatie van de kortste online tempo's kunnen duwen; dit is **geen** "zwakte", het is context.
+## De beschikbare cijfers geven geen percentage schaakverslaafden
 
-## Cijfers in context: je verzint geen "persoonlijk" probleem
+Meer inschrijvingen na een televisieserie of het aantal accounts op een platform meten geen ziekte. Een account is niet per se een actieve speler; een actieve speler speelt niet per se problematisch.
 
-Na [*Het Damegambiet*](https://amzn.to/3TdPuti) (2020) publiceerde Chess.com een explosie van inschrijvingen, vaak genoemd rond **+200%** in 2020. Vertaling: miljoenen nieuwe accounts, waarvan velen zonder cultuur van het **trage** **spel**, rechtstreeks richting **Bullet** of korte tempo's, dus richting de meest nerveuze cirkel.
+Enquêtes over videogames gebruiken verschillende populaties en instrumenten. Je kunt hun resultaten niet voorstellen als het percentage afhankelijke schakers. De bronnen van dit artikel leveren zo'n specifieke schatting niet.
 
-Nationaal onderzoek naar *gaming disorder* levert zeer variabele marges op (instrumenten, landen, definities). Belangrijk is **niet** een "magisch" universeel percentage: het is dat problematisch gebruik bestaat, dat het gemeten wordt in de literatuur, en dat de WHO een klinisch kader heeft gegeven. Je bent niet gek en niet alleen **tegenover** de machine.
+Die beperking maakt wat je ervaart niet denkbeeldig. Bij de beslissing om steun te zoeken tellen de gevolgen die je ziet zwaarder dan een spectaculair cijfer over de populariteit van het spel.
 
-De [ICC](https://en.wikipedia.org/wiki/Internet_Chess_Club) en de platforms zijn begonnen moderatie te faciliteren; de [FIDE](https://nl.wikipedia.org/wiki/Wereldschaakbond) heeft nog moeite preventie op **internet** te kaderen: het terrein blijft reëel, en elke **speler** blijft een beetje alleen **tegenover** zijn eigen alarmsignalen.
+## Drie aanpassingen om te proberen, zonder ze een behandeling te noemen
 
-## Uitstapplan in drie stappen: concreet advies, vandaag
+### Stap 1: kies een ritme dat bij je leven past
 
-### Stap 1: Bullet en korte tempo's afsluiten (zonder met schaken te stoppen)
+Worden je sessies langer door snelle rematches, probeer dan iets wat ze beperkt: een geplande partij, een analyse, een probleem op papier of een ontmoeting in de club. Een langzamer tempo kan de ervaring veranderen, maar een sessie ook verlengen.
 
-Dit is **niet** "stoppen met schaken": het is het format vertragen. Ga over op minimaal **10+0 / 15+10** tijdens een afkickfase. **Bijvoorbeeld**, twee **partijen** van 15+10 per **dag**, **punt**. Je brein heeft **tijd** nodig om na te denken, **niet** alleen om te reageren: daar verliest de tilt een **deel** van zijn brandstof.
+Kies dus eerst een tijdvak dat rekening houdt met je verplichtingen en je slaap. Er bestaat hier geen tempo "minstens 10+0" en geen voorgeschreven aantal partijen per dag om een afhankelijkheid te behandelen. Lukt het niet om je aan dat kader te houden, dan is dat een gesprek waard, geen morele fout.
 
-### Stap 2: Ontheilig de Elo
+### Stap 2: geef de rating weer haar plaats
 
-Een week ongeklasseerd, of zonder naar de grafiek te kijken: zet de intrinsieke motivatie weer centraal. Deci & Ryan (Rochester), de [zelfdeterminatietheorie](https://nl.wikipedia.org/wiki/Zelfdeterminatietheorie): wanneer het extrinsieke (het getal) het intrinsieke (de schoonheid van de zet) opeet, loert de **nieuwe** afhankelijkheid van de score.
+Een sessie zonder rating of een leerdoel kan helpen om te zien wat je buiten de score waardeert. Kijk wat er verandert, zonder jezelf te beloven dat een week genoeg is.
 
-### Stap 3: De regel van drie partijen
+De [zelfdeterminatietheorie van Ryan en Deci](https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf) onderscheidt vormen van motivatie en richt zich op autonomie, competentie en relaties. Dit kader helpt om over je spelen na te denken; het toont niet aan dat het verbergen van een grafiek een schaakverslaving geneest.
 
-**Maximaal drie gespeelde partijen per sessie**, of je nu wint of verliest. Als je tilt, stop je. Dit is sterker dan de wilskracht van "ik beloof het": het is een ontwerpregel.
+### Stap 3: bepaal het einde voor het begin
 
-![Uitstapplan in drie stappen tegen verslaving aan online schaken: vertragen naar lange tempo's, de Elo ontheiligen, en de regel van maximaal drie partijen per sessie toepassen.](/images/echecs-addiction-04-plan-sortie.svg)
+Je kunt een eindtijd kiezen, een pauze plannen of een grens afspreken met iemand die je vertrouwt. "Maximaal drie partijen" is een voorbeeld van een persoonlijke regel, **geen klinische grens en geen gevalideerde ontwenningsmethode**. Wordt die regel zelf een bron van spanning, herbekijk hem dan met hulp.
 
-**Omgeving** (gedragswetenschappen): geen schaken in bed; blokkeringsapps (Cold Turkey, Freedom); als het aanhoudt → professional, **bijvoorbeeld** Addiction France.
+![Drie organisatorische aanknopingspunten: het ritme aanpassen, afstand nemen van de rating en het einde van een sessie plannen; ze zijn geen gevalideerde behandeling.](/images/nl/echecs-addiction-04-plan-sortie.svg)
 
-## Voorbij de 64 vakjes: wat het spel onthult
+Minder meldingen en een telefoon die niet naast het bed ligt, kunnen het makkelijker maken om je aan het kader te houden. Neem bij aanhoudend controleverlies, lijden of grote gevolgen contact op met een zorgprofessional, bijvoorbeeld je huisarts. Woon je in Frankrijk, dan beschrijft ook de [vereniging Addictions France](https://addictions-france.org/) mogelijkheden voor begeleiding. Een minderjarige kan er met een vertrouwde volwassene of een zorgprofessional op school over praten.
 
-Verslaving aan schaken is zelden "alleen" schaken. Vaak is het een ontsnapping, een behoefte aan controle, of een verwrongen verhouding tot **nederlaag**: het bord versterkt wat al sluimert in de innerlijke **wereld**.
+## Voorbij de 64 velden: begrijp wat het spel je geeft
 
-*Het schaakbord versterkt wie je bent. Als je iets ontvlucht in je leven, kun je het ook op 64 vakjes ontvluchten.*
+Sommigen vinden in het spel contact, anderen competitie, nieuwsgierigheid of een pauze. Achter alle moeilijke speelgewoonten zit niet één psychologische oorzaak. Wie automatisch een "vlucht" of een karakterfout zoekt, loopt het risico de werkelijke situatie te missen.
 
-## Weer speler worden: spelen omdat je wilt, niet omdat je niet kunt stoppen
+Een nuttige vraag is: wat geeft deze activiteit mij, en welke andere manieren blijven er om aan die behoefte te voldoen? Je kunt zielsveel van schaken houden en toch moeten veranderen hoe het je dag vult.
 
-Schaken is prachtig. Het verdient beter dan een kruk of een straf te zijn.
+## Weer vrij zijn om te spelen en te stoppen
 
-**Weer speler worden** is simpel gezegd: **speel** wanneer je er zin in hebt, **niet** wanneer je jezelf niet kunt tegenhouden. De rode lijn is geen aantal **uren**: het is controleverlies en echte schade.
+Je hoeft niet de titel van "echte speler" te verdienen door je gewoonten helemaal alleen te beheersen. Het doel is weer te spelen op een manier die bij de rest van je leven past, met steun als dat nodig is.
 
-De echte "meester" is soms degene die de app sluit en de glimlach hervindt buiten de rating om.
-
-**Na het lezen:** als de lus *"nog eentje maar"* je bekend voorkomt, zet dan een **alarm voordat** je het platform opent **en** plan een wekelijkse sessie **zonder scherm** (een probleem uit een boek of een **partij** bij de club) gedurende vier weken om de slaapwinst te meten.
+**Na het lezen:** kies één waarneembare verandering en noteer wat er werkelijk gebeurt. Slaap en het respecteren van de geplande tijd zijn nuttiger houvast dan een belofte om "je dopamine te resetten". Zijn de gevolgen al groot, vraag dan hulp zonder het einde van een persoonlijk experiment af te wachten.
 
 ### Bronnen en referenties
 
-- **Brand, M., et al.** - *Gaming Disorder Is a Disorder due to Addictive Behaviors* - *Current Addiction Reports* (neurobiologische mechanismen van gameverslaving en het craving-fenomeen).
-- **Imataka, G., Izumi, S., Miyamoto, Y. & Maehashi, A.** - *Gaming Disorders: Navigating the Fine Line between Entertainment and Addiction* - *Journal of Clinical Medicine*, 2024.
-- **Kuss, D.J. & Griffiths, M.D.** - *Internet Gaming Addiction: A Systematic Review of Empirical Research* - *International Journal of Environmental Research and Public Health* (kwetsbare profielen en digitale verslaving).
-- **Deci, E.L. & Ryan, R.M.** - *Self-Determination Theory and the Facilitation of Intrinsic Motivation* - *American Psychologist* (onderscheid intrinsieke/extrinsieke motivatie).
-- **Wereldgezondheidsorganisatie (WHO)** - *ICD-11: Gaming Disorder* (officiële erkenning van gamestoornis in 2019).
+- **WHO**, *Gaming disorder*, vragen en antwoorden over de ICD-11: definitie, impact en gebruikelijke duur. [Institutionele pagina](https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder).
+- **American Psychiatric Association**, *Internet Gaming*: status van de IGD in de DSM-5-TR en het onderscheid tussen betrokkenheid en stoornis. [Institutionele pagina](https://www.psychiatry.org/patients-families/internet-gaming).
+- **Brand, M. et al. (2019)**, *The Interaction of Person-Affect-Cognition-Execution (I-PACE) model for addictive behaviors: Update…*, *Neuroscience & Biobehavioral Reviews*, 104, 1-10. Theoretisch kader, geen klinisch onderzoek naar schaken. [Vermelding en samenvatting](https://pubmed.ncbi.nlm.nih.gov/31247240/).
+- **Schultz, W., Dayan, P. en Montague, P. R. (1997)**, *A Neural Substrate of Prediction and Reward*, *Science*, 275, 1593-1599. [Tekst van de auteurs](https://www.gatsby.ucl.ac.uk/~dayan/papers/sdm97.pdf).
+- **Ryan, R. M. en Deci, E. L. (2000)**, *Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being*, *American Psychologist*, 55, 68-78. [Tekst van de auteurs](https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf).

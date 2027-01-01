@@ -1,176 +1,179 @@
 ---
-title: "Schaken en autisme: waarom het schaakbord een toevluchtsoord wordt"
+title: "Schaken en autisme: spelers ontvangen zonder een therapie te beloven"
 excerpt: >-
-  Voor een brein dat sociale dubbelzinnigheid slecht verdraagt, is het schaakbord een van de weinige
-  ruimtes waar regels echt standhouden. Wat onderzoek werkelijk zegt over autisme en schaken, zonder
-  romantiek, zonder versimpeling.
-seoTitle: "Schaken en autisme: de voordelen voor ASS"
+  Zichtbare regels, persoonlijke interesse en een aangepast onthaal: hoe je schaken aanbiedt zonder autistische
+  profielen te veralgemenen of onderwijsdoelen met aangetoonde effecten te verwarren.
+seoTitle: "Schaken en autisme: inclusie, aanpassingen en grenzen"
 seoDescription: >-
-  Autisme en schaken: onveranderlijke regels, visuele structuur, geen verbale ruis. Waarom het schaakbord
-  past bij autistische breinen, en wat de ASS-studies laten zien.
+  Schaken en ASS: individuele interesse, aanpassingen in de club en het programma Infinite Chess. Wat de bronnen laten
+  zeggen, zonder therapeutische belofte.
 frSlug: echecs-et-autisme
 draft: false
 faq:
-  - question: "Zijn schaken gunstig voor alle autistische kinderen?"
+  - question: "Past schaken bij alle autistische mensen?"
     answer: >-
-      Niet universeel. De gedocumenteerde voordelen, minder sociale angst, betere executieve functies,
-      meer zelfvertrouwen, gelden vooral voor kinderen wier cognitief profiel interesse in
-      regelsystemen omvat, wat Baron-Cohen <em>systemizing</em> noemt. Sommige kinderen met ASS voelen
-      geen klik met schaken, en dat is volkomen normaal.
-  - question: "Op welke leeftijd begin je met schaken bij een autistisch kind?"
+      Nee. Interesse in het spel, zintuiglijke behoeften en de manier van communiceren verschillen. Een aangepaste
+      kennismaking aanbieden en een weigering accepteren is nuttiger dan uit de diagnose een voorkeur afleiden.
+  - question: "Op welke leeftijd kun je beginnen?"
     answer: >-
-      De meeste onderwijsprogramma's introduceren schaken tussen 5 en 7 jaar. Belangrijk is niet de
-      exacte leeftijd maar de aanpassing: grote stukken, korte partijen, rustige omgeving, zonder
-      resultaatdruk. De organisatie Chess in Schools and Communities (CSC) beschikt over middelen die
-      specifiek zijn aangepast aan ASS-profielen.
-  - question: "Kunnen schaken therapie voor autisme vervangen?"
+      Er bestaat geen gevalideerde beginleeftijd voor alle autistische kinderen. Je kunt een eenvoudige activiteit
+      aanbieden als het kind daar interesse in heeft, materiaal en duur aanpassen en dan kijken of het zich prettig
+      voelt, zonder een vast programma op te leggen.
+  - question: "Verbetert schaken vaardigheden buiten het spel?"
     answer: >-
-      Nee. De beschikbare gegevens tonen dat schaken een serieuze aanvulling zijn op multidisciplinaire
-      zorg (logopedie, ergotherapie, psychologische begeleiding), nooit een vervanging. Ze presenteren
-      als behandeling zou oneerlijk en potentieel schadelijk zijn voor families die gespecialiseerde
-      begeleiding nodig hebben.
-  - question: "Waarom hebben autistische mensen vaak een natuurlijke affiniteit met schaken?"
+      Een zet plannen of op je beurt wachten zijn taken die je tijdens een sessie kunt waarnemen. Dat toont geen
+      transfer naar het dagelijks leven aan. Op basis van de bronnen hier kun je geen klinische, sociale of schoolse
+      verbetering beloven.
+  - question: "Kan schaken gespecialiseerde begeleiding vervangen?"
     answer: >-
-      Volgens de theorie van <em>systemizing</em> van Simon Baron-Cohen (Cambridge) hebben autistische
-      breinen een sterke neiging om regelsystemen te analyseren en te bouwen. Het schaakbord, een spel
-      met perfecte informatie, zonder sociale dubbelzinnigheid, met stabiele en verifieerbare regels,
-      komt bijna perfect overeen met dit cognitieve profiel. <strong>Na het lezen:</strong> mik voor een
-      eerste opzet op <strong>drie</strong> korte sessies per week, een fysiek bord, <strong>zonder</strong>
-      ratingdoel gedurende een maand; noteer wat vermoeit (geluid, duur, groep).
+      Nee. Een zelfgekozen hobby kan een plek hebben in iemands leven. Ze vervangt geen ondersteuning in onderwijs,
+      sociaal leven of gezondheid die op de behoeften is afgestemd, en haar waarde hangt niet af van een therapeutisch
+      effect.
 heroImageAlt: Een licht stenen pad loopt vanuit een beschutte nis naar een tuin.
 ---
 
 Wie met een schaakclub kennismaakt, kan van tevoren willen weten hoe een avond verloopt. Waar vind je de indeling? Kondigt iemand het begin van de ronde aan? Kun je na de partij op een rustige plek analyseren? Vraag de speler welke informatie of afspraak zou helpen. Twee spelers met autisme kunnen daarin heel verschillende voorkeuren hebben.
 
-Zoek je informatie over een tastbord, een bereikbare klok of afspraken met de wedstrijdleider? Lees onze gids over [schaken met een beperking](/nl/blog/schaken-en-handicap/). Hieronder gaat het over ervaringen van autistische spelers en wat je bij een les of clubavond kunt uitproberen.
+Voor sommige autistische mensen is schaken een plezier, een passie of een ontmoetingsplek. Anderen vinden er niets aan. Een respectvol onthaal begint dus niet met de zoektocht naar een "brein dat voor schaken gemaakt is", maar met de vraag wat iemand wil proberen en onder welke omstandigheden.
 
-## Het autismespectrum: wat je denkt te weten is waarschijnlijk onvolledig
+Op een bord kun je een zet laten zien in plaats van alles mondeling uit te leggen. Een sessie kun je vooraf voorbereiden. Die praktische mogelijkheden zijn het verkennen waard, zonder ze te veranderen in bewijs voor minder angst, betere schoolresultaten of een behandeling van autisme.
 
-[Autismespectrumstoornis](https://nl.wikipedia.org/wiki/Autismespectrumstoornis) (ASS) is een neuro-ontwikkelingsstoornis gekenmerkt door blijvende verschillen in sociale communicatie en repetitief of beperkt gedrag. De huidige definitie komt uit de [Diagnostic and Statistical Manual of Mental Disorders](https://nl.wikipedia.org/wiki/Diagnostic_and_Statistical_Manual_of_Mental_Disorders) (DSM-5), gepubliceerd door de [American Psychiatric Association](https://en.wikipedia.org/wiki/American_Psychiatric_Association) in 2013.
+Zoek je informatie over een tastbord, een bereikbare klok of afspraken met de wedstrijdleider? Lees onze gids over [schaken met een beperking](/nl/blog/schaken-en-handicap/). Hieronder gaat het over het onthaal van autistische spelers en wat je bij een les of clubavond kunt uitproberen.
 
-### Een spectrum, geen enkel vakje
+## Een spectrum van behoeften, geen spelersprofiel
 
-Het woord "spectrum" is fundamenteel. Er bestaan geen twee identieke autistische mensen. Sommigen zijn non-verbaal en hebben hun hele leven intensieve begeleiding nodig. Anderen, vroeger gediagnosticeerd met [syndroom van Asperger](https://nl.wikipedia.org/wiki/Syndroom_van_Asperger) vóór de samenvoeging van categorieën in de DSM-5, leiden een zogenaamd "gewoon" leven met een baan en een sociaal leven, terwijl ze dagelijks onzichtbare uitdagingen navigeren.
+De [WHO](https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders) beschrijft vaardigheden en behoeften die sterk uiteenlopen en kunnen veranderen. De diagnose zelf zegt niets over iemands geheugen, plezier in competitie of gewenste manier van communiceren.
 
-De onderzoeker [Simon Baron-Cohen](https://en.wikipedia.org/wiki/Simon_Baron-Cohen), directeur van het [Centre for Autism Research](https://www.autism.cam.ac.uk) van de [Universiteit van Cambridge](https://nl.wikipedia.org/wiki/Universiteit_van_Cambridge), heeft een invloedrijke theorie voorgesteld: de theorie van *systemizing* (systematisering). Volgens hem zouden autistische breinen een sterke en natuurlijke neiging hebben om regelsystemen te identificeren en te construeren, of het nu gaat om wiskunde, talen, muziek, of schaakspelen. Deze neiging tot systematisering zou een kracht zijn, geen tekortkoming.
+Een begeleider kan iemand ontmoeten die dol is op eindspelen en de klok verafschuwt, iemand die liever alleen problemen oplost, en iemand die gewoon met vrienden wil spelen. Dat zijn mogelijkheden waarmee je bij het onthaal rekening houdt, geen klinische portretten. Uitgesproken voorkeuren moeten zwaarder wegen dan een scenario dat op basis van een etiket is voorbereid.
 
-### De cijfers: een realiteit die vaker voorkomt dan gedacht
+### Cijfers met een datum en verschillende populaties
 
-Volgens de [Wereldgezondheidsorganisatie](https://nl.wikipedia.org/wiki/Wereldgezondheidsorganisatie) wordt ongeveer 1 op de 100 kinderen wereldwijd gediagnosticeerd met autisme. In de Verenigde Staten schatten de [Centers for Disease Control and Prevention](https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention) (CDC) dit cijfer op 1 op de 36 kinderen in 2023. Een stijgende prevalentie die zowel een betere kennis van het spectrum als een bredere toegang tot diagnose weerspiegelt.
+De WHO schat dat in **2021 wereldwijd ongeveer 1 op de 127 mensen** autistisch was. Het [CDC-rapport uit 2025](https://www.cdc.gov/mmwr/volumes/74/ss/ss7402a1.htm) vermeldt **ongeveer 1 op de 31 kinderen van 8 jaar**, op **16 locaties van het Amerikaanse ADDM-netwerk in 2022**. De populaties en de methoden verschillen: je kunt deze getallen niet vergelijken als twee gelijkwaardige metingen van een ontwikkeling.
 
-![Vergelijking van de ASS-prevalentie: 1 op de 100 kinderen volgens de WHO (wereldwijd) en 1 op de 36 volgens de CDC (Verenigde Staten, 2023).](/images/echecs-autisme-01-prevalence-tsa.svg)
+Deze gegevens vertellen niet welk deel van de clubleden autistisch is en ook niet hoe waarschijnlijk het is dat iemand schaken leuk vindt. Een prevalentie is geen verkoopargument om een publiek te werven dat van nature bij het spel zou passen.
 
-## Waarom het schaakbord geruststelt: orde, zichtbare regels, en "spel met perfecte informatie"
+![Prevalentie: maak onderscheid tussen de wereldwijde schatting voor alle leeftijden in 2021 en de monitoring van achtjarigen op 16 ADDM-locaties in 2022.](/images/nl/echecs-autisme-01-prevalence-tsa.svg)
 
-Om te begrijpen waarom schaken autistische mensen zo aantrekt, moet je eerst proberen hun dagelijkse ervaring te vatten. Autisme wordt onder andere vaak gekenmerkt door een diepe behoefte aan voorspelbaarheid, stabiele routines en duidelijke regels. De echte wereld is fundamenteel wanordelijk en dubbelzinnig. Menselijke interacties in het bijzonder worden geregeerd door een fenomenale hoeveelheid impliciete regels, ondertonen, ongeschreven codes die variëren per context, cultuur en stemming van de gesprekspartners.
+## Zichtbare regels, zonder belofte van comfort voor iedereen
 
-### Het schaakbord als omgeving met perfecte informatie
+### Perfecte informatie betekent geen sociale eenvoud
 
-Het schaakbord daarentegen is wat wiskundigen en economen een "spel met perfecte informatie" noemen (*perfect information game*). Alle gegevens zijn tegelijkertijd beschikbaar voor beide spelers. Er is geen bluf, geen verborgen kaart, geen sociale schaduwzone. Als een stuk wordt geslagen, is dat de toepassing van een zichtbare en onveranderlijke fysieke regel. Het is nooit de schuld van toeval of een onrechtvaardige sociale onrechtvaardigheid.
+Bij schaken zien beide spelers de stelling en de gespeelde zetten: dat is de technische betekenis van een spel met perfecte informatie. De bedoelingen of berekeningen van de tegenstander kennen ze daarmee niet. Een dreiging kan moeilijk te begrijpen zijn; een klok of een competitie kan druk toevoegen.
 
-De onderzoekster [Uta Frith](https://en.wikipedia.org/wiki/Uta_Frith), hoogleraar ontwikkelingspsychologie aan het [University College London](https://nl.wikipedia.org/wiki/University_College_London) (UCL) en pionier in autismeonderzoek, heeft deze behoefte aan samenhang en voorspelbaarheid beschreven als een fundamenteel kenmerk van het autistische cognitieve profiel. Ze spreekt van "zwakke centrale coherentie" (*weak central coherence*): een neiging om details zeer precies te verwerken in plaats van ze te integreren in een vaag en benaderend totaalbeeld.
+Ook de club houdt haar impliciete gewoonten: wanneer vraag je om hulp, hoe schuif je aan bij een tafel, wat houdt een rating in? Het schaakbord wist die niet uit. Ze uitspreken is werk voor wie mensen ontvangt, geen magische eigenschap van de 64 velden.
 
-Op het schaakbord wordt deze kracht een formidabele troef. Elk veld, elk stuk, elke verplaatsingsregel is een precies, stabiel, betrouwbaar gegeven. Het universum kent geen ondertonen. Je weet precies wat je mag doen en wat verboden is. Deze structurele voorspelbaarheid werkt als een kalmerende balsem voor een zenuwstelsel dat gewend is voortdurend een sociale wereld te bewaken, te analyseren en te ontcijferen die als onvoorspelbaar en soms vijandig wordt ervaren.
+Een visueel hulpmiddel kan het verloop van een sessie verduidelijken. Ga na of het deze persoon helpt, in plaats van aan te nemen dat hetzelfde hulpmiddel bij iedereen past.
 
-![Vergelijking tussen de dubbelzinnigheid van dagelijkse sociale interacties en de totale helderheid van het schaakbord als spel met perfecte informatie: zichtbare, stabiele regels, zonder schaduwzone.](/images/echecs-autisme-03-information-parfaite.svg)
+![De stelling en de zetten zijn zichtbaar, maar de bedoelingen van de tegenstander en de gewoonten van de club moet je nog leren begrijpen.](/images/nl/echecs-autisme-03-information-parfaite.svg)
 
-### De openingsrituelen en de geruststellende stabiliteit
+### Een routine aanbieden, niet opleggen
 
-Een minder bekend maar belangrijk aspect: het opstellen van de stukken vóór elke partij is een identiek ritueel, elke keer weer. De koningen in het midden, de dames op hun eigen kleur, de torens in de hoeken. Dit onveranderlijke en repetitieve ritueel kan onbeduidend lijken voor een neurotypisch persoon. Voor een autistisch kind is het een anker. Het is een moment van absolute controle over de omgeving, een cognitieve routine die de geest voorbereidt op de daaropvolgende activiteit en die de vaak aanwezige anticiperende angst bij mensen met ASS vermindert.
+De stukken opzetten of het programma aankondigen kan een deelnemer helpen te weten wat er komt. Een ander begint liever meteen met een probleem. Stel een houvast voor en vraag of het bevalt. Dat een gewoonte in de smaak valt, is geen reden om een gemeten afname van angst te melden.
 
-## Sociaal zonder toneelspel: bemiddeling via zetten (en clubrituelen)
+Een wisseling van activiteit vooraf aankondigen en de keuze voor een pauze laten zijn concrete beslissingen. Het doel is meedoen makkelijker te maken, niet iemand te leren om koste wat kost een kader te verdragen dat vermoeit.
 
-Een van de meest voorkomende en meest gedocumenteerde uitdagingen bij ASS betreft sociale communicatie en emotionele wederkerigheid. Iemand in de ogen kijken tijdens een gesprek, vluchtige gezichtsuitdrukkingen interpreteren, precies weten wanneer je het woord neemt of aan de ander laat...
+## Contact ontstaat ook rond het bord
 
-Stuk voor stuk evenwichtsoefeningen die de meeste neurotypische mensen automatisch uitvoeren, maar die van autistische mensen aanzienlijke en uitputtende cognitieve inspanning vragen.
+Een gedeelde activiteit kan gespreksstof geven en een reden om terug te komen. Dat maakt een club nog niet inclusief. Hoe je praat, een fout uitlegt en op een verzoek om aanpassing reageert, telt even zwaar als de spelregels.
 
-### De niet-bedreigende gezamenlijke aandacht
+Een handdruk, oogcontact of een gesprek na de partij mag in een recreatieve workshop geen informele test van goede wil worden. Je kunt een andere begroeting afspreken en geschreven of ondersteunde communicatie accepteren. Voor een competitie bespreek je de geldende regels en aanpassingen vooraf met de organisatie.
 
-Schaken biedt een opmerkelijk alternatief: een intense sociale interactie die niet vereist dat je de gebruikelijke non-verbale codes beheerst. Wanneer twee spelers tegenover elkaar staan, communiceren ze diepgaand via de stukken. Het gesprek is niet verbaal; het is strategisch. Een aanvalszet is een gestelde vraag. Een goed opgebouwde verdediging is een beargumenteerd antwoord. Een stukoffer is een intentieverklaring.
+Leren schaken hoeft niet te worden gepresenteerd als een verplichte training om minder autistisch over te komen. Een speler mag ook gewoon voor het schaken komen, zonder socialisatiedoel dat de omgeving heeft bepaald.
 
-Tijdens een partij is de blik van beide spelers gezamenlijk gericht op het bord, niet op elkaar. Neurowetenschappers noemen dit niet-bedreigende gezamenlijke aandacht. Voor een autistisch persoon voor wie direct oogcontact vaak een bron van angst of zelfs zintuiglijke pijn is, is deze configuratie bevrijdend. Het sociale ritueel wordt teruggebracht tot zijn eenvoudigste vorm: een handdruk aan het begin, respectvolle stilte tijdens het spel, een handdruk aan het eind.
+## Interesses, geheugen en systematiseren: vermijd kortsluitingen
 
-### De voorspelbare sociale structuur van de schaakclub
+### Een onderzoekshypothese beschrijft niet iedereen
 
-[Tony Attwood](https://en.wikipedia.org/wiki/Tony_Attwood), Australisch klinisch psycholoog en auteur van het standaardwerk *The Complete Guide to Asperger's Syndrome*, observeert al decennia dat kinderen met een autistisch profiel bij uitstek hun plek vinden in omgevingen met duidelijke en stabiele sociale regels. De schaakclub is een van de weinige sociale ruimtes die dit ideaal benadert.
+Het [onderzoek van Baron-Cohen en collega's uit 2003](https://docs.autismresearchcentre.com/papers/2003_BCetal_sysquoAS.pdf) vergelijkt onder meer de vragenlijsten van **47 volwassenen**, destijds omschreven als mensen met het syndroom van Asperger of "hoogfunctionerend" autisme, met die van 47 controlepersonen. Hun gemiddelde score voor systematiseren is hoger. Dit groepsresultaat meet geen aanleg voor schaken.
 
-De gedragsregels zijn er bijna expliciet: je praat niet tijdens de partij van de tegenstander, je raakt een stuk aan voordat je het verplaatst (*touched piece*-regel), je kondigt schaak aan, je geeft een hand na de partij. Geen vage conventies, geen sociale hiërarchieën gebaseerd op populariteit of fysiek voorkomen. Alleen de kracht van de gespeelde zet op het bord telt. Voor een kind of volwassene met autisme, die zich vaak "uitgesloten" voelt van gewone sociale interacties, kan deze meritocratische en gestructureerde ontmoetingsruimte zijn relatie tot anderen ingrijpend veranderen.
+Je kunt er geen voorkeuren van een kind uit afleiden, geen spelers mee indelen en niet uit besluiten dat empathie ontbreekt. Wie iemand wil ontvangen, heeft meer aan kijken hoe die persoon leert en luisteren naar wat die vraagt dan aan een persoonlijkheid die op een score of model berust.
 
-## Hyperfocus, flow en patronen: wanneer een bijzonderheid een kracht op het bord wordt
+![Systematiseren: een vragenlijstresultaat in een steekproef bepaalt niet wie elke autistische persoon is en ook niet diens aanleg voor schaken.](/images/nl/echecs-autisme-02-empathie-systemisation.svg)
 
-Een veelvoorkomend en vaak verkeerd begrepen kenmerk van autisme is het vermogen en soms de behoefte om zich met buitengewone intensiteit te hyperfocussen op een beperkt onderwerp. In een ongeschikte schoolomgeving wordt deze hyperfocus gezien als een probleem ("hij kan niet overschakelen", "hij zit in zijn eigen bubbel"). In de context van schaken verandert deze neurocognitieve bijzonderheid in een echt en meetbaar competitief voordeel.
+### Geen verplichte hyperfocus, geen vermoed uitzonderlijk geheugen
 
-### De flowstaat: wanneer al het andere verdwijnt
+Een sterke interesse in het spel kan ertoe leiden dat iemand veel oefent. Dat bewijst geen betere concentratie in alle situaties, geen makkelijkere toegang tot flow en geen meetbaar competitievoordeel dat bij de diagnose hoort. Iemand kan een opening kennen en toch hulp nodig hebben om een nieuwe instructie te volgen.
 
-[Flow](https://nl.wikipedia.org/wiki/Flow_(psychologie)), die staat van totale onderdompeling getheoretiseerd door Csikszentmihalyi, is opmerkelijk toegankelijk voor autistische mensen tijdens een schaakpartij, precies omdat hun brein van nature meer geneigd is tot intense monofocale concentratie. (Het volledige mechanisme wordt uitgelegd in het artikel [Psychologie van de schaker](/nl/blog/psychologie-schaker/).)
+Schaakmotieven onthouden ontwikkel je met ervaring. Het verband tussen leren en herkennen lees je in [schaken en het brein](/nl/blog/schaken-en-het-brein/); maak er geen bewijs van voor een uitzonderlijk geheugen bij alle autistische mensen.
 
-Voor mensen die vaak negatieve boodschappen ontvangen over hun sociale onaangepastheid, is de onbetwiste clubexpert worden op het gebied van de Siciliaanse verdediging of torenneindspelen een onbetaalbare motor voor zelfvertrouwen.
+## Speltaken en transfer: twee verschillende vragen
 
-### Het geheugen voor patronen: een natuurlijk talent
+Een vervolg plannen, op een antwoord wachten en van plan veranderen zijn echte taken in een partij. Een workshop kan ervoor kiezen ze uit te leggen of te observeren. Daarmee staat niet vast dat oefenen de executieve functies in het algemeen, de emotieregulatie of de relaties in het dagelijks leven verbetert.
 
-Het onderzoek van [Fernand Gobet](https://en.wikipedia.org/wiki/Fernand_Gobet) naar "chunks", die blokken opgeslagen patronen waarmee grootmeesters het bord kunnen "lezen" in plaats van berekenen, krijgt een bijzonder reliëf in de context van ASS. (De theorie wordt in detail uitgelegd in het artikel [Schaken en het brein](/nl/blog/schaken-en-het-brein/).) Autistische mensen hebben vaak een langetermijngeheugen van uitzonderlijke precisie voor regelsystemen en repetitieve patronen: precies wat schaken vraagt en beloont.
+Om transfer te beoordelen zou je de gemeten vaardigheid buiten het spel moeten omschrijven, met een andere activiteit moeten vergelijken en rekening moeten houden met begeleiding, rijping en de verwachtingen van volwassenen. Vooruitgang op een vertrouwde oefening beantwoordt die vraag niet.
 
-De oververtegenwoordiging van autistische trekken onder de grote wonderkinderen van het schaakbord is niet toevallig: van [Paul Morphy](https://en.wikipedia.org/wiki/Paul_Morphy) in de 19e eeuw tot verschillende hedendaagse kampioenen, de cognitieve profielen geassocieerd met het spectrum doorkruisen de geschiedenis van het spel.
+De documenten die hier aan bod komen, rechtvaardigen dus geen belofte van klinische, schoolse of sociale winst dankzij schaken. Een positieve reactie van een gezin kan helpen bij het organiseren van een workshop; ze levert geen schatting van een oorzakelijk effect op die voor andere deelnemers geldt.
 
-## Wat de gegevens zeggen: systematisering, executieve functies en bewijs uit de praktijk (zonder wondermiddel-belofte)
+![Een zet plannen, afwachten en aanpassen zijn waarneembare taken aan het bord; een effect buiten het spel vraagt om een afzonderlijke beoordeling.](/images/nl/echecs-autisme-04-fonctions-executives.svg)
 
-Het academisch onderzoek naar de specifieke band tussen ASS en schaken is nog relatief jong, maar de beschikbare gegevens zijn bemoedigend en overeenstemmend.
+## Infinite Chess: een herkenbaar initiatief, geen universeel bewijs
 
-### De systematiseringstheorie van Baron-Cohen
+De FIDE publiceert [sinds 2021 lesmateriaal van Infinite Chess](https://www.fide.com/chess-for-children-with-asd-practical-materials-for-teachers-and-parents/) en beschrijft de [ontwikkeling van het project in een terugblik uit 2024](https://www.fide.com/breaking-the-limits-how-fides-infinite-chess-project-helps-people-with-autism/). Het is een controleerbare bron om aanpassingen te verkennen. Een terugblik van de organisator vervangt geen onafhankelijke beoordeling van de werkzaamheid.
 
-[Simon Baron-Cohen](https://en.wikipedia.org/wiki/Simon_Baron-Cohen) en zijn team van het [Centre for Autism Research](https://www.autism.cam.ac.uk) in Cambridge ontwikkelden een vragenlijst, de *Systemizing Quotient* (SQ), om de neiging van een individu te meten om regelsystemen te analyseren en te bouwen. In hun studies behalen autistische mensen systematisch zeer hoge systematiseringsscores. Welnu, schaken is bij uitstek een regelsysteem, een omgeving die precies deze cognitieve neiging beloont.
+[Chess in Schools and Communities](https://www.chessinschools.co.uk/join-our-programme) presenteert op zijn beurt een algemeen aanbod voor scholen. De beschrijving van een programma vertelt welke activiteit wordt aangeboden; ze meet geen effect dat specifiek is voor autistische leerlingen. Wil je een beloofd voordeel onderzoeken, zoek dan een herkenbaar onderzoek met zijn protocol en resultaten, in plaats van te vertrouwen op het feit dat een programma op scholen bestaat.
 
-Baron-Cohen formuleerde ook de theorie van [empathie-systematisering](https://en.wikipedia.org/wiki/Empathizing%E2%80%93systemizing_theory), volgens welke autistische breinen een "hyper-systemizing / hypo-empathizing"-profiel zouden hebben: bovengemiddelde systematiseringscapaciteiten, gekoppeld aan moeilijkheden in emotionele sociale cognitie. Het schaakbord vereist geen emotionele empathie: het vereist logische systematisering. De overeenkomst is bijna perfect.
+Let bij het kiezen van materiaal ook op het taalgebruik en de doelen. Je kunt een idee voor een oefening overnemen zonder de gezondheidsbeloften van een wervende presentatie te herhalen.
 
-![Empathie-systematiseringstheorie van Baron-Cohen: het typische ASS-profiel combineert een hoge systematiseringscapaciteit en een lagere emotionele empathie, wat precies overeenkomt met de eisen van het schaakbord.](/images/echecs-autisme-02-empathie-systemisation.svg)
+## Samen een aangepaste kennismaking opbouwen
 
-### De studies naar executieve functies en overdracht van vaardigheden
+De aanbevelingen van [NICE voor mensen jonger dan 19 jaar](https://www.nice.org.uk/guidance/cg170/chapter/key-priorities-for-implementation) vragen onder meer aandacht voor zintuiglijke behoeften en visuele hulpmiddelen in de begeleiding. De [aanbevelingen voor volwassenen](https://www.nice.org.uk/guidance/CG142/chapter/Recommendations) gaan ook over de omgeving en pauzes. Het zijn geen protocollen voor [therapie met schaken](/nl/blog/schaken-als-therapie/).
 
-Verschillende psycho-educatieve studies naar interventies bij kinderen met ASS hebben aangetoond dat regelmatig schaken meerdere [executieve functies](https://nl.wikipedia.org/wiki/Executieve_functies) kan verbeteren die bij autisme tekortschieten: kortetermijnplanning, inhibitiecontrole (op je beurt wachten, de stukken van de tegenstander niet aanraken), en cognitieve flexibiliteit (je aanpassen wanneer de tegenstander je oorspronkelijke plan dwarsboomt).
+Hier volgen praktische voorstellen voor een hobby, af te stemmen met de deelnemer:
 
-Deze verbeteringen blijven niet beperkt tot het schaakbord. Men ziet wat psychologen "nabije transfer" noemen: de op het bord getrainde executieve vaardigheden beginnen lichtjes over te lopen naar bepaalde aspecten van het dagelijks leven. Frustratietolerantie (een stuk verliezen zonder in te storten), emotieregulatie (een nederlaag met gratie verwerken), geduld (geduldig wachten tot de tegenstander nadenkt)... Geen wonder, geen genezing. Maar concrete, meetbare en diepgaand betekenisvolle vooruitgang voor de families.
+- **Voor de sessie:** leg uit waar het is, wie er zijn, dat vertrekken kan en wat er gepland is; vraag wat de communicatie makkelijker maakt.
+- **Tijdens de kennismaking:** bied één idee, één probleem of een klein spel met een paar stukken aan. De volledige partij en de klok kunnen wachten als iemand ze niet wil.
+- **In de ruimte:** let op storende geluiden, weerspiegelingen en bewegingen; zoek samen naar een oplossing in plaats van voor de ander te beslissen.
+- **Bij instructies:** doe voor, schrijf op of zeg het anders, naargelang wat helpt; geef tijd om te antwoorden zonder van snelheid een maatstaf voor succes te maken.
+- **Na afloop:** vraag wat leuk of vermoeiend was en beslis samen of je het herhaalt, aanpast of iets anders kiest.
 
-![De drie executieve functies die bij ASS-kinderen door schaken worden getraind: planning, inhibitiecontrole en cognitieve flexibiliteit, met nabije transfer naar het dagelijks leven.](/images/echecs-autisme-04-fonctions-executives.svg)
+Er bestaat hier geen dosis van drie sessies per week en geen minimale duur om voordeel te krijgen. Een korte kennismaking die op verzoek stopt, kan beter passen dan een programma dat een maand lang wordt opgelegd. Een weigering betekent niet dat de inclusie is mislukt.
 
-### Het programma Chess for Change en het bewijs uit de praktijk
+### Kijk naar comfort in plaats van een verandering te beloven
 
-De Britse organisatie [Chess in Schools and Communities](https://www.chessintheschools.co.uk) (CSC), opgericht in Londen, heeft proefprogramma's uitgevoerd in gespecialiseerde scholen met leerlingen met ontwikkelingsstoornissen, waaronder ASS. Hun praktijkgegevens, verzameld over meerdere jaren in tientallen scholen, tonen statistisch significante verbeteringen in concentratie, interacties met leeftijdsgenoten en schoolresultaten voor de meest betrokken leerlingen in het programma.
+In een schrift kun je feiten noteren: gekozen vorm, gevraagde hulp, genomen pauze, uitgesproken zin om terug te komen. Maak onderscheid tussen "heeft dit probleem met hulp afgemaakt" en "heeft zijn cognitieve flexibiliteit verbeterd". Maak van de hobby ook geen doorlopende beoordeling.
 
-## Wat de geschiedenis van schaken zegt over neurodivergentie
+Duikt er een grote moeilijkheid op, dan is het eerst zaak de behoefte te begrijpen en het kader aan te passen met de mensen om wie het gaat. De rating of het einde van de partij gaat niet voor het welzijn van de deelnemer.
 
-De geschiedenis van schaken zit vol buitengewone cognitieve profielen. [Bobby Fischer](https://en.wikipedia.org/wiki/Bobby_Fischer) is nooit tijdens zijn leven gediagnosticeerd, en retrospectieve hypotheses blijven wankel: het zou oneerlijk zijn er een klinisch argument van te maken.
+## Drie concrete activiteiten zonder aannames over het profiel
 
-Wat steviger staat, en nuttiger is: vandaag kiest een generatie spelers ervoor om openlijk over hun diagnose te praten. Op Reddit, Chess.com, Lichess beschrijven autistische mensen hetzelfde traject: een jeugd waarin hun manier van denken een obstakel was, en dan de ontdekking van een ruimte waar het een troef werd. **Deze beweging van openheid bouwt de identificatiemodellen die ontbraken.** Een autistisch kind dat ziet dat andere mensen zoals hij schaken en erin uitblinken, krijgt een boodschap die de rest van de schoolomgeving hem zelden stuurt: jouw manier van denken heeft waarde.
+Het [methodologische handboek van Infinite Chess](https://infinitechess.fide.com/wp-content/uploads/2024/09/Infinite-Chess-Handbook-EN.pdf), gepresenteerd op de [programmapagina](https://infinitechess.fide.com/program/), onderscheidt een methodologische gids en een plan van zestien lessen. Het is materiaal van de organisatoren zelf. De opbouw levert ideeën voor het lesgeven; ze volstaat niet om de therapeutische werkzaamheid van het geheel vast te stellen.
 
-## Serieuze aanvulling, geen wondertherapie: wat schaken wel (en niet) kunnen doen
+De activiteiten hieronder zijn **eigen voorstellen voor een workshop**, te kiezen samen met de deelnemer. Ze geven geen gevalideerd protocol uit het handboek weer en mogen geen verplichte stappen worden.
 
-Laten we duidelijk zijn: schaken is geen medische therapie. Ze genezen autisme niet, wat overigens geen ziekte is om te genezen maar een andere neurologische architectuur.
+### Een regel ontdekken met een zichtbaar doel
 
-### Wat schaken wel kunnen doen
+Zet een paard op d4 op een leeg bord. Nodig de deelnemer uit de velden te tonen die het kan bereiken: b3, b5, c2, c6, e2, e6, f3 en f5. Antwoorden kan door een stuk te verplaatsen, een veld aan te wijzen of met een ander afgesproken hulpmiddel. De acht bestemmingen volgen uit de loopregel van het paard, niet uit een verborgen sociale vaardigheid.
 
-De beschikbare gegevens suggereren dat schaken, in een aangepast kader, kunnen:
+Iemand kan willen vergelijken met een paard op a1, dat dan alleen b3 en c2 heeft. Stoppen na één veld mag ook. Het gekozen doel is een zet begrijpen; dat de oefening af is, betekent niet dat de aandacht in het algemeen is verbeterd. Een fout kan komen door een onduidelijke opdracht of slecht leesbaar materiaal, niet alleen door het leren zelf.
 
-- **Sociale angst verminderen** door een voorspelbare en gestructureerde interactiecontext te bieden.
-- **Bepaalde executieve functies verbeteren** (planning, inhibitiecontrole, flexibiliteit) door herhaalde training.
-- **Zelfvertrouwen versterken** door een toegankelijk en sociaal gewaardeerd expertisegebied te bieden.
-- **Banden creëren** met leeftijdsgenoten die dezelfde passie delen, via clubs of toernooien.
+### Samen zoeken in plaats van snelheid te beoordelen
 
-### Wat schaken niet kunnen doen
+Stel een paardtocht voor van a1 naar d4 in twee zetten. Er zijn hier twee wegen: a1-b3-d4 en a1-c2-d4. Je kunt de eerste sprong tonen en de tweede laten zoeken, of met z'n tweeën werken. Zeg erbij dat het een gezamenlijke puzzel is, zonder klassement en zonder dat snel antwoorden moet.
 
-Schaken vervangt geen [multidisciplinaire zorg](https://nl.wikipedia.org/wiki/Autisme#Behandeling) met logopedie, ergotherapie, aangepaste psychologische en pedagogische begeleiding. Schaken presenteren als wondermiddel voor therapie zou oneerlijk en zelfs gevaarlijk zijn, omdat het families kan afleiden van echt noodzakelijke zorg.
+Dit voorbeeld maakt een didactisch onderscheid zichtbaar: door hulp te geven laat je niemand "zakken voor de test", want je neemt geen klinisch examen af. Noteer welke hulp je gaf alleen als dat helpt om de volgende sessie voor te bereiden. Leg geen onnodige persoonlijke details vast en duid niet elke aarzeling als een symptoom.
 
-De nuance is essentieel: schaken zijn een formidabele *aanvulling* op een integrale begeleiding. Nooit een vervanging.
+### Een partij voorbereiden met duidelijke keuzes
 
-![Vergelijkende tabel: wat schaken kunnen bieden aan autistische mensen (minder angst, executieve functies, zelfvertrouwen) versus wat ze niet vervangen (logopedie, ergotherapie, psychologische begeleiding).](/images/echecs-autisme-05-complement-pas-therapie.svg)
+Leg voor een recreatieve partij de mogelijkheden uit: met of zonder klok, of je om uitleg mag vragen, hoe een pauze werkt en hoe je aangeeft dat je wilt stoppen. Gebruik je een vereenvoudigde regel of mag een zet worden teruggenomen, zeg dat dan tegen beide spelers. Een toegankelijke regel blijft een gedeelde regel; niemand mag achteraf ontdekken dat hij volgens andere verwachtingen speelde.
 
-## 64 velden, een gemeenschappelijke taal zonder te wissen wie je bent
+Een partner hoeft niet steeds slechter te spelen. Hij kan wel uitleggen hoeveel hulp hij geeft, een evenwichtige stelling voorstellen of na de partij commentaar geven als daar behoefte aan is. Ieders interesse en waardigheid tellen evenzeer als het aantal overwinningen.
 
-Het schaakbord wist autisme niet uit. Dat is ook niet zijn doel. Het biedt gewoon een gemeenschappelijke taal. Een ontmoetingsruimte waar atypische en neurotypische geesten tegenover elkaar kunnen zitten, gelijkwaardig, en elkaar begrijpen via de verplaatsing van een paard of het offer van een dame.
+## Als aanpassen niet genoeg is: bekijk de omgeving
 
-In deze wereld van 64 velden verdwijnen de impliciete regels. Wat overblijft is de koude schoonheid van een perfecte logica, toegankelijk voor iedereen die bereid is haar wetten te leren. En dat is op zich een zeldzame en kostbare vorm van inclusie.
+Wordt een sessie moeilijk, vraag je dan af wat er is veranderd: meer lawaai, een andere opdracht, een nieuwe partner, vermoeidheid die iemand heeft aangegeven. Dat zijn hypothesen over de organisatie die je met de deelnemer controleert; je leidt er geen medische oorzaak uit af. Het antwoord kan een pauze zijn, een rustigere ruimte of een andere activiteit.
 
-Als er één zin moet blijven hangen: schaken kunnen een formidabel kader zijn, nooit een **etiket**, nooit een vervanging voor serieuze begeleiding wanneer die nodig is.
+Denk ook aan de gewone toegang tot de club. Wie ontvangt nieuwe leden? Bij wie meld je een moeilijkheid? Zijn de regels op papier beschikbaar? Zulke vragen helpen verschillende groepen, zonder individuele verzoeken te laten verdwijnen. Inclusie is geen vast speciaal traject op basis van de diagnose; het gaat erom dat iemand zelf kan kiezen hoe hij meedoet en daarop kan terugkomen.
 
-Als je een autistisch persoon begeleidt die klikt met schaken: **korte sessies**, **stabiele plek**, **herhaalde regels**; noteer wat werkt (duur, puzzels tegenover vrij spel) om het te herhalen. Voor de link met meetbare cognitie voorbij ASS, ga verder met [schaken en het brein](/nl/blog/schaken-en-het-brein/).
+Ten slotte kan een gezin of een begeleider vooruitgang willen meten. Benoem dan wat je werkelijk ziet: het paard herkennen, een voorkeur uitspreken, willen terugkomen. Wie over een klinisch effect of blijvende transfer buiten het spel wil spreken, heeft een andere methode nodig. Een geslaagde hobby hoeft geen behandeltaal te lenen om waarde te hebben.
 
----
+## Een mogelijke hobby, zonder geïmproviseerde diagnose of behandeling
+
+Je kunt Morphy, Fischer of een hedendaagse speler niet diagnosticeren op grond van speelstijl, afzondering of een biografie. De geschiedenis van de kampioenen toont niet aan dat autisme er oververtegenwoordigd is. Ook uit een passie voor openingen volgt geen diagnose.
+
+Getuigenissen van mensen die ervoor kiezen over hun ervaring te praten hebben hun plaats, als ze met hun toestemming worden toegeschreven en niet het hele spectrum moeten vertegenwoordigen. Een persoonlijk verhaal kan een ervaring beschrijven; het vervangt geen onderzoek en verplicht niemand om een succesvoorbeeld te worden.
+
+Schaken kan een zelfgekozen hobby blijven, met aanpassingen. Het vervangt geen ondersteuning in onderwijs, sociaal leven of gezondheid die iemand nodig heeft. De waarde kan liggen in spelen, ontdekken en een interesse delen, zonder dat er een therapeutisch effect hoeft te worden aangetoond.
+
+![Een zelfgekozen en aangepaste hobby kan naast de nodige ondersteuning bestaan; ze is geen behandeling en belooft geen klinisch voordeel.](/images/nl/echecs-autisme-05-complement-pas-therapie.svg)
+
+**Na het lezen:** bereid een eenvoudig voorstel voor en een toegankelijke manier om ja, nee of pauze te zeggen. Wil je verder nadenken over leren zonder iemand tot een profiel te herleiden, lees dan [de psychologie van de schaker](/nl/blog/psychologie-schaker/).

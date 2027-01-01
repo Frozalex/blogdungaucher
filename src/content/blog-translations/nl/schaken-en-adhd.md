@@ -1,161 +1,165 @@
 ---
-title: "Schaken en ADHD: waarom het schaakbord aandacht vasthoudt waar al het andere faalt"
+title: "Schaken en ADHD: een hobby om aan te passen, klinische voordelen nog niet aangetoond"
 excerpt: >-
-  ADHD is geen aandachtstekort: het is een inconsistente aandacht. Het schaakbord creëert de zeldzame
-  omstandigheden waarin dit brein op natuurlijke wijze zijn ankerpunt vindt.
-seoTitle: "Schaken en ADHD: waarom het schaakbord aandacht vasthoudt die school niet vasthoudt"
+  Schaken kan sommige mensen met ADHD boeien. Wat de onderzoeken werkelijk laten zien, waar hun grenzen liggen en hoe
+  je het spel aanpast zonder een behandeling te beloven.
+seoTitle: "Schaken en ADHD: onderzoek, grenzen en aangepast spelen"
 seoDescription: >-
-  ADHD en schaken: waarom het schaakbord de omstandigheden creëert waarin het ADHD-brein zich vanzelf ankert.
-  Onderzoek, praktische aanpassingen en gemeten voordelen.
+  Wat bewijzen de onderzoeken over schaken en ADHD? Voorlopige resultaten, klinische beperkingen en aanpassingen voor
+  een hobby die zorg niet vervangt.
 frSlug: echecs-et-tdah
 draft: false
 faq:
-  - question: "Op welke leeftijd kan een kind met ADHD met schaken beginnen?"
+  - question: "Is schaken een bewezen behandeling voor ADHD?"
     answer: >-
-      De meeste clubs verwelkomen kinderen vanaf 6-7 jaar. Voor ADHD-profielen is een begin met
-      vereenvoudigde stukkenspelletjes op 5-6 jaar vaak beter geschikt dan meteen het volledige spel.
-      Het belangrijkste is dat elke sessie eindigt in een succeservaring, niet in frustratie.
-  - question: "Is online schaken geschikt voor ADHD?"
+      Nee. Op basis van de beschikbare gegevens kun je schaken niet voorstellen als zelfstandige behandeling of als
+      vervanging van zorg. De open pilotstudie uit 2016 is voorlopig en het gerandomiseerde onderzoek uit 2023 vond
+      geen significant voordeel op de primaire uitkomstmaat, een totaalscore voor executieve functies.
+  - question: "Op welke leeftijd kun je beginnen en hoelang moet je spelen?"
     answer: >-
-      Fysiek spel, met een aanwezige tegenstander en tastbare stukken, activeert meer zintuigen en
-      verankert de aandacht vaak beter dan een scherm. Het scherm voegt de afleiding van de interface,
-      meldingen en real-time statistieken toe, allemaal elementen die de verwachte voordelen kunnen
-      tegenwerken. Als het kind begint, heeft het fysieke bord de voorkeur.
-  - question: "Kunnen volwassenen met ADHD er ook baat bij hebben?"
+      Er is geen universele leeftijd of duur vastgesteld voor spelers met ADHD. Je kunt een paar stukken en een
+      eenvoudige opdracht aanbieden als het kind daar zin in heeft, en daarna bijsturen op basis van begrip,
+      vermoeidheid en plezier, zonder een therapeutische dosis op te leggen.
+  - question: "Is een fysiek bord beter dan online spelen?"
     answer: >-
-      Ja. ADHD verdwijnt niet op volwassen leeftijd: studies tonen aan dat 60 tot 80% van de gediagnosticeerde
-      kinderen op volwassen leeftijd nog steeds significante symptomen vertoont. De hier beschreven
-      neurobiologische mechanismen gelden voor elke leeftijd. Volwassenen met ADHD die schaken rapporteren
-      vaak dezelfde verankeringseffecten van de aandacht, met daarbovenop de dimensie van intellectuele
-      uitdaging en socialisatie in een gestructureerd kader.
-  - question: "Bevelen artsen schaken aan voor ADHD?"
+      Beide vormen kunnen passen, afhankelijk van de persoon en de situatie. De besproken onderzoeken tonen geen
+      algemene voorsprong van het fysieke bord aan. Op een scherm kun je meldingen beperken en een moment afspreken om
+      te stoppen.
+  - question: "Kan een kind dat zich bij schaken sterk concentreert ADHD hebben?"
     answer: >-
-      Niet systematisch, bij gebrek aan voldoende robuust bewijs om schaken op te nemen in officiële
-      klinische aanbevelingen. Maar veel gespecialiseerde psychiaters en psychologen noemen het als
-      relevante aanvulling, met name voor kinderen bij wie medicatie alleen niet volstaat of door de
-      ouders wordt geweigerd.
+      Ja. Interesse in een activiteit volstaat niet om ADHD uit te sluiten. De diagnose berust op een klinische
+      beoordeling van aanhoudende symptomen en hun gevolgen in meerdere situaties, niet op de duur van een partij.
+  - question: "Kunnen volwassenen schaken om beter met hun ADHD te leven?"
+    answer: >-
+      Ze kunnen schaken waarderen als hobby en als gelegenheid om anderen te ontmoeten. Een afname van symptomen of
+      transfer naar het werk kun je niet garanderen. Aanhoudende problemen en beslissingen over behandeling horen bij
+      een zorgprofessional.
+heroImageAlt: Een kompasnaald, vermenigvuldigd in bewegingsonscherpte, komt op één punt tot rust.
 ---
 
-Luca is 10 jaar. Zijn juf zegt dat hij niet in staat is langer dan twee minuten geconcentreerd te blijven. Hij luistert niet, hij stoort, hij maakt zelden een oefening af. Zijn ouders hebben bijles geprobeerd, sportactiviteiten, hardop voorlezen. Niets houdt stand.
+Een kind kan moeite hebben om een schooloefening af te maken en zich toch lang voor een schaakstelling interesseren. Dat verschil verdient nieuwsgierigheid, maar het is geen medisch bewijs. Het toont niet aan dat er geen ADHD is en evenmin dat het spel een therapeutisch effect heeft.
 
-Sinds hij op woensdagavond schaakt bij de club in de buurt, is er iets veranderd. Hij kan 45 minuten voor een schaakbord blijven zitten zonder dat iemand hem eraan hoeft te herinneren dat hij daar is om te spelen. Zijn ouders, aanvankelijk ongelovig, zijn gaan observeren wat er tijdens die sessies gebeurt: geen telefoon, geen lawaai, een stilte die hij zelf produceert, geconcentreerd op de 64 velden voor hem.
+Schaken kan voor sommige mensen met ADHD een plezierige hobby en een plek voor ontmoeting zijn. Voor anderen is het moeilijk, vermoeiend of weinig aantrekkelijk. Hier lees je wat het onderzoek er werkelijk over laat zeggen en hoe je een manier van spelen aanbiedt die deze verschillen respecteert.
 
-De juf, toen ze het haar vertelden, haalde haar schouders op: *"Dat komt omdat het een spel is. De lessen zouden ook zo stimulerend moeten zijn."* Ze heeft niet helemaal ongelijk. Maar dat antwoord gaat voorbij aan iets preciezers.
+## Wisselende aandacht maakt de moeilijkheden niet ongedaan
 
-Dit is geen magie. Dit is neurobiologie.
+ADHD, de aandachtstekortstoornis met of zonder hyperactiviteit, is een ontwikkelingsstoornis waarbij onoplettendheid, hyperactiviteit en impulsiviteit kunnen samengaan. Volgens het [NIMH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) berust de diagnose op aanhoudende symptomen die het functioneren in meerdere situaties verstoren, met een passende beoordeling.
 
-## Wat ADHD werkelijk met aandacht doet (en waarom het systematisch verkeerd wordt begrepen)
+[In een spel opgaan](/nl/blog/hyperfocus-schaken/) volstaat dus niet om ADHD uit te sluiten. Omgekeerd kun je de diagnose niet stellen omdat iemand op zijn stoel beweegt, snel speelt of een stuk vergeet. Een begeleider kan beschrijven wat hij ziet; hij vervangt de klinische beoordeling niet.
 
-Het eerste misverstand dat rechtgezet moet worden, zit in de naam. [Aandachtstekortstoornis met of zonder hyperactiviteit](https://nl.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder) (ADHD) heet "aandachtstekort", maar dat is niet wat de betrokkenen ervaren.
+Schaken doet een beroep op het werkgeheugen, op planning en op het vermogen een beweging te onderbreken om een dreiging te onderzoeken. Maar dat je een functie tijdens een spel gebruikt, toont niet aan dat ze blijvend verbetert, en ook niet dat de vooruitgang overgaat op huiswerk, werk of het dagelijks leven.
 
-Luca kan een uur lang een hele stad bouwen in Lego. Hij kan twee uur lang dezelfde YouTube-video kijken zonder af te haken. Het is niet dat hij geen aandacht heeft: hij slaagt er niet in die te richten op wat de schoolomgeving van hem vraagt.
+![Functies die je tijdens het spel gebruikt: inhibitie, werkgeheugen, flexibiliteit en planning; dat gebruik bewijst geen individueel tekort en geen therapeutisch effect.](/images/nl/echecs-tdah-01-fonctions-executives.svg)
 
-[Russell Barkley](https://en.wikipedia.org/wiki/Russell_Barkley), een van de meest geciteerde onderzoekers in de literatuur over ADHD, herformuleerde deze stoornis al in 1997. Voor hem is ADHD geen aandachtsprobleem: het is een tekort aan executieve functies.
+## Geen magische brandstof, geen test van wilskracht
 
-> **Barkley RA.** (1997). *Behavioral inhibition, sustained attention, and executive functions: Constructing a unifying theory of ADHD.* Psychological Bulletin, 121(1), 65-94.
+Wie ADHD voorstelt als een simpel gebrek aan dopamine dat het schaakbord zou aanvullen, geeft een te stellige en te eenvoudige verklaring. Uit interesse voor een taak kun je niemands neurotransmitters meten, en de hier aangehaalde onderzoeken tonen niet aan dat schaken iets aan de dopamine corrigeert.
 
-De executieve functies omvatten de remming van impulsieve reacties (weerstand bieden aan een directe impuls), het werkgeheugen (meerdere informatie tegelijk in gedachten houden), mentale flexibiliteit (van plan veranderen wanneer de context verandert), en langetermijnplanning (de gevolgen op meerdere zetten afstand zien).
+Je kunt wel zien dat een concrete stelling, een begrijpelijk doel of een vriendelijke tegenstander een sessie boeiender maakt. Dat zijn aanknopingspunten om de omgeving aan te passen, geen bewijs voor een bepaald biologisch mechanisme. Ons artikel over [dopamine en schaken](/nl/blog/dopamine-en-schaken/) gaat verder in op dit onderwerp.
 
-![De vier executieve functies volgens Barkley (1997): inhibitie, werkgeheugen, flexibiliteit, planning, elk aangetast bij ADHD en aangesproken bij elke zet aan het schaakbord.](/images/echecs-tdah-01-fonctions-executives.svg)
+Het zou onrechtvaardig zijn om te concluderen: "Je kunt je bij schaken concentreren, dus je zou dat overal kunnen als je maar wilde." Eisen, omgeving en vermoeidheid verschillen per activiteit. Plezier in het spel verandert een moeilijkheid op school niet in onwil.
 
-Deze vier functies zijn precies degene die schaken bij elke zet, in elke partij, gedurende de hele sessie aanspreekt. (De dimensie concentratie zal het onderwerp zijn van een aparte analyse, binnenkort op de blog.) De parallel is rechtstreeks.
+![Betrokkenheid kan verschillen per taak en situatie; dat verschil meet geen dopamine en toont niet aan dat het spel ADHD corrigeert.](/images/nl/echecs-tdah-02-dopamine-stimulation.svg)
 
-## De biologie achter de inconsistentie
+## Wat de onderzoeken over schaken en ADHD laten zien
 
-Waarom functioneert het ADHD-brein zo verschillend afhankelijk van de activiteit? [Xavier Castellanos](https://en.wikipedia.org/wiki/F._Xavier_Castellanos) en Rosemary Tannock publiceerden in 2002 een referentie-overzicht over de neurobiologie van ADHD dat een precieze verklaring geeft.
+### De open pilotstudie uit 2016
 
-> **Castellanos FX & Tannock R.** (2002). *Neuroscience of attention-deficit/hyperactivity disorder: The search for endophenotypes.* Nature Reviews Neuroscience, 3, 617-628.
+Blasco-Fontecilla en collega's namen 44 kinderen van 6 tot 17 jaar op in een programma van 11 weken. De beoordelingen door de ouders verbeterden na het programma. Maar het onderzoek was open en had geen vergelijkingsgroep; sommige kinderen kregen al een behandeling. Je kunt de verandering dus niet toeschrijven aan schaken in plaats van aan verwachtingen, begeleiding of andere veranderingen. De auteurs vragen zelf om beter gecontroleerd onderzoek.
 
-De tekorten aan dopamine en noradrenaline in het ADHD-brein treffen specifiek de beloning- en remmingscircuits. Deze circuits reageren verschillend afhankelijk van het type stimulatie. Een abstracte taak met een verre beloning (een les leren voor een examen over drie weken) activeert deze circuits zwak. Een activiteit met onmiddellijke beloning (elke zet verandert de stelling zichtbaar en onherroepelijk), met perfect stabiele regels en een tastbare inzet (deze partij nu winnen of verliezen), activeert ze veel sterker.
+### Het gerandomiseerde onderzoek uit 2023
 
-Het is niet dat Luca lui is. Het is dat zijn brein een brandstof nodig heeft die de school, in haar huidige vorm, hem vaak niet levert.
+Een later onderzoek verdeelde 104 deelnemers van 12 tot 22 jaar over een cognitieve videogame, elektronische schaakoefeningen en een controlegroep. Deze activiteiten kwamen boven op een al ingestelde medicamenteuze behandeling. De primaire uitkomstmaat, de totaalscore voor executieve functies op de BRIEF-2, liet geen significant voordeel tussen de groepen zien; de door ouders ingevulde schalen SNAP-IV en Conners evenmin.
 
-![Neurobiologische vergelijking: het ADHD-brein reageert zwak op de verre beloning van een abstracte schooltaak en sterk op de onmiddellijke feedback van een zichtbare schaakzet.](/images/echecs-tdah-02-dopamine-stimulation.svg)
+De gunstige signalen op enkele andere maten blijven verkennend: gemengde resultaten, veel toetsen, uitval en geen blindering. Het tijdschrift waarschuwt ook dat het onderzoek achteraf is geregistreerd. Deze resultaten onderbouwen schaken niet als zelfstandige behandeling en zijn ook geen voorschrift voor gewone clubavonden.
 
-**De zin die de ouders van Luca hebben onthouden:** *Het ADHD-brein heeft geen gebrek aan brandstof. Het heeft de juiste brandstof op het juiste moment nodig.*
+## Wat een schaakbord als kader kan bieden
 
-## Waarom het schaakbord gunstige omstandigheden creëert (en niet zomaar willekeurige omstandigheden)
+**Een zichtbaar doel.** "Zoek uit hoe je dit stuk beschermt" kan concreter zijn dan "verbeter je concentratie". Je kunt een korte taak afspreken zonder te vragen dat iemand een hele partij tot een goed einde brengt.
 
-Er bestaan tientallen activiteiten die in theorie kinderen met ADHD zouden kunnen helpen. Videogames hebben ook onmiddellijke feedback. Sport heeft ook regels en inzet. Waarom neemt schaken een bijzondere plaats in?
+**Duidelijke instructies.** De zet van één stuk voordoen en daarna nagaan of de uitleg is begrepen, voorkomt dat uitleg zich opstapelt. Het spel heeft sociale gewoonten die je moet uitleggen: op je beurt wachten, om een pauze vragen, commentaar geven zonder te kleineren.
 
-**1. Onmiddellijke feedback en zichtbare gevolgen.** Elke zet verandert de stelling op een concrete, zichtbare en onherroepelijke manier. Er is geen dubbelzinnigheid over "heb ik iets gedaan?". Het brein ontvangt bij elke actie een duidelijk signaal.
+**Een afgesproken begin en einde.** Eén stelling om op te lossen, enkele zetten of een kleine partij kan een hele sessie vormen. De klok is niet verplicht; voor sommigen voegt die vooral druk toe.
 
-**2. Perfect stabiele regels.** Het paard springt in een L-vorm. Altijd. Zonder uitzondering. Zonder nuance. De sociale en schoolse wereld zit vol impliciete, evoluerende en niet aangekondigde regels: een belangrijke bron van stress en verwarring voor ADHD-breinen. Het schaakbord is het exacte tegenovergestelde: de regels zijn volledig, openbaar, stabiel, en hangen van geen enkele sociale interpretatie af.
+**Een gekozen relatie.** Een geduldige partner kan samen zoeken in plaats van voortdurend het niveau te testen. Competitie past bij sommige spelers, terwijl anderen liever samen problemen oplossen.
 
-**3. Begrensde temporele structuur.** Een partij heeft een identificeerbaar begin en einde. De taak is niet "open" zoals een huiswerk waarvan je het einde niet ziet. Ze eindigt op natuurlijke wijze, wat aanzienlijk helpt voor breinen die moeite hebben met het omgaan met verre deadlines.
+**Ruimte om te proberen.** Je kunt iemand uitnodigen naar dreigingen te kijken voordat hij een stuk aanraakt. Die herinnering is een hulpmiddel bij het spel; ze bewijst niet dat impulsiviteit buiten het bord wordt behandeld.
 
-**4. Begrensde sociale betrokkenheid.** Tegen iemand spelen creëert een niveau van sociale aandacht, de wens om de tegenstander niet "los te laten", wat een krachtige motor is voor mensen die moeite hebben om de inspanning in solitaire taken vol te houden. In tegenstelling tot gewone sociale interacties is deze interactie volledig omkaderd: er hoeven geen gezichtsuitdrukkingen, ondertonen of impliciete regels geïnterpreteerd te worden. Er is alleen de stelling.
+![Mogelijke aanpassingen: zichtbaar doel, duidelijke instructies, afgesproken duur, geduldige partner en de mogelijkheid om te pauzeren, afgestemd op de persoon.](/images/nl/echecs-tdah-03-echiquier-conditions.svg)
 
-**5. Inhibitie als centrale vaardigheid.** Bij schaken is weerstand bieden aan het slaan van een schijnbaar gratis stuk om te berekenen of het een val is, een vorm van directe training van inhibitie. Deze executieve functie is precies degene die het meest tekortschiet bij ADHD. Het schaakbord spreekt haar tientallen keren per partij aan, in een context waarin de inzet reëel is maar de gevolgen goedaardig blijven.
+## Beginnen zonder van de hobby een beproeving te maken
 
-![De vijf omstandigheden van het schaakbord die de betrokkenheid van het ADHD-brein bevorderen: onmiddellijke feedback, stabiele regels, begrensde structuur, omkaderd sociaal contact, getrainde inhibitie.](/images/echecs-tdah-03-echiquier-conditions.svg)
+Vraag eerst of de persoon het wil proberen. Deze onderzoeken geven geen universele leeftijd of optimale duur voor alle spelers met ADHD. Een slagspelletje met een paar stukken kan genoeg zijn om het bord te ontdekken; het volledige spel kan later komen, als de interesse blijft.
 
-## Wat het onderzoek zegt (en wat het nog niet zegt)
+Hier is een voorbeeld van een sessie om aan te passen, geen therapeutisch protocol: kies samen een kleine taak, probeer een stelling, bespreek een interessante zet en beslis dan of je doorgaat of pauzeert. Het doel kan simpelweg zijn dat je een prettig moment hebt gehad, zonder ratingdoel.
 
-Het is nodig eerlijk te zijn over de stand van de wetenschappelijke literatuur: grootschalige studies met controlegroep en strikte diagnostische criteria, specifiek over het kruispunt schaken-ADHD, zijn nog zeldzaam. Dit precieze kruispunt heeft nog niet dezelfde bewijsbasis als andere interventies.
+Neem telkens één moeilijkheid weg: te veel stukken, te veel lawaai, een lange uitleg, een te ervaren tegenstander. Laat ruimte om op te staan of later verder te gaan. Een sessie die stopt is geen moreel falen en hoeft niet door te gaan tot er een overwinning is.
 
-Wat wel gedocumenteerd is:
+## Bord, scherm en beweging
 
-Interventieprogramma's op scholen, met name in India, Armenië en Argentinië, hebben schaken geïntegreerd in klassen met kinderen met een ADHD-profiel. Leerkrachten rapporteren regelmatig waargenomen verbeteringen van de aandacht en het beheer van impulsen in de context van het spel. Deze observaties zijn geen gecontroleerde studies, maar ze zijn consistent en terugkerend.
+Met een fysiek bord kun je stukken vastpakken en met iemand ter plekke spelen. Een digitale omgeving kan praktisch toegankelijker zijn of een beschikbare partner opleveren. Geen van de besproken onderzoeken toont aan dat het bord voor alle mensen met ADHD beter is dan het scherm.
 
-[Sala en Gobet](https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00745/full) (2016) publiceerden een meta-analyse over het effect van schaken op schoolresultaten en cognitieve vaardigheden in het algemeen. Hun conclusie is genuanceerd: de voordelen zijn matig maar reëel voor cognitieve vaardigheden die direct door de praktijk worden aangesproken. De winst in wiskunde en lezen is beperkter dan gehoopt, maar de planningsvaardigheden en inhibitiecontrole verbeteren.
+Op een scherm kun je meldingen uitzetten, één activiteit kiezen en een moment afspreken om te stoppen. Volgen snelle partijen elkaar op ten koste van slaap, verplichtingen of plezier, dan is het belangrijker het kader te herzien dan punten te winnen. Deze voorzorgen tonen niet aan dat online spelen een bepaalde stoornis veroorzaakt.
 
-> **Sala G & Gobet F.** (2016). *Do the benefits of chess instruction transfer to academic and cognitive skills? A meta-analysis.* Frontiers in Psychology, 7, 645.
+Schaken hoeft sport ook niet te vervangen. Beide activiteiten stellen andere uitdagingen; een rangschikking naar vermeende werkzaamheid tegen ADHD is hier niet onderbouwd. Kies op basis van zin, toegang en behoeften, en houd ruimte voor beweging.
 
-De redelijke conclusie: de neurobiologische mechanismen pleiten duidelijk voor een voordeel bij het ADHD-profiel. Het directe bewijs is veelbelovend maar nog in opbouw. Dat is geen reden om te wachten met testen.
+![Even wachten voor een zet is een mogelijke instructie tijdens een partij; het toont geen transfer naar het dagelijks leven aan en geen voorsprong van schaken op sport.](/images/nl/echecs-tdah-04-inhibition-sport-echecs.svg)
 
-## Het verband met impulsiviteit: wat het schaakbord leert dat sport niet leert
+## Kijk naar de ervaring in plaats van transfer te beloven
 
-Een legitieme vraag: doet sport niet hetzelfde? Het heeft duidelijke regels, een directe inzet, een begrensde structuur.
+Om te weten of het kader past, stel je eenvoudige vragen: wil de speler terugkomen? Begrijpt hij de uitleg? Kan hij om een pauze vragen? Blijven de ontmoetingen prettig? Deze observaties helpen de hobby bij te sturen, maar vormen geen klinisch onderzoek.
 
-Het verschil zit in de aard van de aangesproken inhibitie. Bij voetbal is de goede beslissing vaak de snelle beslissing: zien, beslissen, schieten. Een impuls remmen bij voetbal komt soms neer op dribbelen wanneer je zou moeten passen, een reëel leerproces, maar van een andere aard.
+Merkt een gezin een verandering op school of thuis, dan kan het dat melden aan de professional die het kind begeleidt. Houd ook rekening met andere veranderingen: behandeling, ondersteuning op school, slaap, gezinssituatie. Een stijging van de Elo-rating meet geen afname van ADHD-symptomen.
 
-Bij schaken is de goede beslissing bijna altijd de trage beslissing: zien, de impuls van de eerste zet die evident lijkt afremmen, berekenen, dan beslissen. Elke partij is een lange reeks gelegenheden waarbij de impuls onderdrukt moet worden om de reflectie haar werk te laten doen.
+## En volwassenen?
 
-![Vergelijking van inhibitie bij sport en schaken: bij voetbal is de snelle beslissing vaak juist, bij schaken moet je bijna altijd de eerste evidente zet afremmen om te berekenen.](/images/echecs-tdah-04-inhibition-sport-echecs.svg)
+ADHD kan op volwassen leeftijd blijven bestaan. Een volwassene kan plezier hebben in een club, een dagelijkse puzzel of een partij onder vrienden, zonder dat je een voordeel voor de organisatie van het werk of voor de symptomen kunt garanderen. De resultaten van een klein onderzoek bij jongeren gelden niet vanzelf voor alle leeftijden.
 
-Voor een kind met ADHD wiens centrale probleem impulsiviteit is, is dit verschil fundamenteel.
+Ook volwassenen hebben het recht om schaken niet leuk te vinden. Een passende activiteit is er een die een plek heeft in iemands leven, niet een die de omgeving als correctieoefening oplegt. Onze adviezen over [concentratie](/nl/blog/concentratie-schaken/) gaan over het spelen zelf, niet over een behandeling van ADHD.
 
-Ditzelfde cognitieve profiel, moeite met inhibitie, behoefte aan een stabiel kader, gevoeligheid voor onmiddellijke beloningen, komt terug in andere contexten waar schaken gedocumenteerde effecten heeft laten zien, met name in gevangenissen.
+## Welke plaats naast de zorg?
 
-## De grenzen: wat schaken niet kan doen
+De [NICE-aanbevelingen NG87](https://www.nice.org.uk/guidance/ng87/chapter/recommendations) beschrijven zorg op maat: informatie, aanpassingen in de omgeving, begeleiding en behandelingen naargelang leeftijd, moeilijkheden en klinische situatie. Je kunt er schaken niet mee voorstellen als een onderbouwd alternatief voor die zorg.
 
-Het zou oneerlijk zijn het schaakbord voor te stellen als een oplossing voor ADHD. Enkele belangrijke voorzorgsmaatregelen:
+Vraag bij aanhoudende moeilijkheden die school, werk of relaties verstoren om een professionele beoordeling. Verander een behandeling niet op grond van een goede of slechte periode aan het bord. Een club kan mensen ontvangen, zich aanpassen en het plezier van leren delen; ze hoeft geen genezing te beloven om waardevol te zijn.
 
-**[Hyperfocus](/nl/blog/hyperfocus-schaken/) is geen genezing.** Als Luca 45 minuten aan het schaakbord blijft, is dat niet omdat zijn ADHD "verdwenen" is. Het is omdat de taak aan alle voorwaarden voor zijn betrokkenheid voldoet. De terugkeer naar andere contexten, de wiskundeles de volgende ochtend, kan net zo moeilijk zijn als voorheen. Het schaakbord traint het brein niet grondig opnieuw; het creëert gunstige omstandigheden waarin het brein anders kan functioneren.
+## Begrijpen wat in het gerandomiseerde onderzoek wordt vergeleken
 
-**Niet alle ADHD-profielen reageren op dezelfde manier.** ADHD omvat zeer uiteenlopende profielen: overwegend onoplettend, overwegend hyperactief-impulsief, en gecombineerd. Zeer hyperactieve kinderen kunnen de traagheid van een volledige partij in het begin frustrerend vinden. Aanpassing (kortere partijen, vereenvoudigd formaat, leren via geïsoleerde stukken) is vaak nodig.
+In het [JMIR-onderzoek uit 2023](https://games.jmir.org/2023/1/e39874/) is de schaakactiviteit geen gewoon clublidmaatschap: ze hoort bij een vastgelegde training, boven op een al gestabiliseerde behandeling. De deelnemers worden over drie condities verdeeld. De hoofdanalyse gaat over de verandering op een oudervragenlijst over executieve functies; dat is geen test van de Elo-rating en ook geen observatie van plezier tijdens de sessie.
 
-**Schaken vervangt geen gespecialiseerde begeleiding.** Medicatie (waarvan de werkzaamheid voor executieve functies tot de best gedocumenteerde in de geneeskunde behoort), cognitieve gedragstherapie en schoolaanpassingen blijven de behandelingen met de sterkste wetenschappelijke basis. Schaken kan een waardevolle aanvulling en een positieve ruimte zijn, geen vervanging.
+Dat er op deze maat geen significant verschil is, bewijst niet dat niemand het spel leuk vond of iets leerde. Het betekent dat dit resultaat de hypothese van een gemeten klinische verbetering niet overtuigend bevestigt. Omgekeerd mag je de hele behandeling niet werkzaam noemen op grond van een signaal op één subschaal. Het onderscheid tussen de primaire uitkomstmaat en verkennende resultaten beschermt tegen het uitkiezen van alleen gunstige conclusies.
 
-**Daria Kuss** ([Nottingham Trent University](https://en.wikipedia.org/wiki/Nottingham_Trent_University)) heeft aangetoond hoe angst, depressie of ADHD kunnen aanzetten tot activiteiten met hyperstimulatie, wat gedeeltelijk de bijzondere kwetsbaarheid van ADHD-profielen voor bepaalde vormen van overmatig gebruik van online spellen verklaart.
+Het artikel vermeldt dat het onderzoek achteraf is geregistreerd en welke beperkingen dat aan de interpretatie stelt. Dat is belangrijke methodologische informatie, geen beschuldiging van verzonnen resultaten. Een onderzoek kan echt en nuttig zijn en toch niet volstaan voor een algemeen voorschrift.
 
-## Praktische tips om schaken aan te passen aan het ADHD-brein
+## Een hulpmiddel bij het spel kan nuttig zijn zonder bewezen therapeutisch effect
 
-Als je ouder, leerkracht of speler met ADHD bent, veranderen enkele aanpassingen alles:
+Een visueel houvast aanbieden, een uitleg vereenvoudigen of meldingen beperken kan een activiteit toegankelijker maken. Je kunt tot zulke aanpassingen besluiten omdat ze op een concrete vraag antwoorden, zonder op bewijs van genezing te wachten. Het doel is dan dat iemand onder betere omstandigheden kan spelen.
 
-**Begin met geïsoleerde stukkenspelletjes**, niet met een volledige partij. "Koning tegen pionnen", "mat op de achterste rij zetten": één regel, één doel, maximaal 10 minuten. De complexiteit van het volledige spel kan overweldigend zijn voor een kind dat de basispatronen nog niet heeft.
+Hier volgt een **fictief scenario voor een workshop**, aan te passen met de deelnemer. De opdracht is een schaak te herkennen en dan de drie soorten mogelijke antwoorden te noemen: de koning verplaatsen, het aanvallende stuk slaan of een stuk ertussen plaatsen wanneer de aard van het schaak dat toelaat. Niemand hoeft een hele opening te onthouden. Een kaart kan deze opties tonen en als geheugensteun dienen.
 
-**Gebruik meteen een klok**: de tijdsdruk creëert een extern urgentiesignaal dat helpt de aandacht vast te houden. Een klok van 5 minuten per speler legt een ritme op en maakt de tijd zichtbaar, ADHD-breinen hebben vaak moeite met het waarnemen van verstrijkende tijd.
+Daarna moet je de stelling controleren: een schaak van een paard kun je niet opheffen door er iets tussen te plaatsen, en bij dubbelschaak moet de koning een reglementaire zet doen. De geheugensteun vervangt het leren van de regels dus niet. Iemand kan het lijstje kennen en toch één antwoord missen; daarmee meet je geen klinische impulsiviteit.
 
-**Waardeer het proces, niet het resultaat**: "Je hebt goed afgeremd en gekeken of het een val was voordat je sloeg" is beter dan "je hebt gewonnen". Geslaagde inhibitie verdient het expliciet benoemd en beloond te worden.
+Deze kleine oefening heeft een precies doel: de antwoorden op een schaak begrijpen. Je kunt haar met hulp goed maken en daarna een andere stelling proberen. Blijft het hulpmiddel nodig, dan mag het in de workshop blijven. Niemand is verplicht een nuttig hulpmiddel weg te halen om te laten zien dat iemand "vooruit is gegaan".
 
-**Korte en regelmatige sessies**: 20 minuten drie keer per week zijn waarschijnlijk effectiever dan een uur één keer per week. Regelmaat consolideert cognitieve patronen; overmatige lengte put uit.
+## Speler, gezin en begeleider op één lijn brengen
 
-**Vermijd grote toernooizalen in het begin**: het omgevingsgeluid, de bewegingen in de zaal, de sociale druk van een toernooi kunnen precies de verwachte voordelen tegenwerken. Een rustige omgeving met één vertrouwde tegenstander is een beter startpunt.
+Een kind kan zin hebben om te spelen terwijl een volwassene vooral op beter huiswerk hoopt. Leg die verwachtingen liever open op tafel. De begeleider kan een aangepast onthaal en aangepaste lessen beloven; een klinische of schoolse verandering die niet is aangetoond, kan hij niet garanderen.
 
----
+Kies met de persoon een manier om een pauze te vragen of aan te geven dat een uitleg te lang is. Spreek af wat er dan gebeurt: wachten, anders uitleggen, van taak veranderen of stoppen. Een pauzemogelijkheid is moeilijk te gebruiken als ze daarna als gebrek aan wilskracht wordt behandeld.
 
-### Samenvatting in een tabel
+Bespreek voor een toernooi de regels en de verzoeken om aanpassingen vooraf met de organisatie. Een aanpassing in een workshop geldt niet vanzelf in de competitie. Zo voorkom je dat een speler de beperkingen pas ontdekt op het moment dat hij moet spelen.
 
-| Aspect | Wat het onderzoek zegt |
-| --- | --- |
-| ADHD en executieve functies | Barkley (1997): ADHD is een tekort aan inhibitie en planning, geen eenvoudig gebrek aan aandacht. |
-| Neurobiologie | Castellanos & Tannock (2002): dopaminerge tekorten in de beloningscircuits, effectiever geactiveerd door activiteiten met onmiddellijke feedback en stabiele regels. |
-| Waarom schaken "aanslaat" | Onmiddellijke feedback, stabiele regels, duidelijke inzet, bij elke zet aangesproken inhibitie: de exacte voorwaarden voor betrokkenheid van het ADHD-brein. |
-| Direct bewijs schaken-ADHD | Veelbelovend maar beperkt. Schoolprogramma's rapporteren waargenomen voordelen; gecontroleerde studies ontbreken nog. |
-| Wat schaken niet kan doen | Het "geneest" ADHD niet en vervangt geen medische of psychologische begeleiding. Hyperfocus aan het schaakbord is geen bewijs van genezing. |
+## Wat noteer je om de hobby bij te sturen?
 
----
+Eenvoudig bijhouden kan gaan over de gekozen vorm, nuttige hulpmiddelen, de zin om terug te komen en de obstakels. Schrijf concrete observaties op: "vroeg om een geschreven uitleg", "speelde liever zonder klok". Daarmee bereid je de volgende sessie voor zonder een informeel klinisch dossier aan te leggen.
 
-**Na het lezen:** **korte** sessies (20 minuten), **hetzelfde** wekelijkse moment, **fysiek** bord bij voorkeur; vermijd grote lawaaierige zalen in het begin. Aanvulling op medische of psychologische begeleiding, geen vervanging.
+Vergelijk een kind niet automatisch met een ander kind, en een rustige sessie niet met een onrustigere. Partners, moeilijkheid en vermoeidheid kunnen verschillen. Ziet de omgeving een bredere ontwikkeling, dan hoort het gesprek daarover thuis bij de passende begeleiding, met eigen meetinstrumenten.
+
+Een geslaagde aanpassing kan er uiteindelijk voor zorgen dat mensen een hobby delen, ook als er geen effect op de symptomen is aangetoond. Die waarde is echt en hoeft geen medische belofte te worden. De speler houdt ook het recht om een andere hobby te kiezen.
+
+## Bronnen en beperkingen
+
+- **NIMH**, [Attention-Deficit/Hyperactivity Disorder: What You Need to Know](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know): institutionele uitleg over symptomen, beoordeling en zorg.
+- **NICE**, [Attention deficit hyperactivity disorder: diagnosis and management, NG87](https://www.nice.org.uk/guidance/ng87/chapter/recommendations): klinische aanbevelingen, te onderscheiden van een voorstel voor vrije tijd.
+- **Blasco-Fontecilla H. et al. (2016)**, [Efficacy of chess training for the treatment of ADHD: A prospective, open label study](https://adhd-chess.com/Content/docs/Efficacy-chess-treatment-ADHD-Blasco.pdf), *Revista de Psiquiatría y Salud Mental*, 9(1), 13-21: open pilotstudie, zonder gerandomiseerde vergelijking.
+- **Rodrigo-Yanguas M. et al. (2023)**, [gerandomiseerd onderzoek naar een cognitieve videogame en elektronische schaakoefeningen](https://games.jmir.org/2023/1/e39874/), *JMIR Serious Games*, 11, e39874, [doi:10.2196/39874](https://doi.org/10.2196/39874): aanvullende interventie, geen effect op de primaire totaalscore, methodologische beperkingen in het artikel beschreven.

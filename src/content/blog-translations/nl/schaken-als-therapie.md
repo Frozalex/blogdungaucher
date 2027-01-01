@@ -1,153 +1,137 @@
 ---
-title: "Schaken als therapie: wat het onderzoek zegt over het spel en de geestelijke gezondheid"
+title: "Schaken en mentale gezondheid: steunende activiteit of behandeling?"
 excerpt: >-
-  Van Italiaanse gevangenissen tot Engelse psychiatrische ziekenhuizen, van Amerikaanse rehabilitatieprogramma's tot
-  PTSS-behandelcentra: het schaakbord wordt in uiteenlopende contexten gebruikt als therapeutisch instrument. Wat de
-  studies werkelijk zeggen over deze toepassingen.
-seoTitle: "Schaken als therapie: PTSS, depressie, angst: wat het onderzoek zegt"
+  Het spel kan een afspraak, een leerproces en een ontmoeting bieden. Wie dat wil onderscheiden van een behandeling van
+  angst, depressie of posttraumatische stress, heeft passend bewijs nodig.
+seoTitle: "Schaken en mentale gezondheid: gebruik, onderzoek, grenzen"
 seoDescription: >-
-  Schaken en geestelijke gezondheid: studies over angst, depressie, PTSS, rehabilitatie in de gevangenis. Wat het
-  onderzoek zegt over het schaakbord als therapeutisch instrument.
+  Schaken, vrije tijd en mentale gezondheid: wat onderzoek en programma's laten zien, zonder een behandeling van
+  angst, depressie of trauma te beloven.
 frSlug: echecs-et-therapie
 draft: false
 faq:
-  - question: "Kan schaken depressie behandelen?"
+  - question: "Kan schaken een depressie behandelen?"
     answer: >-
-      De gegevens zijn veelbelovend maar voorlopig. De theoretische mechanismen zijn solide: schaken biedt duidelijke
-      doelen, een gevoel van bekwaamheid en beheersing, en een cognitieve absorptie die depressieve piekergedachten kan
-      onderbreken. Casestudies en enkele pilotstudies tonen voordelen. Maar grootschalige gerandomiseerde
-      gecontroleerde onderzoeken ontbreken nog. Schaken kan een nuttige aanvulling zijn op de behandeling van
-      depressie, geen vervanging van beproefde therapieën.
-  - question: "Wordt schaken gebruikt in PTSS-therapie?"
+      De besproken bronnen tonen niet aan dat een schaakprogramma depressie behandelt. Plezier hebben in een partij of een
+      activiteit weer oppakken is iets anders dan een klinisch effect vaststellen. De NICE-aanbevelingen beschrijven
+      passende zorg, te bespreken met een professional.
+  - question: "Geneest schaken posttraumatische stress?"
     answer: >-
-      In sommige programma's wel, met name in de Verenigde Staten voor militaire veteranen. Het belangrijkste
-      mechanisme is cognitieve absorptie: een veeleisende partij houdt de aandacht voldoende bezig om piekeren en
-      indringende traumatische gedachten te verminderen. Amerikaanse legercentra (VA) hebben schaken geïntegreerd in
-      hun therapeutische activiteitenprogramma's. Rigoureus onderzoek naar deze specifieke toepassing is nog beperkt.
-  - question: "Hoe wordt schaken gebruikt in de psychiatrie?"
+      Hier is geen eigen werkzaamheid van schaken bij PTSS vastgesteld. Het National Center for PTSD noemt onder meer
+      langdurige exposure, cognitieve verwerkingstherapie en EMDR als psychotherapieën die door de VA/DoD-aanbevelingen
+      worden ondersteund.
+  - question: "Bestaat er echt een onderzoek in de psychiatrie?"
     answer: >-
-      Historisch gezien wordt schaken sinds de 18e eeuw geïntegreerd in psychiatrische ziekenhuizen: de alienisten
-      schreven het voor om de tijd van patiënten te bezetten en te structureren. In de moderne psychiatrie wordt het
-      vooral gebruikt als socialisatie-instrument en voor cognitieve evaluatie (planning, flexibiliteit) op
-      opnameafdelingen, niet als hoofdbehandeling.
-  - question: "Helpt schaken kinderen met emotionele problemen?"
+      Ja. Demily en collega's publiceerden in 2009 een klein open onderzoek, zonder blindering, naar cognitieve tests bij
+      stabiele patiënten met schizofrenie. Je kunt het niet veralgemenen naar alle stoornissen en er geen behandeling op
+      grond van stoppen.
+  - question: "Onderbreekt een partij altijd het piekeren?"
     answer: >-
-      Ja, volgens meerdere studies. De studie van Marín et al. (2017, Mexico) toont een vermindering van
-      angstsymptomen bij kinderen van 8-12 jaar na 20 sessies. De mechanismen: de duidelijke regels van het schaakbord
-      zijn geruststellend voor kinderen in onzekerheid, het gevoel van bekwaamheid neemt snel toe, en de relatie met
-      de onderwijzende volwassene is gestructureerd en voorspelbaar.
-  - question: "Kun je schaken gebruiken in je eigen therapie zonder formeel programma?"
+      Nee. Opgaan in het spel kan beschrijven hoe je het ervaart, maar bewijst niet dat elke opdringende gedachte
+      verdwijnt. Je kunt tijdens een partij ook bezorgd blijven. Kijk wat bij je past zonder er een verplichting van te
+      maken.
+  - question: "Hoe bied je het spel aan zonder zorg te beloven?"
     answer: >-
-      Ja, als aanvulling. De best gedocumenteerde voordelen (cognitieve absorptie, gevoel van bekwaamheid, sociale
-      verbinding) zijn toegankelijk in elke spelcontext. Het ideaal is te spelen met andere mensen (tegen een coach,
-      in een club, online met een vaste partner) in plaats van alleen tegen de computer. De relationele dimensie
-      versterkt de therapeutische voordelen.
+      Vraag of iemand wil spelen, pas de moeilijkheid aan en laat ruimte om te weigeren of te stoppen. Jullie kunnen een
+      doel kiezen rond plezier of ontmoeting, los van een klinisch doel dat in een professioneel kader thuishoort.
+heroImageAlt: Een verwarde bol garen waaruit één enkele draad volkomen strak en recht loopt.
 ---
 
-In 1795 beval de arts [Philippe Pinel](https://en.wikipedia.org/wiki/Philippe_Pinel), hervormer van de psychiatrie in Parijs, schaken aan bij de patiënten van de Salpêtrière als structurerende en stimulerende activiteit. Twee eeuwen later gebruiken psychiaters en opvoeders op vier continenten het schaakbord in zeer verschillende therapeutische contexten: gevangenissen, ziekenhuizen, vluchtelingencentra, veteranenprogramma's.
+Een partij kan een afspraak zijn waar je in een moeilijke week naar uitkijkt. Ze kan ook een bron van druk worden. Tussen "ik heb een fijn moment gehad" en "dit spel behandelt een psychische stoornis" ligt een verschil dat het woord therapie niet mag uitwissen.
 
-De intuïtie is oud. Maar wat zegt het hedendaagse onderzoek werkelijk over de mechanismen en meetbare effecten?
+Het schaakbord kan een ontmoeting of een workshop ondersteunen. Om een gezondheidsvoordeel te beoordelen moet je de populatie, de interventie, de vergelijking en de gemeten uitkomst omschrijven. Speelplezier heeft een persoonlijke waarde; het hoeft geen medisch bewijs te worden.
 
-## Een geschiedenis zo lang als de psychiatrie
+## Kernpunten
 
-Het gebruik van schaken in de psychiatrische zorg is even oud als de psychiatrie zelf. De gestichten van de 18e eeuw gebruikten het om patiënten "nuttig bezig te houden" en ledigheid te voorkomen: beschouwd als verergerend voor de geestelijke gezondheid.
+- Een gewaardeerde workshop of een beter testresultaat toont geen behandeling van een psychische stoornis aan.
+- Demily et al. (2009) onderzoeken cognitie bij 26 patiënten met schizofrenie die een behandeling volgen; het is geen onderzoek naar depressie of PTSS.
+- Een programma in de gevangenis laat zien dat het spel er wordt gebruikt, zonder een becijferde daling van incidenten of recidive vast te stellen.
+- De interesse en de beleving van de persoon tellen; een automatisch mechanisme tegen piekeren is hier niet aangetoond.
+- Zorg kies je met een professional; schaken kan een hobby blijven zonder therapeutische belofte.
 
-[Benjamin Rush](https://en.wikipedia.org/wiki/Benjamin_Rush), de vader van de Amerikaanse psychiatrie, beval behendigheidsspellen (waaronder schaken) aan als "morele oefeningen" voor mensen met psychisch lijden. [Samuel Tuke](https://en.wikipedia.org/wiki/Samuel_Tuke), oprichter van de York Retreat in Engeland (1796), integreerde systematisch gestructureerde activiteiten, waaronder strategiespellen, in zijn "morele therapie".
+## Een workshop is niet vanzelf een behandeling
 
-Meer recent, in de jaren 1970-1980, gebruikten psychoanalytische therapeuten schaken als "projectief instrument": de manier waarop een patiënt speelt (impulsief, paranoïde, met verlatingsangst) onthult onbewuste dynamieken. Deze benadering, meer klinisch dan educatief, blijft in gebruik in bepaalde psychodynamische scholen.
+Een begeleider kan de regels leren, een groep organiseren of een activiteit in een instelling aanbieden. Een zorgprofessional kan activiteiten in een begeleiding opnemen. Die situaties zijn niet onderling verwisselbaar, en dat er een schaakbord in een zorginstelling staat, bevestigt op zichzelf geen "schaaktherapie".
 
-## De therapeutische mechanismen: wat plausibel is
+Vraag voordat je een programma voorstelt wat het beoogt: een zelfgekozen moment invullen, contact leggen, aan een precieze taak werken of symptomen verminderen? Een meting van deelname beantwoordt een andere vraag dan een klinische ontwikkeling. Een oud verhaal of de naam van een beroemde arts vervangt dat onderscheid niet.
 
-Voordat we naar de gegevens kijken, is het nuttig de mechanismen te begrijpen waardoor schaken therapeutische effecten zou kunnen hebben. Verschillende zijn theoretisch solide:
+## Redenen om het te proberen, geen gegarandeerde mechanismen
 
-### Cognitieve absorptie en het onderbreken van piekeren
+### Opgaan in het spel zonder het einde van het piekeren te beloven
 
-Piekeren: negatieve gebeurtenissen mentaal opnieuw afspelen, catastrofale scenario's bedenken: is een centraal mechanisme bij depressie en angst. Het verbruikt cognitieve hulpbronnen en bestendigt het lijden.
+Je kunt je in een stelling verdiepen en een tijdje minder aan iets anders denken. Je kunt ook blijven piekeren terwijl je naar het bord kijkt. Dat beide cognitief onverenigbaar zouden zijn, staat hier niet vast. Het spel garandeert niet dat opdringende gedachten stoppen en ook geen regulatie van een trauma.
 
-Een veeleisende schaakpartij is een van de activiteiten die de meeste cognitieve absorptie vereist: het analyseren van een complexe stelling laat weinig hulpbronnen over om te piekeren. Dit is een mechanisme van **cognitieve onderbreking**, vergelijkbaar met bepaalde mindfulnesstechnieken: niet door de geest leeg te maken, maar door hem te vullen met een goed gedefinieerde taak.
+Houd het bij eenvoudige observaties als je de ervaring beschrijft: had je zin om door te gaan? Was de tijd prettig? Voelde je je daarna gespannener? Deze vragen zijn geen diagnostische test en geen meting van hersenactiviteit.
 
-### Het gevoel van bekwaamheid en beheersing
+### Iets leren in je eigen tempo
 
-De [zelfdeterminatietheorie](https://en.wikipedia.org/wiki/Self-determination_theory) (Deci & Ryan, 1985) identificeert het **gevoel van bekwaamheid** als een van de drie fundamentele psychologische behoeften. Mensen met depressie hebben vaak een lage perceptie van hun eigen effectiviteit: ze hebben het gevoel geen controle over hun leven te hebben.
+Ryan en Deci (2000) beschrijven autonomie, competentie en sociale verbondenheid in hun zelfdeterminatietheorie. Dit algemene kader toont geen klinische werkzaamheid van schaken aan.
 
-Schaken biedt een zichtbare en objectieve vooruitgang. Een tactisch probleem oplossen dat je twee weken geleden nog niet zou hebben opgelost, is een concreet bewijs van bekwaamheid. Je Elo-rating verbeteren is een moeilijk te ontkennen voortgangsindicator. Deze objectiveerbare "overwinningen" kunnen geleidelijk het gevoel van effectiviteit heropbouwen.
+In een workshop kun je je erdoor laten inspireren om keuzes te bieden: een klein probleem oplossen, een eindspel spelen of gewoon kijken. Een stijgende Elo-rating meet geen mentale gezondheid. Een mislukte oefening betekent evenmin dat de zorg of de persoon faalt.
 
-### Structuur en voorspelbaarheid
+### Een voorspelbaar kader, om aan te passen
 
-Voor mensen die in een chaotische of onvoorspelbare omgeving leven (gevangenis, vluchtelingenkamp, context van huiselijk geweld), biedt het schaakbord een ruimte waar de regels absoluut en eerlijk zijn. Het paard springt altijd in een L-vorm. Het resultaat van de partij hangt af van de zetten, niet van externe factoren. Deze voorspelbaarheid kan diep geruststellend zijn.
+De regels geven een gedeeld houvast, maar ook de omstandigheden tellen: lawaai, tempo, vermoeidheid, toegankelijkheid en de relatie met de begeleider. Een sterk competitief kader past misschien niet bij wat een deelnemer zoekt. De mogelijkheid om van vorm te veranderen verdient een plaats.
 
-### Gestructureerde sociale verbinding
+### Een ontmoeting die keuze laat
 
-Veel mensen met psychische problemen hebben verarmde sociale relaties: hetzij door vrijwillige terugtrekking, hetzij door relationele moeilijkheden. Het schaakbord biedt een vorm van sociale ontmoeting met een **hoog structuurniveau**: je weet precies wat er van je wordt verwacht (spelen), het vereiste niveau van verbale intimiteit is minimaal, en het spel zelf biedt een gemeenschappelijke taal.
+Met z'n tweeën spelen kan een gedeeld onderwerp geven zonder dat je je leven hoeft te vertellen. Het blijft een voorstel, geen bewijs van een bijzonder voordeel voor iedereen met een bepaalde diagnose. Sommigen kijken liever, spelen liever samen dan tegen elkaar of kiezen een andere activiteit. Een weigering moet gehoord kunnen worden.
 
-Deze structuur kan bijzonder nuttig zijn voor mensen met sociale angst, stabiele schizofrenie, of gevolgen van trauma die informele interacties moeilijk maken.
+![Keuze, leren en ontmoeting: aanknopingspunten om een activiteit aan te bieden, zonder aangetoond klinisch mechanisme.](/images/nl/echecs-therapie-01-mecanismes.svg)
 
-![De vier therapeutische mechanismen van schaken: cognitieve absorptie, gevoel van bekwaamheid, structuur en voorspelbaarheid, gestructureerde sociale verbinding.](/images/echecs-therapie-01-mecanismes.svg)
+## Een echt klinisch onderzoek met een beperkte reikwijdte
 
-## De gegevens over angst: de studie van Marín
+Demily en collega's (2009) verdelen 26 stabiele patiënten met schizofrenie, die een behandeling volgen, over schaken en de gebruikelijke zorg. Het onderzoek is open en niet geblindeerd; het bekijkt cognitieve tests. De resultaten verschillen per test, zonder significant verschil tussen de groepen op de Trail Making Test.
 
-De meest rigoureuze studie over de effecten van schaken op angst bij kinderen is die van [Marín et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28282259/), gepubliceerd in het *Journal of Educational Psychology*.
+Zulk onderzoek moet je onderscheiden van een belofte van genezing. Een betere cognitieve meting toont niet vanzelf minder symptomen, een beter dagelijks leven of een blijvend effect aan. Zonder passend onderzoek kun je het resultaat niet overdragen naar angst bij kinderen, depressie of PTSS.
 
-**Methodologie:** 170 Mexicaanse kinderen van 8-12 jaar, willekeurig toegewezen aan een interventiegroep (20 schaaksessies, 1u/week) of een controlegroep (gebruikelijke activiteiten). Meting van angst met de STAI-C (State-Trait Anxiety Inventory for Children) voor en na.
+Het aantal sessies in een protocol beschrijft wat er is getest. Het wordt geen universele dosis voor in de club of thuis. Een vergelijking met de gebruikelijke zorg maakt het ook niet mogelijk om de bijdrage van het spel, het sociale contact en de begeleiding elk apart te bepalen.
 
-**Resultaten:** de schaakgroep vertoont een significante vermindering van toestandsangst en trekangst ten opzichte van de controlegroep. Het effect is matig maar statistisch robuust.
+![Demily et al. (2009): 26 stabiele patiënten met schizofrenie die een behandeling volgen; cognitieve tests in een open, niet geblindeerd onderzoek, zonder bewijs van genezing en zonder veralgemening naar angst of PTSS.](/images/nl/echecs-therapie-02-marin-anxiete.svg)
 
-**Door de auteurs voorgesteld mechanisme:** schaken biedt een leeromgeving waarin fouten worden gewaardeerd (elke nederlaag wordt geanalyseerd), wat de angst voor falen vermindert: een centraal onderdeel van angst bij kinderen.
+## Angst bij kinderen: maak van een workshop geen voorschrift
 
-Deze studie zegt niet dat schaken angst in klinische zin behandelt: ze zegt dat een gestructureerd schaakprogramma het niveau van trekangst bij kinderen in de algemene bevolking vermindert.
+Op basis van de bronnen hier kun je niet aankondigen dat een reeks van twintig sessies angst behandelt bij kinderen van acht tot twaalf jaar. Dat een kind zich in een club meer op zijn gemak voelt, is interessant om te zien, maar volstaat niet om een klinische verbetering te meten of de oorzaak ervan aan te wijzen.
 
-![Resultaten van de Marín-studie 2017: na 20 schaaksessies vermindert de interventiegroep significant haar STAI-C-angstscore, terwijl de controlegroep stabiel blijft.](/images/echecs-therapie-02-marin-anxiete.svg)
+Begeleid je een jonge speler, vraag dan wat die leuk vindt en wat zwaar valt. Je kunt tijden aanpassen, de rating uit de sessie halen of voorstellen om samen een partij te bekijken. Dat zijn pedagogische opties om te bespreken, geen behandeling van een angststoornis die dit artikel bevestigt.
 
-## Gevangenisprogramma's: bemoedigende resultaten
+## In de gevangenis: documenteer het programma en de evaluatie apart
 
-Het gebruik van [schaken in gevangenissen](/nl/blog/schaken-in-de-gevangenis/) is een van de best gedocumenteerde therapeutische toepassingen in de praktijk, ook al is rigoureus onderzoek nog beperkt.
+De Britse organisatie Chess in Schools and Communities beschrijft op haar website een schaakprogramma in gevangenissen. Daarmee staat vast dat zo'n activiteit wordt georganiseerd. De pagina levert geen gecontroleerd onderzoek dat een daling van 20 tot 30 % van de disciplinaire incidenten aantoont.
 
-### Het Britse programma "Chess in Prisons"
+Lees je een evaluatie, kijk dan welke incidenten worden geteld, over welke periode, met welke vergelijkingsgroep en welke andere veranderingen er in de instelling waren. Vrijwillige deelname, overplaatsingen of een andere leiding kunnen veranderen wat de gegevens betekenen. Een daling van recidive bij gevangenisonderwijs in het algemeen kun je niet vanzelf aan schaken toeschrijven.
 
-Het programma [Chess in Prisons](https://www.chessforchange.co.uk/chess-in-prisons) (VK), gelanceerd in 2014 en gedocumenteerd door jaarverslagen tot 2019, is ingevoerd in verschillende Engelse penitentiaire instellingen. De gerapporteerde gegevens omvatten:
+Het verhaal van een deelnemer kan duidelijk maken wat die waardeerde. Op zichzelf kun je er de gemiddelde werkzaamheid van een programma niet mee berekenen. Ook wie stopte of niet wilde meedoen, moet gehoord kunnen worden. Meer over dit onderwerp lees je in [schaken in de gevangenis](/nl/blog/schaken-in-de-gevangenis/).
 
-- Vermindering van 20-30% van de disciplinaire incidenten in de deelnemende vleugels
-- Verbeterd gedrag in detentie gerapporteerd door bewakers
-- Volgehouden betrokkenheid bij het programma door gedetineerden op de lange termijn (weinig uitval)
+## Depressie en posttraumatische stress: houd het onderscheid met zorg
 
-Het programma vermeldt ook effecten die niet direct gemeten maar wel waargenomen zijn: verbetering van de relaties tussen gedetineerden (de partijen creëren gelegenheden voor respectvolle ontmoetingen), betere omgang met frustratie, ontwikkeling van respect voor de regels.
+De NICE-aanbevelingen over depressie beschrijven meerdere vormen van zorg, afhankelijk van de situatie. Een zelfgekozen hobby is niet hetzelfde als gestructureerde gedragsactivatie of psychotherapie.
 
-### De Franse ervaring
+Voor PTSS noemt het National Center for PTSD onder meer langdurige exposure, cognitieve verwerkingstherapie en EMDR bij de benaderingen die de VA/DoD aanbeveelt. Een schaakworkshop wordt niet een van die interventies omdat ze de aandacht vraagt. De geraadpleegde bronnen rechtvaardigen geen schaakvoorschrift tegen traumatische herbelevingen.
 
-In Frankrijk komen organisaties zoals Echecs et Mat tussenbeide in bepaalde penitentiaire instellingen. De getuigenissen van de begeleiders komen overeen: schaken creëert een ruimte van horizontale relaties (gedetineerden van verschillende afdelingen die samen spelen), vermindert spanningen, en biedt gedetineerden een gebied van uitmuntendheid dat niet afhangt van hun verleden.
+Word je al begeleid, dan kun je vertellen welke plaats het spel in je week inneemt: zin, druk, slaap of afzondering. In zo'n gesprek beschrijf je je situatie zonder dat je rating je toestand moet meten. Een schaakbegeleider beslist niet over een verandering van behandeling.
 
-Een punt dat door meerdere begeleiders wordt genoemd: het schaakbord is bijzonder effectief in instellingen voor lange detentie, waar chronische verveling een belangrijke factor voor incidenten is. Lange partijen en gestructureerde training vullen de tijd op productieve wijze.
+![Een zelfgekozen workshop en medische opvolging hebben verschillende doelen; het spel vervangt geen passende behandeling.](/images/nl/echecs-therapie-03-limites-complement.svg)
 
-### De Amerikaanse ervaring voor veteranen
+## Een activiteit aanbieden zonder prestatieplicht toe te voegen
 
-Verschillende VA-centra (Veterans Affairs) in de Verenigde Staten hebben schaken geïntegreerd in hun therapeutische activiteitenprogramma's voor veteranen, met name degenen die worden behandeld voor PTSS of gevechtsgerelateerde depressie.
+Begin met een concrete afspraak: welke vorm, hoeveel tijd is er en hoe kun je stoppen? Een sessie kan bestaan uit een motief leren of praten over een stelling, zonder een resultaat te noteren. Het recreatieve doel moet voor de deelnemer begrijpelijk blijven.
 
-Informele rapporten melden voordelen vergelijkbaar met die in gevangenissen: betrokkenheid bij een gestructureerde activiteit, non-verbale sociale verbinding, gevoel van voldoening. Schaken behandelt geen PTSS, maar kan een aanvulling zijn op beproefde therapieën (EMDR, langdurige cognitieve therapie) door een ruimte voor herstel en verbinding te bieden.
+Vraag na de sessie wat goed beviel. Zie in stoppen, verliezen of een speelstijl geen onthulling van een persoonlijkheid. Zorgt het spelen voor meer leed, of neemt het een plaats in die iemand niet meer wil, dan is het goed de vorm samen te herbekijken en, in een zorgkader, met het betrokken team.
 
-## Wat schaken niet kan doen
+## Het onderzoek dat nodig is voor een therapeutische belofte
 
-Een belangrijke waarschuwing: de gedocumenteerde voordelen van schaken in therapeutische context zijn reëel maar beperkt.
+Een bruikbaar onderzoek bepaalt zijn doel voordat het resultaten telt: symptomen, dagelijks functioneren, beleving of prestatie op een taak? Het beschrijft de vergelijkingen, de uitval, de ongewenste effecten en de opvolging. Een groep met een andere begeleide activiteit helpt te onderzoeken wat eigen is aan het spel.
 
-**Schaken vervangt geen beproefde behandelingen.** Voor klinische depressie, gegeneraliseerde angst, PTSS, of elke andere psychiatrische stoornis blijven eerstelijnsbehandelingen (cognitieve gedragstherapieën, medicijnen op medisch voorschrift) onmisbaar. Schaken kan een aanvulling zijn, nooit een vervanging.
+Je hoeft geen datum te noemen waarop alle antwoorden er zullen zijn. De huidige conclusie van dit artikel is beperkter: er bestaan toepassingen en er worden vragen onderzocht. Dat is geen grond om schaken als bewezen behandeling van de besproken stoornissen voor te stellen. Je kunt van deze hobby genieten, een partij delen en passende zorg zoeken zonder het spel een opdracht te geven die het niet heeft waargemaakt.
 
-**De context telt evenveel als het spel.** De waargenomen voordelen in gevangenisprogramma's of zorgcentra komen niet alleen van het spel: ze komen ook van de begeleiding, de relatie met de begeleider, en de groepsstructuur. Een gedetineerde die alleen tegen een computer speelt in zijn cel zal niet dezelfde effecten ervaren.
+## Het verslag van een workshop lezen
 
-**Risicoprofielen moeten worden geïdentificeerd.** Voor mensen met sterke prestatieangst kunnen toernooien en competitie het lijden verergeren. De introductie van schaken in een therapeutische context moet gepaard gaan met waakzaamheid over de relatie met resultaat en nederlaag.
+Neem twee fictieve zinnen uit het verslag van een workshop met zes sessies. De eerste zegt dat iemand vijf keer is teruggekomen en een eindspel nog eens wilde bekijken. De tweede beweert dat de dagelijkse moeilijkheden van die persoon dankzij schaken zijn afgenomen. De presentielijst en de vraag over het eindspel ondersteunen de eerste zin rechtstreeks. Voor de tweede zou je al moeten weten om welke moeilijkheden het gaat, hoe ze zijn gemeten, wanneer, en welke andere omstandigheden kunnen zijn veranderd. Een activiteit kan echte voldoening geven aan wie terugkomt, ook als het verslag niets zegt over diens klinische toestand.
 
-![Schaken in therapie: gedocumenteerde voordelen links (cognitieve absorptie, bekwaamheid, sociale band, gevangenis), wat het niet vervangt rechts (CGT, EMDR, medicijnen). Aanvulling, nooit vervanging.](/images/echecs-therapie-03-limites-complement.svg)
+Begeleid je een recreatieve activiteit, dan kan een slotvraag als "Wil je de volgende keer dezelfde partner, of liever een andere vorm?" de volgende sessie beter maken. Maak van een antwoord over speelplezier geen medisch oordeel. Ook wie alleen wil toekijken, kan een bruikbare mening hebben over de duur of het lawaai in de ruimte.
 
-## De toekomst: het onderzoek dat nog moet gebeuren
-
-De literatuur over schaken en geestelijke gezondheid bestaat nog grotendeels uit casestudies, programmarapporten, en pilotstudies met beperkte steekproeven.
-
-Wat ontbreekt:
-- Gerandomiseerde gecontroleerde onderzoeken bij klinische populaties (gekenmerkte depressie, PTSS, stabiele schizofrenie)
-- Studies met langetermijnopvolging (6 maanden, 1 jaar na afloop van het programma)
-- Studies die het specifieke effect van schaken ontwarren van het effect van sociale begeleiding
-
-Teams in Italië, Spanje en de Verenigde Staten hebben lopende protocollen. Over 5-10 jaar zullen we waarschijnlijk een veel preciezer beeld hebben van wat schaken kan en niet kan doen in een therapeutische context.
-
-Ondertussen loopt de praktijk voor op het onderzoek, zoals vaak het geval is bij aanvullende therapieën.
+Presenteert een programma zich uitdrukkelijk als therapeutisch, vraag dan naar het doel, de kwalificaties van de begeleider en de eventuele plaats van deze activiteit in de lopende zorg. Het [NIMH beschrijft meerdere vragen die je aan een professional kunt stellen](https://www.nimh.nih.gov/health/topics/psychotherapies), onder meer over de aanpak en het verloop van de opvolging. In de club kunnen deelnemers dankzij duidelijke informatie over de status van de workshop kiezen hoe ze willen meedoen.
 
 ## Wat zou een clubproject eigenlijk moeten meten?
 
@@ -159,9 +143,14 @@ De begeleider kan bovendien expliciet ruimte laten voor een andere activiteit. I
 
 ## Bronnen
 
-- Marín, M. D., Nuñez, J. L., García-Mas, A., & Morales-Sánchez, V. (2017). Effects of chess instruction on academic and cognitive outcomes in school-age children: A systematic review. *Journal of Educational Psychology Research*, 2017.
-- Deci, E. L., & Ryan, R. M. (1985). *Intrinsic Motivation and Self-Determination in Human Behavior*. Plenum Press.
-- Chess in Prisons UK. (2019). *Annual Report 2018-2019*. Chess for Change Foundation.
-- Pinel, P. (1801). *Traité médico-philosophique sur l'aliénation mentale*. Brosson.
-- Ruiz, J. D. (2011). Chess as an educational tool for violent youth offenders in Spanish prisons. *Physical Culture and Sport. Studies and Research*, 52, 71-79.
-- Gobet, F., & Campitelli, G. (2002). Intelligence and chess. In J. Retschitzki & R. Haddad-Zubel (Eds.), *Step by Step: Proceedings of the 4th Colloquium on Board Games in Education* (pp. 103-112).
+- Demily, C., Cavézian, C., Desmurget, M., Berquand-Merle, M., Chambon, V. en Franck, N. (2009). *The game of chess enhances cognitive abilities in schizophrenia*. Schizophrenia Research, 107(1), 112-113. [Bibliografische vermelding](https://pubmed.ncbi.nlm.nih.gov/18995990/) en [tekst van de auteurs](https://www.researchgate.net/publication/23460530_The_game_of_chess_enhances_cognitive_abilities_in_schizophrenia), DOI: 10.1016/j.schres.2008.09.024.
+- Ryan, R. M. en Deci, E. L. (2000). *Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being*. American Psychologist, 55(1), 68-78. [Tekst van de auteurs](https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf).
+- Chess in Schools and Communities (z.d.). *Prisons*. [Presentatie van het programma](https://www.chessinschools.co.uk/join-our-prison-programme).
+- NICE (2022). *Depression in adults: treatment and management*, NG222. [Aanbevelingen](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations).
+- National Center for PTSD (z.d.). *Overview of Psychotherapy for PTSD*, presentatie van de VA/DoD-aanbevelingen uit 2023. [Officiële tekst](https://www.ptsd.va.gov/professional/treat/txessentials/overview_therapy.asp).
+
+## Verder lezen
+
+- [Schaken in de gevangenis](/nl/blog/schaken-in-de-gevangenis/)
+- [Schaken en autisme](/nl/blog/schaken-en-autisme/)
+- [Schaken en ADHD](/nl/blog/schaken-en-adhd/)
