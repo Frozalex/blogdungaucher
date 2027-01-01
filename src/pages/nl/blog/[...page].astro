@@ -27,7 +27,10 @@ const structuredData = isFirstPage
 
 const canonicalPath = isFirstPage ? "/nl/blog/" : `/nl/blog/${page.currentPage}/`;
 const frCanonicalPath = getBlogIndexPagePath("fr", page.currentPage);
-const enCanonicalPath = getBlogIndexPagePath("en", page.currentPage);
+// Le néerlandais compte plus d'articles que l'anglais : au-delà de la dernière page
+// anglaise, le sélecteur de langue renvoie au début de l'archive, pas vers une 404.
+const enLastPage = Math.ceil((await getAllPosts("en")).length / page.size);
+const enCanonicalPath = getBlogIndexPagePath("en", page.currentPage <= enLastPage ? page.currentPage : 1);
 ---
 <BaseLayout
   title={isFirstPage ? "Alle artikelen | Blog van een Linkshandige" : `Artikelen - pagina ${page.currentPage} | Blog van een Linkshandige`}
