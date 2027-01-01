@@ -4,16 +4,16 @@
 
 Les 152 fichiers de `src/content/blog-translations/nl/` ont chacun été rapprochés de leur source française par `frSlug` ; aucune source ne manque. Trois niveaux de lecture, à ne pas confondre :
 
-1. **Lecture intégrale des deux versions** : les onze articles du groupe A seulement. Leurs écarts de fond sont confirmés.
-2. **Comparaison des titres, intertitres, nombres et noms propres** : les 107 autres articles publiés au 1er janvier 2027 (groupes B, C et E). Un écart y est un indice à vérifier à la lecture, pas une preuve d'erreur.
+1. **Lecture intégrale des deux versions** : les seize articles du groupe A seulement. Leurs écarts de fond sont confirmés.
+2. **Comparaison des titres, intertitres, nombres et noms propres** : les 102 autres articles publiés au 1er janvier 2027 (groupes B, C et E). Un écart y est un indice à vérifier à la lecture, pas une preuve d'erreur.
 3. **Mesures seules** (volume, nombre de sections, adresses citées) : les 34 articles programmés après cette date (groupe D). Aucun jugement de fond n'est porté.
 
 Un plan différent n'est pas une faute : une traduction peut avoir une section propre valable. Les colonnes d'adresses comptent les URL externes présentes d'un seul côté, liens encyclopédiques compris ; elles ne disent pas qu'une source est fausse. Les mots sont comptés sur le corps, hors adresses et balises, par un script de travail ; ils diffèrent légèrement des autres audits du dépôt.
 
 | Groupe | Contenu | Fichiers |
 | --- | --- | ---: |
-| A | Priorité traitée : santé et cognition, écarts confirmés (lots 1 et 2) | 11 |
-| B | Priorité 1 restante : santé, cognition ou psychologie, indices d'effets non démontrés ou de plan ancien | 26 |
+| A | Priorité traitée : santé et cognition, écarts confirmés (lots 1 à 3) | 16 |
+| B | Priorité 1 restante : santé, cognition ou psychologie, indices d'effets non démontrés ou de plan ancien | 21 |
 | C | Priorité 2 : autres écarts possibles de sources, de chiffres ou de plan | 65 |
 | D | Programmés, mesures seules | 34 |
 | E | Plan proche, ou réécrit récemment sur un plan propre : pas de priorité | 16 |
@@ -47,16 +47,9 @@ Détail dans `traductions-nl-lot-2-2027-01-01.md`.
 | burnout-schaken | burnout-chess | 2026-08-06 | 1748 / 1697 | 12 / 6 | 2 | 0 |
 | default-mode-netwerk-schaken | reseau-mode-defaut-aux-echecs | 2026-10-15 | 1677 / 2716 | 11 / 14 | 3 | 10 |
 
-## B. Priorité 1 restante
+### Lot 3
 
-Ordre proposé de reprise. Indices les plus nets, relevés dans les titres, intertitres et nombres absents du français :
-
-- `hyperfocus-schaken`, `concentratie-schaken`, `dopamine-en-schaken` : profils TDAH et autisme, attention entraînée « comme un muscle », neurochimie utilisée pour progresser.
-- `schaken-en-kinderen`, `schaken-op-school` : âge idéal, bénéfices « documentés », fonctions exécutives comme « bénéfice le plus solide ».
-- `schaken-in-de-gevangenis` : effets mesurables et moyen de réinsertion, là où le français parle d'effets à évaluer.
-- `schaken-en-handicap` : échiquier comme espace sûr pour l'autisme, compensation cérébrale. À aligner sur la reprise de `schaken-en-autisme`.
-- `woede-ragequit-schaken`, `stress-toernooi-schaken`, `lichaam-en-schaken` : « fenêtre de 90 secondes » et amygdale, cohérence cardiaque, anecdotes physiologiques.
-- `genetica-schaaktalent`, `schaken-vs-videogames-brein`, `placebo-effect-schaken`, `werkgeheugen-en-schaken` : pourcentages isolés à contrôler dans le français et les sources.
+Détail dans `traductions-nl-lot-3-2027-01-01.md`.
 
 | Traduction nl | Source fr | Publication | Mots fr / nl | H2 fr / nl | URL fr absentes | URL nl seules |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -65,6 +58,18 @@ Ordre proposé de reprise. Indices les plus nets, relevés dans les titres, inte
 | dopamine-en-schaken | echecs-et-dopamine | 2026-06-29 | 1666 / 1734 | 11 / 8 | 3 | 2 |
 | schaken-en-kinderen | echecs-et-enfants | 2026-08-17 | 1880 / 1618 | 9 / 9 | 8 | 4 |
 | schaken-op-school | echecs-et-ecole | 2026-07-06 | 1908 / 1754 | 9 / 9 | 9 | 10 |
+
+## B. Priorité 1 restante
+
+Ordre proposé de reprise. Indices les plus nets, relevés dans les titres, intertitres et nombres absents du français :
+
+- `schaken-in-de-gevangenis` : effets mesurables et moyen de réinsertion, là où le français parle d'effets à évaluer.
+- `schaken-en-handicap` : échiquier comme espace sûr pour l'autisme, compensation cérébrale. À aligner sur la reprise de `schaken-en-autisme`.
+- `woede-ragequit-schaken`, `stress-toernooi-schaken`, `lichaam-en-schaken` : « fenêtre de 90 secondes » et amygdale, cohérence cardiaque, anecdotes physiologiques.
+- `genetica-schaaktalent`, `schaken-vs-videogames-brein`, `placebo-effect-schaken`, `werkgeheugen-en-schaken` : pourcentages isolés à contrôler dans le français et les sources.
+
+| Traduction nl | Source fr | Publication | Mots fr / nl | H2 fr / nl | URL fr absentes | URL nl seules |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
 | schaken-in-de-gevangenis | echecs-en-prison | 2026-06-22 | 2316 / 1738 | 12 / 6 | 7 | 5 |
 | schaken-en-handicap | echecs-et-handicap | 2026-10-05 | 1694 / 1626 | 9 / 9 | 5 | 0 |
 | woede-ragequit-schaken | echecs-et-colere-ragequit | 2026-06-08 | 1689 / 1630 | 10 / 8 | 2 | 6 |
