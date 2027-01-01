@@ -1,171 +1,125 @@
 ---
-title: "De keuzeparadox bij schaken: het effect bestaat niet, jouw probleem wel"
+title: "De keuzeparadox bij schaken: repertoire en een overvloed aan opties"
 excerpt: >-
-  Het jamexperiment is een van de meest geciteerde uit de marketing. Een meta-analyse op 50 studies en
-  5.036 deelnemers vond een gemiddeld effect van bijna nul. Toch heeft de speler die elke drie maanden van
-  repertoire wisselt een echt probleem. Het bevindt zich alleen niet waar men denkt.
+  Een repertoire kiezen als de opties zich opstapelen: wat onderzoek naar keuzeoverbelasting laat zien, en hoe je iets
+  uitprobeert zonder jezelf te verbieden te veranderen.
 seoTitle: "Keuzeparadox bij schaken: repertoire en keuzeoverbelasting"
 seoDescription: >-
-  Wat de meta-analyse van 2010 met de theorie van keuzeoverbelasting heeft gedaan, en waarom het echte
-  probleem van de schaker niet het aantal opties is maar de frequentie van veranderingen.
+  Repertoire, openingskeuze en vaak wisselen: begrijp de grenzen van keuzeoverbelasting en deel je proefperiodes in
+  zonder starre regels op te stapelen.
 frSlug: paradoxe-du-choix-aux-echecs
 draft: false
 faq:
-  - question: "Wat is de keuzeparadox?"
+  - question: "Bewijst de meta-analyse dat keuzeoverbelasting niet bestaat?"
     answer: >-
-      Het is het idee dat een overvloed aan opties de beslissing en de tevredenheid aantast. Ze berust
-      grotendeels op een experiment van Iyengar en Lepper, gepubliceerd in 2000: een uitstalling van 24
-      jampotten trok meer mensen dan een uitstalling van 6, maar 3% van de bezoekers kocht in het eerste
-      geval tegenover 30% in het tweede.
-  - question: "Wordt dit effect bevestigd door onderzoek?"
+      Nee. Ze vindt een gemiddelde dicht bij nul en grote verschillen tussen onderzoeken.
+  - question: "Begin je helemaal opnieuw als je van repertoire wisselt?"
     answer: >-
-      Nee, niet als algemeen verschijnsel. Scheibehenne, Greifeneder en Todd publiceerden in 2010 een
-      meta-analyse van 63 experimentele condities uit 50 experimenten en 5.036 deelnemers. Het gemiddelde
-      effect is nagenoeg nul, met een zeer grote variantie tussen studies. In verschillende gevallen
-      maakte een groter aantal opties de keuze juist gemakkelijker.
-  - question: "Waarom is de keuze van een openingsrepertoire dan zo moeilijk?"
+      Nee. Een deel van wat je hebt geleerd blijft nuttig. Een wissel kan je werk versnipperen of juist aan een echte
+      behoefte beantwoorden.
+  - question: "Moet je een opening honderd partijen aanhouden?"
     answer: >-
-      Omdat de grote variantie in de meta-analyse betekent dat specifieke omstandigheden ertoe doen. Bij
-      schaken zijn die verenigd: zeer complexe opties om te vergelijken, geen voorafgaande voorkeur, en
-      onvoldoende niveau om zelf de kwaliteit van de opties te beoordelen. Niet het aantal is het probleem,
-      maar deze omstandigheden.
-  - question: "Wat zijn de echte kosten van keuze bij schaken?"
-    answer: >-
-      Niet de verlamming op het moment van kiezen, maar de frequentie van veranderingen. Een repertoire na
-      drie maanden opgeven, zet de opgebouwde ervaring met de daaruit voortvloeiende structuren op nul.
-      De kosten zitten dus niet in de eerste beslissing, maar in de instabiliteit erna.
-  - question: "Hoeveel openingen moet je in je repertoire hebben?"
-    answer: >-
-      De vraag over het aantal is secundair ten opzichte van die over de duur. Een bescheiden repertoire
-      dat twee jaar wordt aangehouden, levert meer bruikbare ervaring op dan een ideaal repertoire dat drie
-      keer per jaar wordt veranderd. Leg het opgeefcriterium vast voordat je begint, op basis van een
-      aantal partijen en een score, in plaats van het in het heetst van de strijd te beslissen na een nederlaag.
+      Dat aantal is hier geen gevalideerde drempel. Je kunt een evaluatiemoment plannen zonder een onderbouwde aanpassing te
+      verbieden.
 heroImageAlt: Een figuur voor een halve cirkel identieke gesloten laden.
 ---
 
-Je wilt een repertoire opbouwen met zwart tegen 1.e4.
+Je vergelijkt al drie weken repertoires en hebt nog geen stelling bestudeerd. Misschien hindert het aantal opties je, misschien hun moeilijkheid, of misschien ontbreekt een duidelijke maatstaf om te kiezen.
 
-Je hebt de keuze uit het Siciliaans, het Frans, de Caro-Kann, het Scandinavisch, het Pirc, het Alekhine, de Spaanse partij, de Petroff, de Philidor. Alleen al in het Siciliaans kun je Najdorf, Draak, Sveshnikov, Taimanov, Kan, Klassiek, Versneld, of Kalasjnikov spelen.
+Met onderzoek naar keuzeoverbelasting kun je die vraag stellen. Het toont niet aan dat je probleem één oorzaak heeft.
 
-Drie weken later ben je nog niet begonnen. Je hebt zeven video's bekeken, twee boeken gekocht en vier keer van gedachten veranderd.
+## Waar het idee vandaan komt
 
-Er bestaat een populaire naam hiervoor, en het blijkt dat die naam een effect aanduidt dat het onderzoek niet heeft bevestigd. Dat betekent niet dat je probleem denkbeeldig is: het betekent dat je het elders moet zoeken, in de manier waarop een speler zijn middelen beheert, in plaats van in het pure aantal opties.
+De bekendste experimenten zijn van Iyengar en Lepper (2000). In een van hun proeven konden mensen jam kiezen uit een klein aanbod van 6 soorten of een groot aanbod van 24. Volgens de samenvatting kochten ze vaker als het aanbod beperkt was. De auteurs melden vergelijkbare resultaten bij chocolade en bij keuzeopdrachten voor studenten.
 
-## De jampotten
+Daaruit is een populaire regel ontstaan: minder keuze is beter. Om te weten of die regel algemeen geldt, heb je meer nodig dan enkele experimenten.
 
-Het experiment is waarschijnlijk het meest geciteerde uit de hedendaagse marketing.
+## Een gemiddelde dicht bij nul wist niet alle effecten uit
 
-In 2000 publiceren Sheena Iyengar en Mark Lepper in het *Journal of Personality and Social Psychology* een veldstudie uitgevoerd in een luxe kruidenierswinkel in Menlo Park, Californië.
+Scheibehenne, Greifeneder en Todd (2010) brengen 63 condities uit 50 gepubliceerde en ongepubliceerde experimenten samen, met 5.036 deelnemers. Het gemiddelde effect ligt dicht bij nul, met aanzienlijke verschillen tussen onderzoeken.
 
-Een proefstand biedt jampotten aan. Afhankelijk van het moment presenteert die er **24** of slechts **6**.
+De auteurs vinden geen voorwaarden die in het algemeen volstaan om te verklaren wanneer overbelasting optreedt. Ze bespreken meerdere mogelijkheden. Je kunt dus niet zeggen dat het effect niet bestaat, en ook niet dat schaken precies aan alle voorwaarden voldoet.
 
-Het eerste resultaat is intuïtief: de grote uitstalling trekt veel meer mensen, ongeveer 150% meer passages.
+Een latere meta-analyse van Chernev, Böckenholt en Goodman (2015) onderzoekt 99 waarnemingen. Volgens haar samenvatting hangt overbelasting samen met vier factoren: hoe ingewikkeld het aanbod is, hoe moeilijk de beslistaak is, hoe onzeker je eigen voorkeur is en welk doel je met de keuze hebt. Dat is een bruikbaar lijstje vragen, geen bewijs over openingen.
 
-Het tweede is spectaculair. Van degenen die stopten, koopt **30%** bij de kleine uitstalling, tegen **3%** bij de grote.
+De onderzoeken gaan over uiteenlopende beslissingen, niet over het opbouwen van schaakrepertoires. Ze daarop toepassen blijft een hypothese.
 
-Een verhouding van tien om één. Het resultaat gaat de wereld rond, inspireert het boek van Barry Schwartz over de keuzeparadox, en wordt een van de meest herhaalde argumenten in design en marketing.
+## Bepaal wat je vergelijkt
 
-## Dan de meta-analyse
+Bekijk voordat je een verdediging kiest enkele typische stellingen. Wil je terugkerende structuren, een verscheidenheid aan plannen of een toegankelijke kennismaking met het materiaal dat je nu hebt?
 
-In 2010 publiceren Benjamin Scheibehenne, Rainer Greifeneder en Peter Todd in het *Journal of Consumer Research* een systematische review van de kwestie.
+Je kunt om te beginnen het aantal maatstaven verkleinen. Maar "weinig theorie" is geen eigenschap die garandeert dat je niets hoeft te begrijpen of te controleren.
 
-Hun corpus: **63 experimentele condities uit 50 gepubliceerde en ongepubliceerde experimenten, met 5.036 deelnemers**.
+Bevallen twee opties je, probeer dan met elk een korte studieperiode. De kosten kunnen beperkt blijven. Je hoeft niet het ideale repertoire voor je hele schaakleven te vinden voordat je gaat spelen.
 
-Resultaat: **het gemiddelde effect is nagenoeg nul.**
+## Veranderen zonder helemaal opnieuw te beginnen
 
-Dit is geen kleiner effect dan aangekondigd. Het is een effect waarvan het gemiddelde, over alle beschikbare data, niet te onderscheiden is van nul. Verschillende experimenten vinden zelfs het omgekeerde: meer opties vergemakkelijkt de beslissing en verhoogt de tevredenheid.
+Vaak wisselen kan je werk versnipperen, zeker als je elke stelling verlaat zodra ze moeilijk wordt. Het kan ook je begrip verrijken of aan een nieuwe behoefte beantwoorden.
 
-De opname van ongepubliceerde studies is hier belangrijk, want het corrigeert deels voor publicatiebias: een experiment dat niets vindt, heeft minder kans om te verschijnen, wat de effecten in de zichtbare literatuur kunstmatig opblaast. Dit is een vorm van [survivorship bias](/nl/blog/survivorship-bias-schaken/) toegepast op de wetenschap zelf.
+Een andere verdediging wist de structuren, tactiek en methoden die je al hebt geleerd niet vanzelf uit. Ga na wat je kunt meenemen en wat nieuw werk vraagt.
 
-### Het bruikbare deel van het resultaat
+Onderscheid na een nederlaag een weerlegging van de opening van een fout die later kwam. Is de variant nog speelbaar en boeit ze je, dan kun je haar uitdiepen. Past ze niet meer bij je doel, dan kun je haar aanpassen zonder dat een gebrek aan discipline te noemen.
 
-Je zou hier kunnen stoppen en concluderen dat de keuzeparadox een mythe is. Dat zou te snel gaan, en de meest bruikbare informatie missen.
+## Kies een moment om je keuze opnieuw te bekijken
 
-Want de auteurs merken iets anders op: **een zeer grote variantie tussen de studies**.
+Je kunt een datum en enkele vragen vastleggen: heb ik de plannen begrepen? Bevallen de stellingen me? Welk werk blijft er over? Die afspraak voorkomt dat je voortdurend opnieuw twijfelt; ze verbiedt geen aanpassing vóór honderd partijen.
 
-Een gemiddeld effect van nul met een grote variantie betekent niet dat er niets gebeurt. Het betekent dat het effect in sommige omstandigheden verschijnt, in andere verdwijnt, en soms omkeert. De juiste vraag is dus niet "bestaat keuzeoverbelasting", maar **"onder welke omstandigheden verschijnt ze"**.
+De score alleen geeft niet de doorslag: kijk ook naar het aantal partijen, de sterkte van je tegenstanders, het tempo en de fouten. De gids over [openingen bestuderen](/nl/blog/openingstheorie-studeren-schaken/) vult deze aanpak aan.
 
-Later onderzoek heeft verschillende gunstige omstandigheden voorgesteld, en het blijkt dat ze de situatie van een clubspeler vrij nauwkeurig beschrijven:
+## Aantal opties, moeilijkheid en voorkeur zijn drie variabelen
 
-**Wanneer de opties moeilijk te vergelijken zijn.** Zes jampotten vergelijken is gemakkelijk: smaak, prijs, merk. De Najdorf en de Caro-Kann vergelijken vereist het voorstellen van duizenden stellingen die je nooit hebt gezien.
+Twintig mogelijke verdedigingen hebben is niet precies hetzelfde probleem als twee stellingen niet begrijpen. Het aantal opties kan het vergelijken verzwaren; een moeilijk onderwerp kan elke optie duur maken; zonder voorkeur kun je zelfs tussen weinig opties niet beslissen.
 
-**Wanneer men geen voorafgaande voorkeur heeft.** Een consument die van aardbei houdt, kiest in twee seconden uit 24 potten. Een speler die nog niet weet welk type stelling hem past, heeft geen enkel criterium.
+In de [meta-analyse van Scheibehenne en collega's](https://scheibehenne.de/ScheibehenneGreifenederTodd2010.pdf) lopen de situaties en metingen uiteen. Een algemeen gemiddelde dicht bij nul betekent niet dat elk onderzoek nul vindt. Je kunt er ook niet elk advies om minder te kiezen mee tot wet verheffen. Het resultaat nodigt uit om naar de omstandigheden van het probleem te zoeken in plaats van naar een magisch getal.
 
-**Wanneer men niet de expertise heeft om de opties te beoordelen.** Dit is het beslissende punt, en het is structureel: **de keuze van een repertoire vereist een bekwaamheid die men pas zal hebben nadat men het repertoire heeft gespeeld**. Dit is dezelfde asymmetrie als die beschreven in ons artikel over [de psychologie van overtuiging bij schaken](/nl/blog/psychologie-overtuiging-schaken/).
+Zoek bij je repertoire wat je werkelijk tegenhoudt. Heb je te veel materiaal om te vergelijken? Weet je niet welk soort stelling je prettig vindt? Of stel je het spelen uit omdat elke keuze onherroepelijk lijkt? Die situaties vragen om verschillende proeven.
 
-Deze drie voorwaarden zijn bijna perfect verenigd bij schaken. Dit verklaart waarom de moeilijkheid reëel is, ook al is het algemene effect dat niet: spelers besteden aanzienlijke aandachtsmiddelen aan het vergelijken van opties die ze nog niet weten te beoordelen.
+## Bouw je repertoirekeuze op vier concrete punten
 
-## De echte kosten zijn niet wat men denkt
+Hier volgt een **voorstel voor je organisatie**, geen methode die het onderzoek heeft gevalideerd. Begin met je doel: klassiek toernooi, snel spel of ontdekken. Kies dan enkele typische stellingen van twee opties, zonder meteen meerdere cursussen te kopen. Bekijk de structuren, de plannen, de tactische risico's en het lesmateriaal dat je hebt.
 
-Hier is nu het punt dat, naar mijn mening, ontbreekt in alle discussies over dit onderwerp.
+Een maatstaf moet je kunnen waarnemen. Met "een slimme opening" kun je niet vergelijken. "Ik begrijp waar ik mijn stukken in deze stellingen ontwikkel" geeft al een werkvraag. "Weinig theorie" is te vaag als het alleen betekent dat je de lastige varianten nog niet hebt gezien.
 
-De keuzeparadox beschrijft een **verlamming op het moment van beslissen**. Dat is wat het jamexperiment meet: men koopt niet.
+Je kunt een eenvoudige tabel maken: stelling op het bord, begrepen plan, resterende moeilijkheid en persoonlijke interesse. Noteer niet alleen de score van de eerste partijen. Een nederlaag tegen een sterkere speler kan een goede opening bevatten; een snelle overwinning kan een verkeerde variant verbergen.
 
-Maar bij schaken is dit bijna nooit het echte probleem. Spelers kiezen uiteindelijk altijd iets. De jampottenstand raakt leeg.
+## Een proef moet informatie geven, geen definitief oordeel
 
-De echte kosten liggen elders: in **de instabiliteit van de keuze**.
+**Fictief voorbeeld:** je twijfelt tussen twee verdedigingen tegen 1.e4. Voor elk bekijk je een rustige structuur en een tactischer variant, en dan speel je enkele oefenpartijen. Het doel is niet om in tien partijen een statistisch overwicht te schatten. Je wilt weten of je een plan kunt verwoorden en welke lacunes werk vragen.
 
-Een speler die het Frans aanneemt, het drie maanden speelt, middelmatige resultaten behaalt, en dan overstapt naar de Caro-Kann, en dan naar het Scandinavisch, lijdt niet aan een overvloed aan opties op het moment van kiezen. Hij lijdt eraan zijn **ervaring elke drie maanden op nul te zetten**.
+Na de proef kan een optie je bevallen en toch veeleisender zijn dan verwacht. Houd haar als dat leren bij je plannen past. De andere is misschien makkelijker te onthouden maar brengt je in stellingen die je minder prettig vindt. De beste persoonlijke keuze is dus niet te herleiden tot het aantal varianten of de eerste score.
 
-En dit verlies is veel dieper dan het simpelweg vergeten van varianten. Wat verloren gaat, zijn de **pionstructuren**, de typische plannen, de karakteristieke eindspelen, de herkenning van kritieke momenten. Met andere woorden, alles wat de echte waarde van een repertoire vormt, en wat langzaam opgebouwd wordt.
+Met een evaluatiedatum hoef je niet bij elke nieuwe video opnieuw te vergelijken. Houd wel ruimte voor een goede reden om te wisselen: een echte weerlegging, materiaal dat niet meer beschikbaar is of een nieuw doel. Een regel die elke aanpassing verbiedt, kan evenveel kosten als eindeloos zoeken.
 
-Dit maakt ook de vergelijking met jampotten misleidend. Een pot jam wordt geconsumeerd en vervangen. Een repertoire is een investering waarvan het rendement toeneemt met de bezitsduur.
+## Verander één tak in plaats van alles weg te gooien
 
-Dit suggereert een herformulering: het probleem is niet **hoeveel** opties, het is **hoe lang** je degene die je hebt gekozen behoudt. De kostbare fouten komen niet van de eerste keuze, maar van de instabiliteit die erop volgt.
+Een moeilijkheid kan in één variant zitten. Bepaal hoe ver ze reikt voordat je het hele repertoire vervangt. Weet je niet hoe je een geïsoleerde pion verdedigt, dan garandeert een andere eerste zet niet dat je die structuur nooit meer tegenkomt. Wat je moet leren begrijpen, kan hetzelfde blijven.
 
-### De kracht die verandering aantrekkelijk maakt
+Omgekeerd kan een variant een precisie vragen waar je nu niet aan wilt werken. Een andere tak kiezen is dan een beslissing die bij je beschikbare tijd past. Je kennis van ontwikkeling, tactische motieven of tijdgebruik zet je daarmee niet op nul.
 
-Er moet worden toegevoegd dat een repertoirewisseling bijna altijd wordt getriggerd door een nederlaag, en dat het dan een aantrekkelijke oplossing is om de verkeerde reden.
+Kijk liever naar wat het volgende leerwerk kost: welke nieuwe stellingen moet je begrijpen, welke gewoonten blijven geldig en welke varianten kun je gaan verwarren? Die concrete schatting vervangt de vage angst om "helemaal opnieuw te beginnen".
 
-Van opening veranderen is een concrete, zichtbare, aangename actie, die het gevoel geeft iets te doen. Aan eindspelen werken levert dat gevoel niet op. En vooral, van opening veranderen levert een **achteraf-verklaring** op voor de nederlaag die de speler niet ter discussie stelt: het lag niet aan mij, het lag aan de opening.
+## Ga na of minder keuze je echt helpt
 
-We herkennen hier het mechanisme beschreven in ons artikel over [cognitieve dissonantie bij schaken](/nl/blog/dissonantie-schaken/). Met dit verschil dat hier de dissonantie geen excuus produceert: ze produceert een kostbare beslissing.
+Je kunt tijdens een proefperiode besluiten één hoofdbron te gebruiken en je vragen te noteren in plaats van meteen vijf cursussen te openen. Kijk of je daardoor stellingen bestudeert, speelt en op je fouten terugkomt. Die maatstaven liggen dicht bij je doel.
 
-## Het protocol
+Ontdek je dat vooral een te moeilijke opdracht of te weinig uitleg het probleem is, dan helpt nog minder keuze niet. Misschien moet je hulp vragen of met toegankelijker stellingen beginnen. Stel een praktische methode bij op grond van wat je ziet, ook al klinkt haar psychologische naam overtuigend.
 
-### 1. Beslis over de duur voordat je over de inhoud beslist
+Je kunt een vast repertoire houden of meer verkennen. Het belangrijkste is dat de keuze past bij wat je met je sessies wilt doen, zonder elke aarzeling aan een denkfout toe te schrijven.
 
-Dit is de belangrijkste omkering van dit artikel. Nog voordat je een opening kiest, leg vast **hoe lang** je haar zult spelen, en onder welke voorwaarden je haar mag opgeven.
+## Drie open vensters vóór het volgende toernooi
 
-Een voorbeeld van een criterium: ik speel deze opening minstens 100 gerangschikte partijen; ik evalueer pas daarna, en op basis van mijn totale score, niet op basis van mijn herinnering aan mijn nederlagen.
+Je hebt veertig minuten om je met wit voor te bereiden op een tegenstander die meerdere verdedigingen speelt. Je opent een video over een directe aanval, een partijendatabase over een positionele variant en de notities van een vriend over een zijvariant. Na een kwartier weet je vooral dat de drie auteurs overtuigend zijn. Geef elk venster een andere taak om weer greep te krijgen. Het ene levert een beginstelling, het tweede een echte verdediging om te onderzoeken en het laatste een veilige zet voor als je de precieze volgorde vergeet.
 
-Koel geschreven, voor elke investering, houdt dit criterium stand. Na een nederlaag geschreven, wordt het onderhandeld. Dit is het directe medicijn tegen rechtvaardiging van de inspanning.
+Minder keuze kan heel concreet zijn. Neem de stelling die je al het vaakst krijgt en zet haar op een echt bord. Welke van de drie bronnen legt de eerste moeilijkheid uit die je hier tegenkomt? Begint de video met een offer in een andere structuur, bewaar hem dan voor een andere week. Toont de database twintig voortzettingen zonder uitleg, neem er dan één die op je laatste partij lijkt. De notitie van je vriend is misschien het nuttigst als ze het slecht geplaatste stuk noemt. Je houdt een bron om een precieze reden, die je later opnieuw kunt bekijken.
 
-### 2. Kies snel en slecht in plaats van langzaam en goed
+Kijk ook naar wat een keuze kost die onherroepelijk lijkt. Kies je vandaag een zijvariant, dan hoef je die geen heel seizoen te spelen. Schrijf boven het bestand "oplossing voor de partij van zaterdag" en zet de andere ideeën op een lijst met datum. Open het een week later weer en voeg toe wat je tegenstander werkelijk speelde. Kwam de voorbereide stelling niet op het bord, schrijf dat dan op. Je hebt misschien aan een interessant thema gewerkt, maar de toernooiuitslag zegt niets over die variant.
 
-Aangezien de keuze een bekwaamheid vereist die alleen praktijk oplevert, is de aanvankelijke optimalisatie grotendeels illusoir. Bijna alle respectabele openingen leiden tot speelbare stellingen op jouw niveau.
+Je partner kan als filter dienen zonder de baas over je repertoire te worden. Vraag om twee zwarte antwoorden die verschillende vragen stellen. Bij het eerste moet wit zijn centrum verantwoorden. Bij het tweede moet hij beslissen waar de loper naartoe gaat. Na beide proeven weet je aan welke beslissing je het liefst verder werkt. Zo krijgt het bestand van zaterdag een reden om na die ene voorbereiding te blijven bestaan.
 
-Eén criterium volstaat: neem degene waarvan de stellingen je bevallen wanneer je ze bekijkt. Dit is een serieus criterium, omdat wat je graag bekijkt is wat je daadwerkelijk zult bewerken, en het is deze strategie van snel kiezen die het risico beperkt dat je je vergist op een criterium dat je nog niet kunt beoordelen.
+Het is tijd om de keuze weer te openen als de oorspronkelijke vraag echt is veranderd. Weet je nu waar de loper hoort maar verlies je elke stelling na dameruil, dan verdient een bron over eindspelen misschien een extra venster. Je hoeft het aantal beschikbare ideeën niet voorgoed te beperken. Het is al genoeg als je ze toelaat op het moment dat ze een herkenbare behoefte beantwoorden.
 
-### 3. Verminder de dimensies in plaats van de opties
+## Bronnen
 
-De blokkade komt zelden van het pure aantal, maar van het aantal dimensies dat gelijktijdig moet worden vergeleken: soliditeit, agressiviteit, hoeveelheid theorie, populariteit, geschiktheid voor de stijl.
-
-Kies één dimensie en beslis daarop. Bijvoorbeeld: ik wil een opening met weinig theorie. De lijst valt van twintig naar drie, en de keuze wordt mogelijk.
-
-### 4. Scheid de repertoirekeuze van de rest van de training
-
-De tijd besteed aan het kiezen is tijd die niet naar tactiek of eindspel gaat, de best gedocumenteerde posten qua rendement. Ons artikel over [de 40-40-20-regel](/nl/blog/40-40-20-regel-schaken/) beschrijft deze verdeling in detail, en [moet je echt openingen studeren](/nl/blog/moet-je-openingen-studeren/) pakt het probleem van de andere kant aan.
-
-## Wat je moet onthouden
-
-Het jamexperiment is echt en het resultaat is spectaculair. Maar het heeft de aggregatie niet doorstaan: over 63 condities en meer dan 5.000 deelnemers is het gemiddelde effect van keuzeoverbelasting nagenoeg nul, en soms omgekeerd.
-
-Wat overblijft, en nuttiger is, is een grote variantie: het effect hangt af van precieze omstandigheden. Deze omstandigheden zijn echter verenigd bij schaken, waar de opties moeilijk te vergelijken zijn, waar men geen voorafgaande voorkeur heeft, en waar het beoordelen van een repertoire een bekwaamheid vereist die men pas heeft nadat men het heeft gespeeld.
-
-Maar de belangrijkste kosten zijn niet de aanvankelijke verlamming. Het is de **instabiliteit**: een repertoire dat elke drie maanden verandert, wist de structurele ervaring die er de hele waarde van vormt.
-
-Vandaar een weinig intuïtieve conclusie. De juiste vraag is niet welke opening te kiezen, maar hoe lang haar te behouden. En dit antwoord kun je opschrijven nog voordat je hebt gekozen.
-
-**Na het lezen:** schrijf je opgeefcriterium op voordat je aan je repertoire raakt. Een aantal partijen, een scoredrempel, een datum. Eén zin volstaat, en ze is meer waard dan drie weken vergelijken.
-
----
-
-*Dit artikel maakt deel uit van een reeks over toegepaste psychologie bij schaken. Zie ook [gewoontevorming bij schaken](/nl/blog/gewoontevorming-schaken/) en [cognitieve dissonantie bij schaken](/nl/blog/dissonantie-schaken/).*
-
-## Bronnen en referenties
-
-- Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? *Journal of Personality and Social Psychology*, 79(6), 995-1006.
-- Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can there ever be too many options? A meta-analytic review of choice overload. *Journal of Consumer Research*, 37(3), 409-425.
-- Schwartz, B. (2004). *The Paradox of Choice: Why More Is Less*. Ecco.
-- Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta-analysis. *Journal of Consumer Psychology*, 25(2), 333-358.
+- Scheibehenne, B., Greifeneder, R. en Todd, P. M. (2010), "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload", *Journal of Consumer Research*, 37(3), 409-425. [Tekst van de auteurs](https://scheibehenne.de/ScheibehenneGreifenederTodd2010.pdf), DOI: 10.1086/651235.
+- Iyengar, S. S. en Lepper, M. R. (2000), "When choice is demotivating: Can one desire too much of a good thing?", *Journal of Personality and Social Psychology*, 79(6), 995-1006. [Samenvatting](https://pubmed.ncbi.nlm.nih.gov/11138768/).
+- Chernev, A., Böckenholt, U. en Goodman, J. (2015), "Choice overload: A conceptual review and meta-analysis", *Journal of Consumer Psychology*, 25(2), 333-358. [Artikelpagina en samenvatting](https://doi.org/10.1016/j.jcps.2014.08.002).

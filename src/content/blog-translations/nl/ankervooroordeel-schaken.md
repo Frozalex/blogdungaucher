@@ -1,177 +1,121 @@
 ---
-title: "Het ankervooroordeel bij het schaken: het cijfer dat je niet meer kunt ongezien maken"
+title: "Het ankervooroordeel bij het schaken: het cijfer dat je niet meer ongezien kunt maken"
 excerpt: >-
-  Tversky en Kahneman toonden aan dat een willekeurig getal, getrokken vlak voor de ogen van de
-  deelnemers, hun schattingen enorm verschoof. Het tijdperk van de engines heeft dit mechanisme
-  geïndustrialiseerd: het cijfer verschijnt nu vóór je oordeel, en het klopt, wat het veel besmettelijker
-  maakt.
-seoTitle: "Ankervooroordeel bij het schaken: de evaluatie van de engine besmet je"
+  Hoe een eerste schatting je analyse kan sturen, waarom nuttige informatie niet per se een denkfout is en hoe je je
+  ideeën met die van de engine vergelijkt.
+seoTitle: "Ankervooroordeel bij schaken: de evaluatie van de engine"
 seoDescription: >-
-  Het ankervooroordeel toegepast op het schaken: waarom de door de engine getoonde evaluatie je oordeel
-  verschuift, zelfs als je weet dat ze discutabel is, en hoe je analyseert zonder verankerd te raken.
+  Het ankervooroordeel bij schaken: hoe een getoonde evaluatie je oordeel kan verschuiven en hoe je eerst zelf
+  analyseert voordat je met de engine vergelijkt.
 frSlug: biais-d-ancrage-aux-echecs
 draft: false
 faq:
-  - question: "Wat is het ankervooroordeel?"
+  - question: "Zijn de waarden 25 en 45 gemiddelden?"
     answer: >-
-      Het is de neiging van een numerieke schatting om aangetrokken te worden naar een eerder getoond
-      getal, zelfs wanneer dat getal duidelijk niets met de vraag te maken heeft. Tversky en Kahneman
-      toonden dit aan in 1974: deelnemers die een wiel op 10 zagen stoppen, schatten het aandeel Afrikaanse
-      landen bij de VN op 25%, tegen 45% voor wie 65 hadden gezien.
-  - question: "Is het ankereffect wetenschappelijk solide?"
+      Het oorspronkelijke artikel geeft mediane schattingen. Ze horen bij de groepen die 10 en 65 als vertrekpunt kregen.
+  - question: "Is de engine raadplegen per definitie een denkfout?"
     answer: >-
-      Ja, en dat is vrij zeldzaam op dit gebied om te melden. In tegenstelling tot veel klassieke effecten
-      uit de sociale psychologie is ankering succesvol gerepliceerd in het Many Labs-project, over
-      tientallen steekproeven en meerdere landen, met soms sterkere effecten dan in het oorspronkelijke
-      onderzoek.
-  - question: "Waarin verschilt ankering van gehoorzaamheid aan de engine?"
+      Nee. De analyse levert relevante informatie. De vraag is welke rol ze in je oordeel speelt en welke grenzen de
+      getoonde berekening heeft.
+  - question: "Moet je vóór de engine een cijfer opschrijven?"
     answer: >-
-      Gehoorzaamheid bestaat uit het aanvaarden van een oordeel omdat de bron gezaghebbend is. Ankering
-      heeft geen autoriteit nodig: het werkt met getallen die expliciet willekeurig zijn getrokken voor de
-      ogen van het proefpersoon. Het is een effect van de numerieke waarde zelf, onafhankelijk van haar
-      geloofwaardigheid, wat het moeilijker te neutraliseren maakt.
-  - question: "Hoe analyseer je een partij zonder verankerd te raken door de engine?"
-    answer: >-
-      Door je evaluatie te produceren voordat je die van de engine toont, en haar op te schrijven. Een
-      oordeel dat alleen in je hoofd is geformuleerd, volstaat niet: zodra het cijfer van de engine bekend
-      is, zal je geheugen aanpassen wat je dacht gedacht te hebben. Alleen een vooraf geschreven notitie
-      maakt het mogelijk het werkelijke verschil te meten.
-  - question: "Is het gelijkstandsymbool in openingsboeken een anker?"
-    answer: >-
-      Ja, en een van de meest effectieve, omdat we het vergeten. Een stelling die geannoteerd is als
-      "gelijk" wordt nog lang als gelijk beoordeeld nadat precieze zetten een echt onevenwicht hebben
-      gecreëerd. Het theoretische anker verzet zich tegen bijstelling, des te meer omdat het als een
-      vaststaand feit wordt gezien in plaats van als een gedateerde evaluatie.
+      Een beoordeling in woorden met varianten kan ook nuttig zijn. Een precies cijfer zonder onderbouwing meet op zichzelf
+      niet hoe goed je de stelling begrijpt.
 heroImageAlt: Een klein anker houdt een abstracte ballon dicht bij de grond.
 ---
 
-Je analyseert je partij. Zet 22, ingewikkelde stelling. Je wilt weten wat je had moeten spelen.
+Je opent de analyse: +1,4 verschijnt voordat je naar de stelling hebt gekeken. Je kunt nog leren, rekenen en de variant betwisten. Je kunt alleen niet meer precies waarnemen welk oordeel je zonder deze informatie zou hebben gegeven.
 
-Je opent de analysemodule. Nog voordat je bent begonnen na te denken, verschijnt het cijfer bovenaan het scherm: **+1,4**.
+De volgorde waarin informatie verschijnt verdient dus aandacht. Dat betekent niet dat elk gebruik van een engine je oordeel besmet.
 
-Vanaf dat moment kun je deze stelling niet meer evalueren. Je kunt haar begrijpen, verkennen, ervan leren via de varianten. Maar de onafhankelijke schatting die je zou hebben geproduceerd, zal nooit bestaan, en je zult nooit weten hoezeer ze had afgeweken.
+## Het rad van Tversky en Kahneman
 
-Dat is geen luiheid. Het is een mechanisme dat werkt zelfs wanneer je het probeert te weerstaan, en zelfs wanneer je weet dat het getal absurd is.
+In het artikel van 1974 schatten deelnemers een percentage nadat ze een getal hadden gezien dat door een rad werd bepaald. Voor het aandeel Afrikaanse landen in de VN waren de mediane schattingen 25 en 45, in de groepen die respectievelijk 10 en 65 als vertrekpunt kregen.
 
-## Het gemanipuleerde rad
+Het gaat om medianen, niet om gemiddelden. De willekeurige beginwaarden beïnvloeden in dit experiment de antwoorden. Het resultaat betekent niet dat elk getal dat je ziet noodzakelijk al je volgende oordelen stuurt.
 
-Het baanbrekende experiment dateert uit 1974, in een artikel in *Science* van Amos Tversky en [Daniel Kahneman](https://nl.wikipedia.org/wiki/Ankerheuristiek), dat een van de meest invloedrijke van de eeuw zou blijven.
+### Is het effect opnieuw gevonden?
 
-De opzet is provocerend eenvoudig. Voor de deelnemer draait men een geluksrad, gegradeerd van 0 tot 100. Het stopt op een getal. In werkelijkheid is het gemanipuleerd en kan het alleen stoppen op **10** of op **65**.
+In 2014 herhaalden Klein en collega's dertien klassieke en recentere effecten uit de psychologie bij 36 steekproeven, samen 6.344 deelnemers. Volgens hun samenvatting kwamen er tien consequent terug, kreeg één zwakke steun en twee geen. De drie uitzonderingen die ze noemen gaan over ingebeeld contact en over blootstelling aan een vlag of aan geld, niet over ankers. Het effect van een beginwaarde op een schatting heeft dus een steviger basis dan sommige andere bekende effecten.
 
-Vervolgens worden twee vragen gesteld. Eerst: is het percentage Afrikaanse landen dat lid is van de VN groter of kleiner dan dit getal? Dan: wat is dat percentage, volgens jou?
+Ook dat onderzoek gaat over schattingsvragen, niet over schakers die naar een engine kijken. Hoe groot het effect in jouw analyses is, kun je er niet uit aflezen.
 
-De deelnemers die het rad op 10 zagen stoppen, antwoorden gemiddeld **25%**. Zij die 65 zagen, antwoorden **45%**.
+## Nuttige informatie kan je zoektocht ook sturen
 
-Twintig punten verschil, geproduceerd door een getal dat **onder hun ogen** willekeurig werd getrokken, zonder de geringste relatie met de vraag.
+De evaluatie van een engine verschilt van het willekeurige getal van het rad: ze komt uit een berekening over de stelling. Er gewicht aan geven kan redelijk zijn. Je moet dan wel weten wat je ziet: welke engine, welke diepte, welke instellingen en vanuit welke kleur de score is gegeven.
 
-Dat is wat het resultaat zo verontrustend maakt. Het gaat niet om vertrouwen in een bron. Niemand denkt dat een loterijwiel informatie bezit over de samenstelling van de VN. Het getal werkt toch, omdat het het vertrekpunt wordt van waaruit de geest bijstelt, en die **bijstelling is systematisch onvoldoende**.
+Het cijfer is geen volledig bewijs van de waarde van elke stelling. Een langere of andere zoektocht kan de evaluatie veranderen. Ook een oordeel "gelijk" in een boek hoort bij die precieze stelling; neem het niet ongezien mee na meerdere nieuwe zetten.
 
-### Een effect dat overleefd heeft
+Ankering levert een hypothese over de invloed van een eerste schatting. Hoe sterk die in je analyses is, kun je niet rechtstreeks uit het experiment met het rad afleiden.
 
-Dit moet vermeld worden, omdat deze reeks veel tijd heeft besteed aan het ontmantelen van klassiekers.
+## Vorm eerst een oordeel en vergelijk daarna
 
-Ankering is niet een van hen. Het staat op de lijst van effecten die getest zijn door het Many Labs-project, dat beroemde resultaten opnieuw uitvoerde over tientallen steekproeven in meerdere landen. Ankering werd **solide gerepliceerd**, met soms sterkere effecten dan in het oorspronkelijke onderzoek.
+Kies bij het trainen een stelling en noteer je beoordeling voordat je de engine start. Dat mag in woorden: ruimtevoordeel, onveilige koning, onzeker eindspel. Je hoeft geen precisie tot op een honderdste pion te verzinnen.
 
-Met andere woorden: wanneer dit artikel je vertelt dat het cijfer van de engine je oordeel verschuift, is dat geen extrapolatie van een fragiel resultaat. Het is een van de best gevestigde verschijnselen van de besluitvormingspsychologie. Het brein behandelt een getal niet als een neutraal gegeven: zodra het het waarnemingsveld binnenkomt, wordt het een referentiepunt van waaruit al het overige berekend wordt, een mechanisme dat verwant is aan de aandachtsbias die de blik vangt op wat direct zichtbaar is in plaats van op wat telt.
+Voeg de varianten toe die je oordeel steunen. Bekijk daarna de analyse en vraag wat het verschil verklaart. Een verschil in cijfers vat je niveau of je vooruitgang niet samen.
 
-## Wat ankering onderscheidt van eenvoudige deferentie
+Je kunt de evaluatie tijdelijk verbergen als de interface dat toelaat. Het is een pedagogische mogelijkheid om te proberen, niet de enige bewezen bescherming tegen een denkfout.
 
-Een noodzakelijke verduidelijking, omdat het onderwerp lijkt op ons artikel over [gehoorzaamheid aan autoriteit bij het schaken](/nl/blog/gehoorzaamheid-aan-autoriteit-schaken/), en er op een beslissend punt van verschilt.
+## Rating en klok vragen om een andere lezing
 
-Deferentie bestaat uit het aanvaarden van een oordeel **omdat de bron competent is**. Dat is een redenering, en vaak correct: de engine heeft gelijk, je erbij aansluiten is rationeel.
+De rating van je tegenstander kan helpen om je op een partij voor te bereiden en een verwachte score te schatten. Bij een verschil van 200 punten geeft de gebruikelijke Elo-formule de lager geplaatste speler een verwachte score van ongeveer 0,24 per partij, remises meegerekend. Dat is geen kans op winst, en het maakt geen enkele zet goed op gezag van de rating. Houd die vraag apart van het [halo-effect](/nl/blog/halo-effect-schaken/).
 
-Ankering vraagt geen enkele competentie van de bron. Het werkt met een loterijwiel. Het is geen beslissing om te vertrouwen: het is een effect van de **numerieke waarde zelf**, die zich vestigt als vertrekpunt vóór elke redenering.
+Het speeltempo verandert wel echt wat bedenktijd kost. Drie minuten wegen in een rapidpartij niet hetzelfde als in een klassieke partij; die aanpassing is op zichzelf geen irrationeel anker.
 
-Twee praktische gevolgen vloeien voort uit dit verschil.
+Gebruik de engine om je ideeën te onderzoeken en houd een conclusie over die je kunt uitleggen. De kwaliteit van die uitleg telt zwaarder dan een los verschil in cijfers.
 
-**Weten dat het getal twijfelachtig is, beschermt niet.** De deelnemers wisten dat het rad willekeurig was. Dat veranderde niets.
+## Een cijfer kan informatief zijn zonder definitief te zijn
 
-**Een exact getal verankert nog beter dan een onjuist getal.** Aangezien het effect niet afhangt van geloofwaardigheid maar juist beter werkt naarmate je meer reden hebt om niet te weerstaan, verenigt de evaluatie van de engine de slechtst mogelijke omstandigheden: ze is numeriek, precies en juist.
+De evaluatie van een engine volgt uit een methode en uit zoekomstandigheden. De officiële documentatie van Stockfish legt uit dat je de genormaliseerde schaal niet als een eenvoudige optelling van materiaal moet opvatten. De kansen die sommige weergaven tonen, komen uit modellen en bepaalde speelomstandigheden; ze geven niet rechtstreeks jouw persoonlijke kans om een clubpartij te winnen.
 
-## De vier ankers van de schaker
+Daarmee verandert de vraag die je stelt. Bij **+1,4** kun je vragen: welk voordeel laat de variant zien, welke verdedigingen zijn onderzocht en bij welke kleur hoort het teken? Een los getal zegt niet of het voordeel uit een pion, een onveilige koning, initiatief of een gunstige overgang komt.
 
-### 1. De evaluatie van de engine
+Het pedagogische probleem ontstaat als je daarna alleen nog redenen zoekt om het teken te bevestigen. Je kunt dan een aannemelijk commentaar schrijven zonder het mechanisme te hebben gevonden. Vraag om je begrip te controleren naar een variant die het oordeel steunt en naar een verandering in de stelling waardoor je het zou herzien.
 
-Dat is de belangrijkste, en historisch gezien de nieuwste.
+## Drie manieren om je oordeel met de engine te vergelijken
 
-Vóór de jaren 2000 moest een speler die een stelling analyseerde **zijn eigen oordeel produceren**. Er bestond geen alternatief. De autonome evaluatie was een dwang van het systeem, geen persoonlijke discipline.
+**Voordat je de score kent**, noteer je een beoordeling in woorden met je redenen. Zo bewaar je een spoor van je eerste redenering. Die kan fout zijn, maar je kunt haar nog verbeteren.
 
-Vandaag verschijnt het cijfer standaard, vaak nog voordat je naar de stelling hebt gekeken. En het werkt zich continu bij terwijl je aan het verkennen bent.
+**Nadat je de score hebt gezien**, leg je hem uit zonder de eerste variant over te schrijven. Zoek de lastigste verdediging en waarom die niet volstaat, of waarom ze de evaluatie verandert. Je hoeft geen getal tot op de honderdste na te bootsen.
 
-Het resultaat is dat het tijdperk van de engines de **ankering heeft geïndustrialiseerd**. Niet omdat spelers lui zouden zijn geworden, maar omdat de volgorde waarin informatie verschijnt, is omgekeerd. Het cijfer komt vóór het oordeel, terwijl het erna zou moeten komen.
+**Na de correctie** neem je de stelling opnieuw zonder hulp en daarna een verwante stelling. Herken je de reden van het voordeel niet meer zodra één stuk op een ander veld staat, dan had je misschien het oordeel onthouden in plaats van het idee. Dit voorstel is geen experiment dat bewijst dat ankering verdwijnt; het maakt je leren waarneembaar.
 
-En het effect stopt niet bij de algehele evaluatie. Eenmaal verankerd op +1,4 zoek je niet meer naar dezelfde dingen: je zoekt waarom het winnend is, je zoekt niet meer of het winnend is. Het anker stuurt het zoeken, wat het direct koppelt aan het [bevestigingsvooroordeel](/nl/blog/bevestigingsvooroordeel-schaken/).
+## Een voorbeeld waarin een nieuw feit een nieuwe vraag vraagt
 
-### 2. Het klassement van de tegenstander
+Stel je een fictieve partij voor: je wint een toren en beschouwt de stelling als gewonnen. Op de volgende zet opent je tegenstander een lijn naar je koning. Materieel sta je nog steeds beter, maar dat beantwoordt de dringende vraag niet meer: dreigt er mat?
 
-Let op het onderscheid met het [halo-effect](/nl/blog/halo-effect-schaken/), dat betrekking heeft op de **waargenomen kwaliteit** van zijn zetten. Hier gaat het om een cijfermatige schatting: wat zijn mijn kansen in deze partij.
+Houd je aan het oude oordeel vast, dan heb je het misschien te weinig bijgesteld. Toch moet je eerst naar de zetten kijken voordat je het een denkfout noemt. Misschien is de dreiging te weerleggen en klopt de eerste beoordeling nog. Dat je gerustgesteld was, bewijst op zichzelf geen redeneerfout.
 
-Een speler ziet "1890" en schat zijn kansen op 20%. De Elo-formule geeft echter een precieze waarde, en voor een verschil van 200 punten geeft ze ongeveer 24% aan voor de lager geklasseerde speler. De meeste clubspelers onderschatten dit cijfer, soms flink, omdat ze bijstellen vanaf een anker geleverd door het getoonde verschil in plaats van te berekenen.
+Een voorgestelde praktische regel is opnieuw te beoordelen na een grote verandering: een belangrijke slagzet, dameruil, een geopende lijn of een koning die minder veilig staat. Je begint niet van voren af aan; je vraagt wat de nieuwe informatie werkelijk verandert.
 
-### 3. Het theoretische oordeel
+## Ook het eerste commentaar van een partner kan de analyse sturen
 
-Het meest discrete van de vier, omdat het niet op een getal lijkt.
+Een anker hoeft geen getal te zijn. "Hier stond je totaal verloren" kan het kader van de hele sessie worden. Je gaat elke zet als een wanhoopspoging uitleggen voordat je hebt nagegaan of de stelling werkelijk verloren was.
 
-Een openingsvariant die in een boek "gelijk" wordt genoemd, geeft je een anker dat vijftien zetten echte partij zal overleven. Je blijft de stelling als evenwichtig evalueren, terwijl precieze keuzes een echt onevenwicht hebben gecreëerd.
+Houd bij een gezamenlijke analyse de diagnose en het bewijs apart. Zet de stelling op, vraag de deelnemers naar kandidaatzetten en onderzoek dan de varianten. Een sterkere speler kan gelijk hebben; zijn gezag maakt het zoeken naar het argument niet overbodig.
 
-Wat dit anker bijzonder resistent maakt, is dat het wordt waargenomen als een **feit** en niet als een evaluatie. Het is echter een evaluatie, geproduceerd op een gegeven datum, vaak door een auteur die met hulpmiddelen van een andere generatie werkte. Ons artikel over [het overlevendenvooroordeel bij het schaken](/nl/blog/overlevendenvooroordeel-schaken/) toont door welk filter dit corpus is opgebouwd.
+Dat is geen reden om het oordeel van een expert steeds af te wijzen. Betrouwbare kennis gewicht geven is redelijk. De bescherming bestaat erin dat je kunt blijven vragen waarom, en de conclusie herziet als de stelling dat vraagt. Hoe gezag daarbij meespeelt, lees je in het artikel over [gehoorzaamheid aan autoriteit](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/).
 
-### 4. De klok
+## Wat een kleine persoonlijke vergelijking kan laten zien
 
-Deze gaat volledig onopgemerkt voorbij.
+Je kunt meerdere stellingen zonder zichtbare score analyseren en ze dan met de uitleg van de engine vergelijken. Noteer de verschillen die terugkeren: een aanval overschat, een eindspel onderschat of een verdediging vergeten. Kies daarna een thema om aan te werken.
 
-Je bedenktijd verankert je begrip van wat een normale denktijd is. In 90 minuten lijken drie minuten voor een zet redelijk. In 15 minuten lijken drie minuten enorm.
+Om een ankereffect te meten is meer nodig: vergelijkbare stellingen, een gecontroleerde volgorde van informatie en een vooraf bepaalde maat. Een persoonlijke reeks kan je training sturen zonder deze oorzaak af te zonderen. Het nuttige resultaat blijft een juistere uitleg van stellingen, niet het gevoel dat je oordeel eindelijk van elke invloed bevrijd is.
 
-Maar de tijd die een stelling verdient, hangt niet af van de bedenktijd: die hangt af van de stelling. De bedenktijd bepaalt alleen het totale budget. Een speler verankerd op zijn bedenktijd verdeelt zijn tijd proportioneel, in plaats van naar moeilijkheidsgraad.
+## Als het eerste diagram uit een andere kolom komt
 
-## Het protocol
+Neem een blad en trek twee kolommen. Zet links een stelling met een ver opgerukte witte pion op de damevleugel. Teken rechts dezelfde stelling vlak na een ruil die vooral een zwarte toren vrijmaakt. Je hebt geen beroemd voorbeeld nodig: gebruik een van je eigen partijen waarin een toren achter de pion actief wordt. Schrijf onder elk diagram wie aan zet is. Zo houd je de stelling die je eerste indruk gaf voor ogen, ook als ze van het bord is verdwenen.
 
-### 1. Schrijf je evaluatie op voordat je die van de engine toont
+Hoe zou je de eerste stelling beschrijven aan iemand die bij je tafel komt staan? Je kunt zeggen dat de opgerukte pion de beweeglijkheid van de tegenstander beperkt, en de toren aanwijzen die hem steunt. Dek nu de linkerkolom af. Welk stuk valt rechts de pion aan en welk stuk verhindert dat hij oprukt? De eerste beschrijving kan nog kloppen. Ze kan ook de helft van haar redenen hebben verloren, juist omdat de toren nu van ver aanvalt. Dat de pion in beide kolommen staat, garandeert niet dat hij in de praktijk evenveel waard is gebleven.
 
-Dit is de centrale regel, en ze sluit aan bij die in twee andere artikelen van deze serie. Deze overeenkomst is geen herhaling: het is het teken dat één gebaar tegen drie verschillende mechanismen beschermt.
+Schrijf dan twee bescheiden voorspellingen op. Hoeveel zetten heeft de zwarte koning in het linkerdiagram nodig om in te grijpen als niemand hem tegenhoudt? Hoeveel zetten heeft de toren rechts nog nodig om aan te vallen? Waar een koning drie zetten over doet, kan een toren met één beweging zijn. Je hebt gevonden wat er veranderde: de tijd die de verdediger heeft om te reageren. Dat detail is een betere reden om een indruk te herzien dan een nieuw algemeen oordeel als "wit staat waarschijnlijk minder".
 
-Twee vereisten, en de tweede is degene die we verwaarlozen.
+Doe de tegenproef door een vriend met de tweede kolom te laten beginnen. Geef het diagram zonder je aantekeningen. Misschien ziet je vriend meteen torenactiviteit waar je niet aan dacht, of juist een eenvoudige manier om de pion te dekken. Vergelijk eerst de varianten en pas daarna de volgorde waarin jullie de stellingen ontdekten. Zijn jullie het na controle eens, dan hoef je geen fout te verzinnen. Verschillen jullie nog, zoek dan de eerste precieze zet waarop jullie antwoorden uiteenlopen.
 
-**Een getal, geen indruk.** Schrijf "+0,5" of "licht beter voor wit, ongeveer +0,5". Een vage evaluatie kan niet worden vergeleken, dus meet niets.
-
-**Op schrift.** Dat is onmisbaar, en niet uit pedanterie. Zodra het cijfer van de engine bekend is, zal je herinnering aan wat je dacht in die richting worden bijgesteld. Dat is het mechanisme beschreven in ons artikel over [valse herinneringen bij het schaken](/nl/blog/valse-herinneringen-schaken/). Zonder voorafgaande notitie zul je oprecht denken iets vergelijkbaars te hebben gedacht.
-
-### 2. Analyseer eerst met de engine uit
-
-Neem in een partij de drie kritieke stellingen en werk ze volledig zonder hulp uit: kandidaten, varianten, eindevaluatie. Twintig minuten. Zet dan de engine aan.
-
-Het doel is niet om dezelfde antwoorden als de machine te vinden, dat zul je niet. Het is om **een autonoom oordeel te produceren waarvan het verschil meetbaar is**, want dat verschil is het enige dat je informeert over je werkelijke niveau.
-
-### 3. Verberg het cijfer tijdens het verkennen
-
-De meeste interfaces staan toe de evaluatie te verbergen. Verken de varianten terwijl je haar verborgen houdt, en onthul haar pas aan het einde van elke lijn.
-
-Zonder dat werkt het anker zich voortdurend bij en volg je enkel een helling, wat het zeer aangename maar volledig misleidende gevoel geeft de stelling te begrijpen.
-
-### 4. Dateer je theoretische ankers
-
-Wanneer een boek of video aankondigt dat een lijn gelijk is, noteer dan wanneer die evaluatie is geformuleerd en met welke middelen. Een evaluatie uit 2005 over een scherpe tactische stelling heeft niet dezelfde status als een evaluatie uit 2024.
-
-## Wat je moet onthouden
-
-Een gemanipuleerd rad dat op 10 of 65 stopt, verschuift met twintig punten de schatting die mensen maken van de samenstelling van de VN. Het getal is willekeurig, ze zien het getrokken worden, en het werkt toch. Dat is ankering, en in tegenstelling tot veel klassiekers uit de sociale psychologie heeft het solide weerstand geboden aan replicaties.
-
-Bij het schaken is dit mechanisme van schaal veranderd met de engines. Het probleem is niet dat de machine gelijk heeft, ze heeft gelijk. Het probleem is de **volgorde van verschijning**: het cijfer komt vóór je oordeel, terwijl het pas nadien pedagogische waarde heeft.
-
-En dat allemaal weten beschermt niet, aangezien het effect werkt zelfs op getallen waarvan we weten dat ze absurd zijn. De enige verdediging is procedureel, en ze duurt tien seconden: schrijf je evaluatie op, toon dan die van de engine, en bekijk het verschil.
-
-Dat verschil is jouw vooruitgang. De evaluatie van de engine daarentegen leert je niets over jezelf.
-
-**Na het lezen:** open je laatste partij, kies drie stellingen, en schrijf je cijfermatige evaluatie van elk op voordat je iets aanzet. Bewaar de notitie: over zes maanden zal het opnieuw doen van deze oefening je vertellen of het verschil kleiner is geworden.
-
----
-
-*Dit artikel maakt deel uit van een serie over toegepaste psychologie bij het schaken. Het gaat dieper in op een denkfout gepresenteerd in ons overzicht van [5 cognitieve denkfouten die je laten blunderen](/nl/blog/5-cognitieve-denkfouten-blunder/). Zie ook [gehoorzaamheid aan autoriteit bij het schaken](/nl/blog/gehoorzaamheid-aan-autoriteit-schaken/) en [het halo-effect bij het schaken](/nl/blog/halo-effect-schaken/).*
+Dit blad werkt ook bij een becommentarieerde partij waarin "groot voordeel" wordt aangekondigd en er dan vijftien zetten niets volgt. Reconstrueer het eerste diagram op het moment van de aankondiging. Zet het tweede bij de eerste onomkeerbare verandering: dameruil, een doorbroken pionnenketen, een koning die meedoet. Merk je dat het oude oordeel alleen overleeft omdat niemand het opnieuw bekeek, zet er dan je eigen notitie bij. De volgende lezer weet dan welke hypothese hij kan toetsen, ook als hij het uiteindelijk met de commentator eens is.
 
 ## Bronnen
 
-- Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131.
-- Klein, R. A., et al. (2014). Investigating variation in replicability: A "Many Labs" replication project. *Social Psychology*, 45(3), 142–152.
-- Klein, R. A., et al. (2018). Many Labs 2: Investigating variation in replicability across samples and settings. *Advances in Methods and Practices in Psychological Science*, 1(4), 443–490.
-- Epley, N., & Gilovich, T. (2006). The anchoring-and-adjustment heuristic: Why the adjustments are insufficient. *Psychological Science*, 17(4), 311–318.
+- Stockfish-team, *Frequently Asked Questions*, onderdeel "Interpretation of the Stockfish evaluation". [Officiële documentatie](https://official-stockfish.github.io/docs/stockfish-wiki/Stockfish-FAQ.html).
+- Tversky, A. en Kahneman, D. (1974), "Judgment under Uncertainty: Heuristics and Biases", *Science*, 185(4157), 1124-1131. [Oorspronkelijke tekst](https://fbaum.unc.edu/teaching/articles/Science_1973_JudgmentUnderUncertainty.pdf).
+- Klein, R. A., et al. (2014), "Investigating Variation in Replicability: A 'Many Labs' Replication Project", *Social Psychology*, 45(3), 142-152. [Artikelpagina en samenvatting](https://doi.org/10.1027/1864-9335/a000178).

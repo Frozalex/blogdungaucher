@@ -1,97 +1,107 @@
 ---
 title: "Schaken versus muziek: twee scholen van concentratie"
 excerpt: >-
-  Men zegt dat muziek het brein als niets anders ontwikkelt. En schaken? Een vergelijking
-  van de neurologische effecten van regelmatige beoefening in beide disciplines.
+  Schaken en muziek: vergelijk wat je leert, bekijk een experiment met muzieklessen en begrijp waarom je de algemene
+  cognitieve voordelen op basis van onderzoek niet kunt rangschikken.
 seoTitle: "Schaken versus muziek: welk effect op het brein?"
-seoDescription: "Schaken of muziek: welke activiteit is het meest vormend voor het brein? Plasticiteit, concentratie, neurowetenschappen: de volledige vergelijking."
+seoDescription: >-
+  Schaken en muziek: vergelijk expertise, concentratie en leren, zonder hun cognitieve waarde te rangschikken of
+  verschillen voor effecten aan te zien.
 frSlug: echecs-vs-musique-cerveau
 draft: false
 faq:
   - question: "Verandert muziek het brein meer dan schaken?"
     answer: >-
-      Anatomisch gezien wel: IRM-studies tonen meer uitgesproken structurele verschillen bij
-      muzikanten (dikker corpus callosum, meer ontwikkelde auditieve cortex). Maar dit betekent
-      niet dat muziek de algemene intelligentie meer ontwikkelt: de voordelen blijven
-      <strong>grotendeels domeinspecifiek</strong>.
-  - question: "Moet je jong beginnen om een effect te hebben?"
-    answer: >-
-      Hoe jonger je begint, hoe meer uitgesproken de structurele aanpassingen zijn, vooral voor
-      muziek. Maar functionele veranderingen treden op elke leeftijd op bij regelmatige beoefening.
-      <strong>Het is nooit te laat om te beginnen.</strong>
+      Op basis van de bronnen in dit artikel kun je die rangschikking niet maken. Resultaten met verschillende metingen en
+      groepen vormen geen rechtstreekse vergelijking.
   - question: "Zijn muzikanten beter in schaken?"
     answer: >-
-      Niet specifiek. Enkele vaardigheden overlappen (aanhoudende concentratie, patroongeheugen),
-      maar de directe overdracht is zwak. De meeste grote muzikanten spelen niet op hoog niveau
-      schaken, en omgekeerd.
+      Het aangehaalde overzicht toont geen rechtstreekse overdracht van muzikale expertise naar schaken aan.
+  - question: "Hoe kies je?"
+    answer: >-
+      Kies op grond van wat je wilt leren, je plezier en de omstandigheden waarin je kunt oefenen. Er is geen algemene winst
+      in intelligentie gegarandeerd.
 heroImageAlt: Een stemvork en een schaakpaard waarvan de schaduwen samenkomen.
 ---
 
-In de populaire cultuur bestaat een diepgewortelde overtuiging: muziek zou het beste zijn wat je voor je brein kunt doen. Het Mozart-effect, de studies over professionele muzikanten, de metaforen over de "universele taal" en emotionele intelligentie: muziek geniet een wetenschappelijke aura die maar weinig andere activiteiten bezitten.
+Er bestaat een hardnekkige overtuiging: muziek zou het beste zijn wat je voor je brein kunt doen. Schakers hebben ook hun argumenten. Wil je de twee activiteiten vergelijken, dan moet je eerst bepalen wat je wilt meten.
 
-Schakers van hun kant brengen hun eigen argumenten in. Studies tonen aan dat schaakkampioenen hersengebieden gebruiken die niet-spelers niet activeren. Onderzoek suggereert cognitieve voordelen bij kinderen die het spel leren. Beide kampen hebben hun gegevens.
+## Kernpunten
 
-Wat ik hier wil doen, is onderzoeken wat de neurowetenschap werkelijk zegt over de impact van elke discipline, zonder voorkeur voor de ene of de andere.
+- Om activiteiten te vergelijken heb je dezelfde metingen en vergelijkbare groepen nodig.
+- Een verschil op een hersenscan meet niet rechtstreeks de algemene intelligentie.
+- De geoefende taken verschillen; hun algemene voordelen kun je niet uit dat verschil afleiden.
+- Verre transfer blijft onzeker in goed gecontroleerd onderzoek.
 
-## Wat muziek met het brein doet: de neurologische balans
+## Een verschil in de hersenen is geen ranglijst
 
-Het onderzoek naar professionele muzikanten behoort tot de rijkste in de cognitieve neurowetenschappen. Structurele MRI-studies bij muzikanten die vóór hun zevende levensjaar begonnen met hun opleiding tonen meetbare anatomische verschillen ten opzichte van niet-muzikanten.
+Twee beeldvormingsstudies bij verschillende groepen, met verschillende metingen, laten je niet beslissen welke activiteit het brein "het meest verandert". Een anatomisch verschil is niet vanzelf een algemeen cognitief voordeel.
 
-Het meest robuuste resultaat betreft het [corpus callosum](https://nl.wikipedia.org/wiki/Corpus_callosum), de bundel zenuwvezels die de twee hersenhelften met elkaar verbindt. Dit is significant meer ontwikkeld bij muzikanten, met name in het voorste deel. Dit verschil is consistent met de bimanuale aard van veel instrumenten: pianospelen of gitaarspelen vereist een fijne coördinatie tussen beide handen, wat de interhemisferische connectiviteit stimuleert.
+Onderscheid ook beroepsbeoefenaars die na vele jaren zijn overgebleven en beginners die een training krijgen. In het eerste geval kunnen verschillen al vóór een deel van de oefening hebben bestaan. In het tweede helpt een vergelijkingsgroep om de effecten van de activiteit af te zonderen.
 
-De primaire auditieve cortex en de daarmee samenhangende gebieden zijn ook meer ontwikkeld bij muzikanten. Ze discrimineren toonhoogten met grotere precisie, detecteren timbreveranderingen sneller, en verwerken melodie met verhoogde cerebrale efficiëntie.
+Zet je een hersengebied dat bij muzikanten wordt genoemd tegenover een ander dat bij schakers wordt genoemd, dan lijkt dat een rechtstreekse vergelijking. Deze bronnen rechtvaardigen die niet.
 
-Functionele studies tonen bovendien dat het brein van experts muziek anders verwerkt. Waar een niet-muzikant bij het beluisteren van een melodie hoofdzakelijk de auditieve gebieden gebruikt, activeert een getrainde muzikant gelijktijdig de motorische gebieden (als om innerlijk te "spelen" wat hij hoort), de visuele gebieden (notenlezen) en de emotionele gebieden met bijzondere intensiteit.
+## Wat je in elke activiteit oefent
 
-## Wat schaken met het brein doet: een ander profiel
+Met een instrument kun je een reeks bewegingen oefenen, luisteren naar wat je voortbrengt, het ritme bijstellen of noten lezen. Bij schaken kun je een stelling reconstrueren, een dreiging controleren en uit meerdere plannen kiezen. Het zijn voorbeelden van oefeningen, geen twee hersenprofielen die elkaar uitsluiten.
 
-Aan de kant van schaken zijn neuroimaging-studies minder talrijk geweest, maar ze hebben resultaten opgeleverd die vergelijkbaar interessant zijn.
+Een muzikant kan langzaam over een interpretatie nadenken; een schaker kan onder grote tijdsdruk beslissen. Concentratie en emotie horen niet bij slechts een van de twee. Druk van een publiek kan in beide voorkomen.
 
-De meest geciteerde studie is die van Atherton et al. (2003), gepubliceerd in Neuropsychologia, die aantoont dat expertspelers vaker de rechterhersenhelft gebruiken (typisch geassocieerd met holistische vormherkenning) dan beginners, die vaker de linkerhersenhelft gebruiken (sequentieel analytisch redeneren). Dit resultaat suggereert dat schaakexpertise de verwerkingswijze transformeert: van moeizame analyse naar intuïtieve herkenning.
+## Overdracht is een aparte vraag
 
-Recentere studies hebben dit beeld verfijnd. De prefrontale gebieden die verband houden met executieve functies (planning, inhibitie, flexibiliteit) tonen een versterkte activering bij expertspelers. De sulcus temporalis superior en de insula, betrokken bij de herkenning van complexe patronen en de theorie van de geest, zijn eveneens actiever.
+Sala en Gobet (2017) onderzoeken het bewijs voor verre transfer bij muziektraining, schaken en training van het werkgeheugen. Hun overzicht maant tot voorzichtigheid bij beloften over schoolse of algemene cognitieve voordelen. De kwaliteit van de controlegroepen telt mee in de uitleg van de effecten.
 
-Wat opmerkelijk is: schaakexpertise produceert een neuronale "economie". Experts verwerken dezelfde informatie met minder zichtbare moeite (verminderde activering in bepaalde gebieden voor moeizame verwerking), omdat hun gespecialiseerde circuits direct overnemen wat de beginner expliciet moet berekenen.
+Dat bewijst niet dat leren nooit elders iets oplevert. Je mag een verbetering in een geoefende taak alleen niet als een algemene stijging van intelligentie voorstellen. Je kunt ook niet besluiten dat elke muzikant beter zal schaken, of omgekeerd.
 
-## Concentratie: verschillende mechanismen, vergelijkbare resultaten
+## Kiezen zonder neurologische belofte
 
-Beide disciplines worden geassocieerd met verbeteringen in aanhoudende concentratie. Maar de mechanismen zijn verschillend.
+Vraag je af wat je graag wilt leren en onder welke omstandigheden je het kunt volhouden. Speel je graag in een groep, dan telt een ensemble of een schaakclub voor jou misschien zwaarder dan een argument over een hersengebied.
 
-Muziek traint concentratie via temporele synchronisatie en multimodale integratie. Een spelende muzikant handhaaft tegelijkertijd aandacht voor zijn eigen geluidsproductie (auditieve feedback), zijn bewegingen (proprioceptieve feedback), de bladmuziek (visuele verwerking) en de algemene muzikale context (melodie, harmonie, ritme). Deze integratie van meerdere informatiestromingen in real time, met nultolerantie voor timingfouten, is een intense cognitieve training.
+Je kunt beide doen, zonder op een aangetoonde wisselwerking te wachten. Wil je je vooruitgang volgen, kies dan een maat die bij de activiteit hoort: een passage beter in het gekozen tempo spelen, een eindspel begrijpen of na de partij een fout uitleggen.
 
-Schaken traint concentratie via inhibitie en uitgestelde planning. De grootste uitdaging is niet het coördineren van meerdere gelijktijdige stromingen, maar het onderhouden van een mentale representatie van een positie die nog niet bestaat: de toekomstige positie na meerdere anticipatiebewegingen. Deze concentratievorm, dichter bij "boomdenken", doet sterk een beroep op het werkgeheugen en de executieve functies.
+Als volwassene beginnen maakt leren niet nutteloos. Met de bronnen van dit artikel kun je alleen geen gezamenlijke ideale leeftijd vaststellen, en geen gegarandeerd anatomisch voordeel voor wie vóór zijn zevende begint.
 
-Een directe vergelijkende studie tussen muzikanten en expertschakers op taken van aanhoudende aandacht zou waarschijnlijk betere prestaties in beide groepen laten zien ten opzichte van niet-beoefenaars, maar om verschillende redenen.
+Je mag beide activiteiten kiezen om wat je er doet. Je hoeft ze niet te scheiden met een ranglijst van hersenontwikkeling.
 
-## De paradox van de overdracht
+## Een experiment met muziek vergelijkt muziek en schaken niet rechtstreeks
 
-Beide disciplines hebben hetzelfde probleem: hun cognitieve voordelen zijn grotendeels niet overdraagbaar.
+Schellenberg (2004) verdeelde **144 kinderen** willekeurig over keyboardles, zangles, toneelles en geen les. Hun vaardigheden werden vóór en na het lesjaar gemeten; de analyses van de verandering gaan over 132 kinderen die tot het einde werden gevolgd. Het onderzoek meldt een grotere, maar betrekkelijk kleine stijging van het IQ in de muziekgroepen.
 
-Voor muziek is het Mozart-effect het symbool van deze illusie. De theorie van het Mozart-effect, gepopulariseerd in de jaren 1990, beweerde dat naar klassieke muziek luisteren tijdelijk de cognitieve prestaties verhoogde, met name de ruimtelijke prestaties. Latere studies toonden aan dat dit effect ofwel onbestaand was, ofwel triviaal (te danken aan algemene emotionele activering, reproduceerbaar met welke gewaardeerde muziek dan ook).
+Het protocol is nuttig om te bekijken omdat het een andere kunstactiviteit als vergelijking en een willekeurige verdeling bevat. Er is echter geen groep met schaaklessen en geen vergelijking van de anatomische effecten van de twee activiteiten. Het gaat over kinderen uit gezinnen die wilden meedoen, niet over alle volwassenen die vandaag een instrument zouden oppakken.
 
-De voordelen van actieve muziekbeoefening (en niet van luisteren) zijn robuuster maar blijven specifiek. Muzikanten zijn beter dan gemiddeld in auditieve discriminatie en fijne motorcoördinatie. Ze tonen geen algemene superioriteit in logisch redeneren, verbaal geheugen of vloeiende intelligentie zodra de vergelijkingen correct worden gecontroleerd.
+Dit resultaat verdient dus zijn plaats zonder een algemeen oordeel te worden. Je kunt een positief experiment en een terughoudender overzicht samen bespreken: kijk naar de meting, de vergelijking en de kwaliteit van al het onderzoek samen, in plaats van alleen de kop te kiezen die je bevalt.
 
-Voor schaken komt de meta-analyse van Sala en Gobet (2016) tot een vergelijkbare conclusie: de voordelen zijn domeinspecifiek. Schakers zijn beter dan gemiddeld in het oplossen van schaakproblemen en in bepaalde visuospatiële taken die dicht bij het spel liggen. Ze tonen geen algemene superioriteit in abstract probleemoplossen dat niets met het spel te maken heeft.
+## Leren, selectie en training zijn niet dezelfde vraag
 
-## Wat de twee disciplines niet even goed aanleren
+Verschillen beroepsbeoefenaars op een test van mensen die niet oefenen, dan zijn er meerdere verklaringen: hun vaardigheden vooraf, hun opleiding, de selectie in de loop der jaren en de effecten van het oefenen. Een hersenscan kiest niet vanzelf tussen die verklaringen.
 
-Er zijn vaardigheden die de ene beter aanleert dan de andere.
+Wil je een verandering door leren onderzoeken, dan zeggen een meting vooraf en achteraf en een zinvolle vergelijking meer dan een momentopname van groepen die al bestaan. Je moet dan wel meten wat je belooft: ritmische precisie, geheugen, aandacht, schoolresultaat of hersenstructuur. Die maatstaven vervangen elkaar niet.
 
-Muziek leert beter omgaan met fouten in het openbaar. Een fout maken op het podium, voor een publiek, midden in een uitvoering, en doorgaan zonder overweldigd te raken: dit is een psychologische vaardigheid die muzikanten in optreden ontwikkelen. Schaken stelt je niet bloot aan dit soort directe sociale druk.
+Hoe geconcentreerd je je tijdens een sessie voelt, zegt ook niet hoeveel je een week later nog weet. Je kunt heel betrokken zijn en weinig onthouden, of met tegenzin aan een moeilijke passage werken en haar goed leren. Het gevoel en het geleerde zijn twee nuttige waarnemingen die je apart moet houden.
 
-Schaken leert beter omgaan met strategische druk op de lange termijn. Een schaakpartij kan vijf uur duren zonder fysieke uitvoering: de druk is volledig cognitief en psychologisch. Je concentratie bewaren, niet bezwijken onder de druk van de tegenstander, je rekendiscipline handhaven in tijdnood: dit zijn psychologische vaardigheden die muziek niet direct aantraint.
+## Twee fictieve sessies om de handelingen te vergelijken
 
-Beide disciplines delen een fundamentele vaardigheid die hun beoefenaars vaak beter dan gemiddeld ontwikkelen: tolerantie voor herhaalde deliberate oefening. Uren toonladders spelen om een halve toon vooruit te komen op de piano, mentaal verloren partijen herspelen om je fouten bij schaken te begrijpen: beide vereisen een acceptatie van moeizame herhaling die niet vanzelf komt, en die door de praktijk zelf wordt aangeleerd.
+**Aan de piano** neem je enkele maten apart, vertraag je het tempo en luister je naar een ritmefout. Je herhaalt na de correctie en zet de passage dan terug in de hele zin. Je controleert een klank die zich in de tijd afspeelt.
 
-## Aanvulling eerder dan concurrentie
+**Aan het bord** neem je één stelling, kies je een kandidaatzet en zoek je een antwoord dat hem weerlegt. Je verbetert en probeert dan een verwante stelling. Je controleert een beslissing binnen een geheel van mogelijke voortzettingen.
 
-Een perspectief dat zelden wordt ingenomen in deze vergelijkingen: wat als beide disciplines aanvullend zijn in plaats van concurrerend?
+In deze voorbeelden gebruiken beide herhaling, terugkoppeling en inpassing in een groter geheel. De inhoud verschilt. Dat je een gezamenlijke opbouw vindt, bewijst niet dat een muzikale vaardigheid vanzelf in speelsterkte verandert; het geeft je een idee voor de organisatie om te proberen en te beoordelen.
 
-Verschillende grote schakers zijn serieuze muzikanten geweest. Vasily Smyslov, wereldkampioen van 1957 tot 1958, had een baritonsstem op professioneel niveau. Mark Taimanov was op hoog niveau concertpianist naast zijn schaakcarrière (hij speelde een kandidatenwedstrijd tegen Fischer in 1971). Mikhail Tal vertelde hoe muziek zijn creatieve stijl bij het schaken voedde.
+## De kwaliteit van de controlegroep verandert de conclusie
 
-Deze anekdotische voorbeelden bewijzen geen causale synergie, maar ze suggereren dat de twee disciplines elkaar niet uitsluiten en productief naast elkaar kunnen bestaan. De onderscheiden vaardigheden van elk, juist omdat ze verschillend zijn, kunnen elkaar wederzijds verrijken bij wie de discipline vindt om ze allebei te beoefenen.
+Vergelijk je in een leeronderzoek een nieuwe activiteit met helemaal geen extra activiteit, dan lopen meerdere verschillen door elkaar: aandacht van een leerkracht, een vast groepsmoment, verwachtingen en de technische inhoud. Een andere gestructureerde activiteit kan helpen die onderdelen te scheiden.
 
----
+Daarmee is niet elke actieve groep volmaakt. Activiteiten kunnen verschillen in duur, moeilijkheid, plezier en betrokkenheid. Een protocol moet die keuzes uitleggen. Een overzicht van onderzoeken moet daarna hun kwaliteit meewegen in plaats van elk resultaat als even sterk bewijs te tellen.
+
+Een goede vraag voor jou als lezer is: "In vergelijking waarmee is de verbetering gemeten?" Die is vaak nuttiger dan "welk spel prikkelt de meeste hersengebieden?". Het aantal genoemde gebieden is geen eenheid van cognitief voordeel.
+
+## Kies ook op grond van je oefenomstandigheden
+
+Voor een instrument heb je soms een ruimte, materiaal en de mogelijkheid om geluid te maken nodig. Voor schaken heb je misschien partners, een club of een hulpmiddel voor analyse nodig. Kosten, tijden en de mensen met wie je oefent kunnen bepalen of je doorgaat met leren.
+
+Je kunt voor muziek kiezen om met anderen te spelen, of voor schaken om stellingen te verkennen; je kunt beide doen. Plezier en kennis die bij een activiteit horen, zijn al echte voordelen, zonder dat er extra IQ bij hoeft te komen.
+
+Beschrijf om je vooruitgang te volgen één handeling: het ritme van een passage vasthouden, een akkoordenreeks herkennen, een verdediging berekenen of een eindspel spelen. Zo kun je beslissen waaraan je verder werkt en hoef je dat niet aan een vage formule over je brein over te laten.
 
 ## Een fout terugvinden op het gehoor en op het bord
 
@@ -101,22 +111,17 @@ Verander in een tweede poging één toon of één zet. Lukt het nog om vanuit he
 
 Trek de vergelijking ook weer op tijd uit elkaar. Een geslaagde muzikale variatie kan aantrekkelijk zijn zonder één geforceerde voortzetting. In een schaakstelling kan een onverwachte maar fraaie zet gewoon een tactische weerlegging hebben. De oefening zegt dus iets over het opnieuw oriënteren na een onderbreking. Ze zegt niets over welke hobby de grootste algemene invloed op je intelligentie heeft.
 
-### Wat je op de tweede dag kunt controleren
+### Hervatten en aanpassen zijn twee verschillende toetsen
 
-Leg na het oefenen de bladmuziek en de partijnotatie weg. Begin de volgende dag eens midden in de melodie, bijvoorbeeld op de eerste tel van de derde maat. Zet voor het schaken het diagram halverwege de variant op en bedek de voorafgaande zetten. Kun je vanaf dat punt verder? Wie telkens bij het begin wil herstarten, heeft een aanwijzing voor de volgende oefensessie. Speel bij de melodie de overgang naar die maat apart. Zoek op het bord uit wat er zojuist is veranderd, welke verdediger is weggelokt of welke lijn plotseling openligt. De overeenkomst zit hier in de opzet van het oefenen. Of de melodie klopt, hoor je bij het terugluisteren. Of de schaakvariant deugt, merk je pas wanneer je de beste verdediging voor de andere kleur hebt gezocht.
+Midden in een bekende reeks beginnen is iets anders dan reageren op een verandering. Bij het eerste ga je na of je een beginpunt binnen de reeks kunt bereiken. Bij het tweede moet je de reeks soms helemaal loslaten. Wie vanaf het begin foutloos speelt, kan in beide gevallen een probleem verbergen.
 
-## Kernpunten
+Maak de vergelijking daarom eerlijk. Laat een schaker het diagram na de tweede geplande zet zien en vraag naar het vervolg: dat lijkt op de muzikant die bij maat drie begint. Geef een muzikant juist een andere begeleiding en vraag een korte zin aan te passen, als dat bij zijn of haar praktijk past: dat lijkt op een tegenstander die afwijkt. Het verschil zit dan evenzeer in de opdracht als in het instrument of het bord.
 
-- Muziek past de hersenanatomie zichtbaarder aan dan schaken (corpus callosum, auditieve cortex)
-- Schaken versterkt vooral prefrontale functies die verband houden met planning en inhibitie
-- Beide activiteiten verbeteren aanhoudende concentratie, maar via verschillende mechanismen
-- Jong beginnen vergroot de structurele voordelen, met name voor muziek
-- De cognitieve voordelen van beide blijven grotendeels domeinspecifiek: overdracht naar andere gebieden is beperkt
+Hoe ga je met een fout om? Herhaal op het instrument vanaf de tel vlak vóór de moeilijkheid; misschien blijkt de vingerwissel het probleem. Zet bij het schaken de stelling van vlak vóór de fout op; misschien was het vijandelijke stuk al die tijd gedekt. Begin je steeds helemaal opnieuw, dan oefen je het begin veel en het obstakel weinig. Tel de geslaagde pogingen op het moeilijke punt en begin de volgende dag ergens anders.
 
-### Bronnen en referenties
+Een leerkracht kan zo precies opschrijven waarop hij of zij let: een passage terugvinden zonder de aanloop van de eerste maten, of opnieuw beslissen als de tegenstander het scenario verlaat. Vervang je die twee door één cijfer voor "intelligentie", dan verdwijnt juist de informatie waarmee je de volgende sessie kunt bijstellen.
 
-- **Atherton, M., et al.** *Chess Expertise and Neural Activity.* Neuropsychologia, 2003. (Hemisfeergebruik bij schaakexperts versus beginners.)
-- **Schlaug, G., et al.** *In Vivo Evidence of Structural Brain Asymmetry in Musicians.* Science, 267(5198), 699-701, 1995. (Structurele hersenveranderingen bij muzikanten.)
-- **Sala, G., & Gobet, F.** [*Do the Benefits of Chess Instruction Transfer to Academic and Cognitive Skills? A Meta-Analysis.*](https://pubmed.ncbi.nlm.nih.gov/27019350/) Educational Research Review, 18, 46-57, 2016. (Meta-analyse van cognitieve overdracht bij schaken.)
-- **Rauscher, F. H., Shaw, G. L., & Ky, C. N.** *Music and Spatial Task Performance.* Nature, 365(6447), 611, 1993. (Het originele Mozart-effect onderzoek.)
-- **Moreno, S., et al.** *Short-Term Music Training Enhances Verbal Intelligence and Executive Function.* Psychological Science, 22(11), 1425-1433, 2011. (Kortetermijneffecten van muziektraining op cognitie.)
+## Bronnen
+
+- Schellenberg, E. G. (2004), *Music Lessons Enhance IQ*, Psychological Science, 15(8), 511-514. [Tekst van de auteur](https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergPS2004.pdf).
+- Sala, G. en Gobet, F. (2017), *Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training*, Current Directions in Psychological Science, [artikel](https://journals.sagepub.com/doi/full/10.1177/0963721417712760).

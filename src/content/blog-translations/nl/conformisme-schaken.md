@@ -58,7 +58,7 @@ Het experiment van Solomon Asch, uitgevoerd vanaf 1951, heeft dezelfde elegantie
 
 Een deelnemer voegt zich bij een groep van zeven tot negen personen voor wat hem wordt voorgesteld als een test van visuele perceptie. Twee kaarten worden geprojecteerd. Op de eerste, een referentielijn. Op de tweede, drie genummerde lijnen, waarvan er slechts één dezelfde lengte heeft als de referentie.
 
-Het antwoord is **voor de hand liggend**. Alleen getest, zonder druk, is de foutmarge minder dan 1%.
+Het antwoord is **voor de hand liggend**. Wie de test alleen doet, zonder druk, vergist zich in minder dan 1% van de gevallen.
 
 Iedereen antwoordt hardop, om de beurt. De echte deelnemer wordt op de voorlaatste plaats gezet. Alle anderen zijn handlangers.
 
@@ -128,7 +128,7 @@ Deze kost is collectief, en werkt over decennia.
 
 Een weinig gespeelde lijn wordt weinig geanalyseerd. Weinig geanalyseerd, blijft ze in een onzekere theoretische staat. Onzeker, wordt ze vermeden door voorzichtige spelers. Vermeden, wordt ze nog minder gespeeld.
 
-Het corpus krimpt dus rond wat al verkend is, wat niet hetzelfde is als wat goed is. Ons artikel over [het overlevingsvooroordeel bij schaken](/fr/blog/biais-du-survivant-aux-echecs/) beschrijft dit filter in detail. Individueel conformisme is de motor ervan, één speler tegelijk.
+Het corpus krimpt dus rond wat al verkend is, wat niet hetzelfde is als wat goed is. Ons artikel over [het overlevendenvooroordeel bij schaken](/nl/blog/overlevendenvooroordeel-schaken/) beschrijft dit filter in detail. Individueel conformisme is de motor ervan, één speler tegelijk.
 
 Dat is ook waarom openingen die decennialang "weerlegd" zijn geweest regelmatig herrijzen wanneer een sterke speler besluit ze serieus te bekijken. Ze waren niet slecht: ze waren verlaten.
 
@@ -140,7 +140,7 @@ Tijdens een collectieve analyse na een partij, wanneer drie sterkere spelers dan
 
 Twee elementen verdienen het om onthouden te worden.
 
-Eerst, **het resultaat over unanimiteit geldt hier**. Eén afwijkende stem volstaat om het woord te bevrijden. Als jij in stilte twijfelt, is er een goede kans dat iemand anders ook twijfelt, en dat jullie elkaar wederzijds een foute evidentie bevestigen. Dat is de pluralistische onwetendheid beschreven in ons artikel over [het omstandereffect bij schaken](/fr/blog/effet-spectateur-aux-echecs/).
+Eerst, **het resultaat over unanimiteit geldt hier**. Eén afwijkende stem volstaat om het woord te bevrijden. Als jij in stilte twijfelt, is er een goede kans dat iemand anders ook twijfelt, en dat jullie elkaar wederzijds een foute evidentie bevestigen. Dat is de pluralistische onwetendheid beschreven in ons artikel over [het omstandereffect bij schaken](/nl/blog/omstandereffect-schaken/).
 
 Vervolgens is de nuance van Bond en Smith hier nuttig: conformisme is geen fataliteit, het hangt af van de context. Een club waar tegenspraak goed wordt ontvangen, produceert mechanisch minder conformisme dan een club waar het doorgaat voor pretentie. Dat is een parameter waarop je invloed kunt uitoefenen.
 
@@ -154,6 +154,12 @@ Vervolgens is de nuance van Bond en Smith hier nuttig: conformisme is geen fatal
 
 **Wees de afwijkende stem tijdens analyse.** Dat is het meest bruikbare resultaat van Asch. Eén hardop geformuleerd bezwaar verandert de dynamiek van de hele groep, en het kost bijna niets, ook wanneer het fout is.
 
+## Opnieuw stemmen na de analyse
+
+Laat in een groepsanalyse iedereen zijn kandidaat opschrijven voordat de sterkste speler iets zegt. Verzamel de briefjes en speel eerst de minst gekozen zet na. Die hoeft niet goed te zijn om iets te onthullen: misschien zagen vijf spelers dezelfde tegenaanval over het hoofd. Bewaar ook het oorspronkelijke briefje als iemand later instemt met de groep. Zo kun je onderscheid maken tussen een nieuwe overtuigende variant en het simpelweg volgen van de meerderheid.
+
+Laat daarom na het gesprek iedereen een nieuw voorstel opschrijven, met de variant die de mening veranderde. Achter twee gelijke stemmen kunnen verschillende redeneringen schuilgaan; een verandering die op een concrete verdediging steunt, is de moeite van het uitleggen waard.
+
 ## Wat je moet onthouden
 
 Asch toonde aan dat ongeveer 37% van de antwoorden gegeven tegenover een unaniem foute meerderheid die meerderheid volgt, op een perceptietaak waarvan het antwoord voor de hand ligt. Drie deelnemers op vier geven minstens één keer toe, maar één op vier geeft nooit toe, en één afwijkende stem volstaat om het effect te breken.
@@ -164,13 +170,11 @@ De prijs wordt elders betaald: in conclusies verworven zonder redenering, dus on
 
 De nuttige vraag is dus niet "ben ik origineel", wat een slecht doel is. Ze is: **kan ik uitleggen wat deze zet doet?** Zo ja, dan maakt het niet uit dat iedereen hem speelt.
 
-**Na het lezen:** noteer bij de eerste tien zetten van je volgende partij welke je kunt uitleggen zonder een bron te citeren. Het rapport dat je krijgt is een eerlijke maatstaf voor wat je van je eigen repertoire begrijpt.
+**Na het lezen:** noteer bij de eerste tien zetten van je volgende partij welke je kunt uitleggen zonder een bron te citeren. De verhouding die je krijgt is een eerlijke maatstaf voor wat je van je eigen repertoire begrijpt.
 
 ---
 
-*Dit artikel maakt deel uit van een reeks over psychologie toegepast op schaken. Zie ook [gehoorzaamheid aan autoriteit bij schaken](/fr/blog/obeissance-a-l-autorite-aux-echecs/) en [het omstandereffect bij schaken](/fr/blog/effet-spectateur-aux-echecs/). Een artikel gewijd aan massapsychologie volgt later in deze reeks.*
-
-Laat in een groepsanalyse iedereen zijn kandidaat opschrijven voordat de sterkste speler iets zegt. Verzamel de briefjes en speel eerst de minst gekozen zet na. Ze hoeft niet goed te zijn om iets te onthullen: misschien zagen vijf spelers dezelfde tegenaanval over het hoofd. Bewaar ook het oorspronkelijke briefje als iemand later instemt met de groep. Zo kun je onderscheid maken tussen een nieuwe overtuigende variant en het simpelweg volgen van de meerderheid.
+*Dit artikel maakt deel uit van een reeks over psychologie toegepast op schaken. Zie ook [gehoorzaamheid aan autoriteit bij schaken](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/) en [het omstandereffect bij schaken](/nl/blog/omstandereffect-schaken/). Een artikel gewijd aan massapsychologie volgt later in deze reeks.*
 
 ## Bronnen
 
