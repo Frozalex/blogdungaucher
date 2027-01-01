@@ -4,23 +4,27 @@
 
 Les 152 fichiers de `src/content/blog-translations/nl/` ont chacun été rapprochés de leur source française par `frSlug` ; aucune source ne manque. Trois niveaux de lecture, à ne pas confondre :
 
-1. **Lecture intégrale des deux versions** : les six articles du groupe A seulement. Leurs écarts de fond sont confirmés.
-2. **Comparaison des titres, intertitres, nombres et noms propres** : les 112 autres articles publiés au 1er janvier 2027 (groupes B, C et E). Un écart y est un indice à vérifier à la lecture, pas une preuve d'erreur.
+1. **Lecture intégrale des deux versions** : les onze articles du groupe A seulement. Leurs écarts de fond sont confirmés.
+2. **Comparaison des titres, intertitres, nombres et noms propres** : les 107 autres articles publiés au 1er janvier 2027 (groupes B, C et E). Un écart y est un indice à vérifier à la lecture, pas une preuve d'erreur.
 3. **Mesures seules** (volume, nombre de sections, adresses citées) : les 34 articles programmés après cette date (groupe D). Aucun jugement de fond n'est porté.
 
 Un plan différent n'est pas une faute : une traduction peut avoir une section propre valable. Les colonnes d'adresses comptent les URL externes présentes d'un seul côté, liens encyclopédiques compris ; elles ne disent pas qu'une source est fausse. Les mots sont comptés sur le corps, hors adresses et balises, par un script de travail ; ils diffèrent légèrement des autres audits du dépôt.
 
 | Groupe | Contenu | Fichiers |
 | --- | --- | ---: |
-| A | Priorité traitée : santé et cognition, écarts confirmés | 6 |
-| B | Priorité 1 restante : santé, cognition ou psychologie, indices d'effets non démontrés ou de plan ancien | 31 |
+| A | Priorité traitée : santé et cognition, écarts confirmés (lots 1 et 2) | 11 |
+| B | Priorité 1 restante : santé, cognition ou psychologie, indices d'effets non démontrés ou de plan ancien | 26 |
 | C | Priorité 2 : autres écarts possibles de sources, de chiffres ou de plan | 65 |
 | D | Programmés, mesures seules | 34 |
 | E | Plan proche, ou réécrit récemment sur un plan propre : pas de priorité | 16 |
 
-## A. Écarts confirmés, traités dans ce lot
+## A. Écarts confirmés, traités
 
-État **avant** reprise. Le détail est dans `traductions-nl-lot-1-2027-01-01.md`.
+État **avant** reprise.
+
+### Lot 1
+
+Détail dans `traductions-nl-lot-1-2027-01-01.md`.
 
 | Traduction nl | Source fr | Publication | Mots fr / nl | H2 fr / nl | URL fr absentes | URL nl seules |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -31,15 +35,22 @@ Un plan différent n'est pas une faute : une traduction peut avoir une section p
 | schaken-als-therapie | echecs-et-therapie | 2026-08-03 | 1757 / 1711 | 11 / 8 | 7 | 6 |
 | verslaving-aan-schaken | les-echecs-et-l-addiction | 2026-04-03 | 2263 / 1929 | 9 / 9 | 6 | 14 |
 
+### Lot 2
+
+Détail dans `traductions-nl-lot-2-2027-01-01.md`.
+
+| Traduction nl | Source fr | Publication | Mots fr / nl | H2 fr / nl | URL fr absentes | URL nl seules |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| schaken-en-slaap | echecs-et-sommeil | 2026-06-15 | 1658 / 1803 | 12 / 7 | 4 | 6 |
+| schaken-en-ruimtelijk-inzicht | echecs-et-vision-spatiale | 2026-07-13 | 2148 / 1718 | 13 / 9 | 4 | 9 |
+| voordelen-van-pauzes-bij-schaken | bienfaits-des-pauses-aux-echecs | 2026-05-14 | 1655 / 1869 | 12 / 10 | 2 | 17 |
+| burnout-schaken | burnout-chess | 2026-08-06 | 1748 / 1697 | 12 / 6 | 2 | 0 |
+| default-mode-netwerk-schaken | reseau-mode-defaut-aux-echecs | 2026-10-15 | 1677 / 2716 | 11 / 14 | 3 | 10 |
+
 ## B. Priorité 1 restante
 
 Ordre proposé de reprise. Indices les plus nets, relevés dans les titres, intertitres et nombres absents du français :
 
-- `schaken-en-slaap` : le titre fait de la nuit un entraînement invisible ; protocole de sommeil pour tournoi et équivalences d'alcoolémie (0,05 %, 0,10 %) absents du français.
-- `schaken-en-ruimtelijk-inzicht` : « het brein dat in 3D ziet », lien avec les mathématiques et méta-analyse de 2021 absents du plan français.
-- `voordelen-van-pauzes-bij-schaken` : « waarom stoppen je beter maakt », alors que le français parle d'organiser le repos et la reprise.
-- `burnout-schaken` : « het enige uittredingsprotocol dat werkt », seuil de 15 heures par semaine, profils « dans le rouge ».
-- `default-mode-netwerk-schaken` : blunders attribués au DMN et protocoles pour le « piloter ».
 - `hyperfocus-schaken`, `concentratie-schaken`, `dopamine-en-schaken` : profils TDAH et autisme, attention entraînée « comme un muscle », neurochimie utilisée pour progresser.
 - `schaken-en-kinderen`, `schaken-op-school` : âge idéal, bénéfices « documentés », fonctions exécutives comme « bénéfice le plus solide ».
 - `schaken-in-de-gevangenis` : effets mesurables et moyen de réinsertion, là où le français parle d'effets à évaluer.
@@ -49,11 +60,6 @@ Ordre proposé de reprise. Indices les plus nets, relevés dans les titres, inte
 
 | Traduction nl | Source fr | Publication | Mots fr / nl | H2 fr / nl | URL fr absentes | URL nl seules |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| schaken-en-slaap | echecs-et-sommeil | 2026-06-15 | 1658 / 1803 | 12 / 7 | 4 | 6 |
-| schaken-en-ruimtelijk-inzicht | echecs-et-vision-spatiale | 2026-07-13 | 2148 / 1718 | 13 / 9 | 4 | 9 |
-| voordelen-van-pauzes-bij-schaken | bienfaits-des-pauses-aux-echecs | 2026-05-14 | 1655 / 1869 | 12 / 10 | 2 | 17 |
-| burnout-schaken | burnout-chess | 2026-08-06 | 1748 / 1697 | 12 / 6 | 2 | 0 |
-| default-mode-netwerk-schaken | reseau-mode-defaut-aux-echecs | 2026-10-15 | 1677 / 2716 | 11 / 14 | 3 | 10 |
 | hyperfocus-schaken | hyperfocus-attention-soutenue-aux-echecs | 2026-10-26 | 1659 / 2306 | 12 / 13 | 1 | 8 |
 | concentratie-schaken | echecs-et-concentration | 2026-09-28 | 2164 / 1649 | 12 / 9 | 1 | 6 |
 | dopamine-en-schaken | echecs-et-dopamine | 2026-06-29 | 1666 / 1734 | 11 / 8 | 3 | 2 |
