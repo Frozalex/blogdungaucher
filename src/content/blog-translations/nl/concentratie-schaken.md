@@ -1,168 +1,158 @@
 ---
-title: "Concentratie bij schaken: de aandacht trainen als een spier"
+title: "Concentratie bij schaken: de draad van je berekening vasthouden en terugvinden"
 excerpt: >-
-  Concentratie is geen toestand die zich voordoet als je geluk hebt. Het is een vaardigheid die
-  verslechtert als je haar verwaarloost en verbetert als je haar traint. Wat de neurowetenschap van
-  aandacht zegt over concentratie bij schaken, en hoe je deze capaciteit concreet ontwikkelt.
-seoTitle: "Concentratie bij schaken: aandacht trainen om beter te spelen"
+  Hoe je de draad van een analyse weer oppakt, afleiding beperkt en pauzes aanpast, zonder van een trainingsmethode een
+  neurowetenschappelijke belofte te maken.
+seoTitle: "Concentratie bij schaken: de draad weer oppakken"
 seoDescription: >-
-  Je concentratie bij schaken trainen: aanhoudende aandacht, controlenetwerk, mindfulness en
-  microspauzes. Wat de neurowetenschap zegt over aandacht in het spel.
+  Afleiding, vermoeidheid en micropauzes bij schaken: herken afhaakmomenten, pak een vraag over de stelling weer op en
+  deel je sessie haalbaar in.
 frSlug: echecs-et-concentration
 draft: false
 faq:
-  - question: "Waarom is het zo moeilijk om de concentratie tijdens een lange partij vast te houden?"
+  - question: "Hoe vaak moet je pauzeren?"
     answer: >-
-      Aanhoudende aandacht is een beperkte hulpbron: de prefrontale cortex, die haar beheert, verbruikt
-      veel glucose en neurotransmitters. Na 90-120 minuten intense cognitieve inspanning begint de
-      kwaliteit van de aandacht meetbaar te verslechteren. Studies tonen een toename van
-      detectiefouten en een afname van de verwerkingssnelheid na deze drempel. Klassieke partijen van
-      4-5 uur gaan ruim voorbij deze natuurlijke drempel: vandaar het belang van
-      aandachtsbeheerstrategieën.
-  - question: "Verbetert het beoefenen van schaken de concentratie buiten het bord?"
+      Er bestaat geen gevalideerde tussenpoos voor alle spelers. Stem pauzes af op de taak, op hoe je je voelt en op de
+      beschikbare tijd.
+  - question: "Is blitz slecht voor je concentratie?"
     answer: >-
-      Studies tonen matige transfereffecten. Het beoefenen van schaken verbetert de selectieve aandacht
-      (het vermogen om afleidingen te filteren) en de aanhoudende aandacht specifiek in gestructureerde
-      cognitieve taken, vergelijkbaar met het schaakbord. De transfer naar heel andere taken
-      (aandacht in vergaderingen, passief lezen) is zwakker. Mindfulnessmeditatie toont bredere
-      transfereffecten op de algemene aandacht.
-  - question: "Kunnen mensen met ADHD concentratie ontwikkelen bij schaken?"
+      Op basis van de hier gebruikte bronnen kun je niet tot zo'n algemeen effect besluiten. Kijk liever wat je in je
+      eigen spel traint en wat je verwaarloost.
+  - question: "Wat doe je als je de draad kwijtraakt?"
     answer: >-
-      Ja, met de juiste aanpassingen. Mensen met ADHD hebben vaak een hyperfocusvermogen: in zeer
-      boeiende contexten (videogames, stimulerende activiteiten) kan hun aandacht uitzonderlijk
-      aanhoudend zijn. Schaken, met zijn mix van uitdaging en cognitieve stimulatie, kan deze toestand
-      opwekken. De moeilijkheid is de generalisatie: de bij schaken ontwikkelde concentratie draagt
-      zich niet automatisch over naar minder boeiende taken.
-  - question: "Wat te doen als de geest afdwaalt tijdens een partij?"
-    answer: >-
-      Techniek in 3 stappen: (1) De afleiding herkennen zonder jezelf te veroordelen ('ik dacht net aan
-      iets anders'). (2) Sensorische verankering: beide handen plat op tafel leggen, de textuur voelen,
-      een volledige ademhaling nemen. (3) Terugkeren naar de stelling met een eenvoudige vraag: 'Wat is
-      het belangrijkste kenmerk van deze stelling?' Deze actieve terugkeer naar de basisvraag is
-      effectiever dan concentratie te 'forceren'.
-  - question: "Hebben blitzspelers een betere concentratie dan klassieke spelers?"
-    answer: >-
-      Nee: ze hebben een andere vorm van aandacht. Blitz ontwikkelt snelle aandacht en intuïtieve
-      besluitvorming. Klassieke partijen ontwikkelen aanhoudende aandacht en geplande reflectie. Beide
-      zijn aandachtsvaardigheden, maar verschillend. Studies over spelers die uitsluitend blitz
-      beoefenen, tonen een verslechtering van hun vermogen om diepgaand na te denken over complexe
-      stellingen: precies omdat die spier van aanhoudende aandacht niet wordt getraind.
+      Keer terug naar een precieze vraag over de stelling en vergelijk daarna weer de kandidaatzetten. Probeer deze
+      routine bij het trainen uit voordat je haar aanpast.
+heroImageAlt: Een brede lichtkegel die achter in een lege zaal versmalt tot een dunne straal.
 ---
 
-Er bestaat een illusie over concentratie: men denkt dat je haar hebt of niet hebt, dat ze zich voordoet wanneer de omstandigheden goed zijn en verdwijnt wanneer ze dat niet zijn. Deze visie is comfortabel omdat ze bevrijdt van alle verantwoordelijkheid.
+Je concentreren bij schaken betekent je aandacht vasthouden en richten op de informatie die je voor je beslissing nodig hebt. Langer rekenen volstaat niet als je zoektocht haar doel kwijt is of als je dezelfde varianten zonder precieze vraag herhaalt.
 
-Ze is ook onjuist.
+Bekijk de taak, de vermoeidheid en de afleiding dus apart. Het beeld van een spier kan helpen om je training in te delen, maar beschrijft geen voorraad in de hersenen die op een vast tijdstip leegloopt. Het gaat erom aandachtig werk op te bouwen waarvan je de kwaliteit kunt waarnemen.
 
-Concentratie is een cognitieve vaardigheid, met geïdentificeerde neurale mechanismen, een gedocumenteerd ontwikkelingstraject, en trainingspraktijken die werken. Zoals een spier versterkt ze met gerichte oefening en verzwakt ze door verwaarlozing.
+## Kernpunten
 
-Schaken is een van de beste trainingsterreinen voor aanhoudende aandacht die er bestaan. Maar alleen als je begrijpt wat je traint, en hoe.
+- Er bestaat geen universele vermoeidheidsgrens van 90 tot 120 minuten.
+- Micropauzes kunnen verbeteren hoe je je voelt, zonder een betere prestatie te garanderen.
+- Een precieze vraag kan je helpen een onderbroken analyse weer op te pakken.
 
-## De soorten aandacht: een kaart om te navigeren
+## Herken het moment waarop je afhaakt
 
-De neurowetenschap onderscheidt verschillende vormen van aandacht, elk relevant op verschillende momenten van een schaakpartij:
+Je kunt op concrete tekenen letten: steeds dezelfde variant hernemen, de dreiging van je tegenstander vergeten, naar de ranglijst kijken in plaats van naar de stelling. Geen ervan volstaat om een aandachtsstoornis vast te stellen. Ze wijzen er vooral op dat het de moeite loont een andere aanpak te proberen.
 
-**Selectieve aandacht.** Het vermogen om irrelevante informatie te filteren en je op het essentiële te concentreren. Bij schaken: stukken negeren die geen rol spelen in de lopende variant, geluiden in de zaal filteren, bij de hoofddreiging blijven in plaats van je te laten afleiden door randideeën.
+Er is geen universele grens van 90 tot 120 minuten waarna de hersenschors te weinig glucose of neurotransmitters zou hebben. Je kunt [de vermoeidheid na een lange partij](/nl/blog/lichaam-en-schaken/) erkennen zonder er elke fout aan toe te schrijven.
 
-**Aanhoudende aandacht (waakzaamheid).** Het vermogen om een hoog niveau van cognitieve verwerking gedurende langere tijd vol te houden. Bij schaken: op zet 50 net zo alert en precies blijven als op zet 15. Dit is het moeilijkste aspect om vol te houden, en het meest vatbaar voor verslechtering aan het einde van de partij.
+## Keer terug naar een nuttige vraag
 
-**Verdeelde aandacht.** Het vermogen om meerdere informatiebronnen tegelijk te verwerken. Bij schaken: tegelijkertijd de resterende tijd, de directe dreigingen en het langetermijnplan in de gaten houden. Paradoxaal genoeg *lijken* expertspelers hun aandacht efficiënt te verdelen: in werkelijkheid "schakelen" ze snel tussen verschillende aandachtspunten, niet gelijktijdig.
+Merk je een afleiding op, formuleer dan opnieuw wat je moet beslissen: welke dreiging moet ik aanpakken? Welke kandidaatzetten moet ik nog vergelijken? Wat is er sinds de laatste zet veranderd?
 
-**Uitvoerende aandacht.** Het vermogen om conflicten tussen concurrerende reacties te beheren: het "verkeerde" voor de hand liggende antwoord onderdrukken om naar het juiste te zoeken. Bij schaken: niet de eerste zet spelen die goed lijkt, maar zoeken of er een weerlegging is.
+Een korte vraag kan als herstartpunt dienen. Heb je een variant al berekend, haal dan de conclusie terug voordat je weer van voren af aan begint. Zo voorkom je een kringetje zonder nieuwe informatie.
 
-## De neurowetenschap van schaakconcentratie
+Je kunt deze routine bij het trainen op enkele stellingen uitproberen en na de sessie noteren of ze je hielp. Die terugblik meet geen algemene winst in aandacht, maar kan laten zien waar je de draad kwijtraakt.
 
-Hersenscanstudies bij schakers verhelderen de mechanismen van expertconcentratie.
+Nog eenvoudiger: leg bij een analysetraining een leeg blaadje naast het bord. Zet één streepje zodra je merkt dat je gedachten afdwalen, en hervat bij de laatste stelling die je nog helder zag. Zo vind je een onderbreking terug zonder je hele variant opnieuw te beginnen. Het aantal streepjes is geen score; kijk vooral op welk soort stelling ze vallen.
 
-### Het aandachtscontrolenetwerk
+## Neem een pauze zonder er een wonder van te verwachten
 
-Het **aandachtscontrolenetwerk** betreft voornamelijk de dorsolaterale prefrontale cortex (DLPFC) en de posterieure pariëtale cortex. De DLPFC beheert actieve representaties in het werkgeheugen en onderdrukt automatische reacties. De pariëtale cortex stuurt de ruimtelijke inzet van aandacht.
+Albulescu en collega's (2022) brengen 22 steekproeven over micropauzes samen. Hun meta-analyse vindt gunstige effecten op de ervaren energie en vermoeidheid. Het totaaleffect op de prestatie is statistisch niet significant. Ze toont dus niet aan dat een pauze om de twintig of dertig minuten fouten bij schaken voorkomt.
 
-Studies die expertspelers en beginners vergelijken bij het oplossen van schaakproblemen (Atherton et al., 2003; Guida et al., 2013) tonen een efficiëntere en gerichtere activering van dit netwerk bij experts. Hun aandacht is "chirurgisch": ze richt zich precies op de relevante zones zonder parasitaire activering.
+In een lange partij kun je op een geschikt moment je schouders ontspannen of kort een andere kant op kijken. Verlaat je het bord, volg dan de toernooiregels en houd de klok in gedachten. Een pauze op het verkeerde moment kan je ook tijd kosten.
 
-Deze efficiëntie is niet aangeboren. Ze ontwikkelt zich met de praktijk: duizenden partijen hebben het netwerk getraind om te herkennen welke informatie aandacht verdient en welke genegeerd kan worden.
+Hoe je rust tussen sessies indeelt, lees je in het artikel over [pauzes bij schaken](/nl/blog/voordelen-van-pauzes-bij-schaken/). Hier gaat het er vooral om de redenering weer op te pakken waar ze werd onderbroken.
 
-### Het default mode network en de "mind wandering"
+## Bouw een sessie waarin je je aandacht kunt waarnemen
 
-Een van de meest contra-intuïtieve ontdekkingen van de neurowetenschap van de laatste 20 jaar is het **default mode network** (DMN). Dit netwerk, waarbij de mediale prefrontale cortex, de posterieure cingulate cortex, en de laterale pariëtale cortices betrokken zijn, activeert wanneer het brein "in rust" is: in dagdromen, gedachten over zichzelf, projecties in de toekomst of het verleden.
+Kies een herkenbare taak: een eindspel analyseren, een oefening oplossen, een partij nakijken. Zet meldingen uit en sluit tabbladen die je er niet voor nodig hebt. Plan een einde in plaats van uit gewoonte door te gaan.
 
-Het DMN en de aandachtsnetwerken zijn in competitie: wanneer het ene actief is, heeft het andere de neiging zich te deactiveren. Concentratie op een moeilijke taak onderdrukt het DMN; het loslaten van de aandacht reactiveert het DMN en produceert de "mind wandering": de afdwalende geest.
+De duur mag wisselen. Begin met een blok dat je kunt afmaken en pas het dan aan op basis van je ervaring. Er bestaat geen gevalideerde opbouw die vijfentwintig, dan vijfendertig en dan vijftig minuten voorschrijft om concentratie bij schaken te trainen.
 
-[Matthew Killingsworth](https://killingsworth.me) en [Daniel Gilbert](https://wjh.harvard.edu/~dtg/gilbert.htm) (Harvard) hebben in 2010, in een monumentale studie (*Science*) met een iPhone-app bij 2.250 volwassenen, gemeten dat de geest **46,9% van de waaktijd** afdwaalt, onafhankelijk van de lopende activiteit. En wanneer de geest afdwaalt, zijn mensen systematisch minder gelukkig dan in een staat van gerichte aandacht.
+Noteer een waarneembaar resultaat: heb je kandidaatzetten gevonden, de verdedigingen gecontroleerd, begrepen waarom je oplossing mislukt? Lang achter het bord zitten beantwoordt die vragen niet.
 
-Voor schakers is de implicatie direct: **bijna de helft van de speeltijd heeft je brein de natuurlijke neiging om te ontsnappen**. Concentratie is geen natuurlijke toestand: het is een actief in stand gehouden toestand tegen de spontane neiging van het brein in.
+## Verwar betrokkenheid niet met een algemeen voordeel
 
-## Aanhoudende aandacht en haar natuurlijke grenzen
+Een sessie waarin je helemaal opgaat, bewijst niet dat je aandacht bij alle activiteiten verbetert. Zo kun je uit blitzen alleen ook niet besluiten dat je vermogen om diep na te denken achteruitgaat.
 
-Onderzoek naar waakzaamheid (aanhoudende aandacht vasthouden over langere tijd) heeft een lange geschiedenis in de psychologie, aanvankelijk gekoppeld aan militaire behoeften (radarbewaking gedurende uren).
+Houden je moeilijkheden aan en doen ze zich in meerdere situaties voor, verklaar ze dan niet alleen uit een gebrek aan training. Je kunt je spel aanpassen zonder ervan te verwachten dat het een onderzoek van die moeilijkheden vervangt.
 
-De resultaten zijn ondubbelzinnig: **waakzaamheid verslechtert met de tijd**. De klassieke studies van [Mackworth (1948)](https://psycnet.apa.org/record/1948-06021-001) over radarbewaking tonen een significante verslechtering na 30 minuten voor weinig boeiende taken. Voor zeer boeiende cognitieve taken (zoals schaken) ligt de drempel hoger: ongeveer **90-120 minuten** voordat een meetbare verslechtering optreedt.
+De beste routine voor jou maakt je werk helderder en is vol te houden. Begin met één verandering, kijk wat ze oplevert en stel dan bij.
 
-Voorbij deze drempel neemt de kwaliteit van de aandacht niet catastrofaal en plotseling af: ze verslechtert geleidelijk. De symptomen: meer parasitaire gedachten, verminderde alertheid voor tactische details, toename van de verwerkingstijd per zet, neiging om de dreigingen van de tegenstander te onderschatten.
+## Geconcentreerd op wat? Drie fouten om te onderscheiden
 
-Deze gegevens verklaren een bij toernooispelers bekend fenomeen: fouten hebben de neiging zich te concentreren **in het laatste kwart** van lange partijen, niet omdat spelers op dat moment "minder theorie kennen", maar omdat hun aanhoudende aandacht is uitgeput.
+Een speler kan veel moeite steken in een verkeerde vraag. Hij berekent zijn aanval, begint dezelfde variant opnieuw en vergeet de dreiging van de tegenstander. Hij lijkt verdiept; toch is zijn aandacht niet op de beslissende informatie gericht. Nuttige concentratie omvat dus een keuze van de taak, een doorlopend onderzoek en het vermogen om van vraag te veranderen.
 
-## Mind wandering verminderen: mindfulness toegepast op schaken
+**Fictieve situatie.** Je denkt lang na over een pionnendoorbraak en daarna wint de tegenstander een stuk dat ongedekt stond. Er zijn drie verklaringen te onderscheiden. Je was dat stuk helemaal vergeten; je zag het maar dacht dat het gedekt was; of je wist dat het werd aangevallen maar schatte de compensatie verkeerd in. Alleen de eerste lijkt rechtstreeks op een vergissing van de aandacht. De andere twee vragen werk aan je voorstelling of je beoordeling.
 
-**Mindfulness**meditatie is de best gedocumenteerde interventie om mind wandering te verminderen en aanhoudende aandacht te verbeteren.
+Ga na een fout dus na wat je werkelijk had onderzocht. "Gebrek aan concentratie" kan waar zijn, maar levert niets op als het elke analyse vervangt. Je notatieformulier en je verse herinneringen zijn niet volmaakt; ze geven wel een preciezer uitgangspunt dan een algemeen oordeel.
 
-[Sara Lazar](https://www.nmr.mgh.harvard.edu/~lazar/Site/about.html) en haar collega's (2005, *NeuroReport*) toonden aan dat regelmatige mediteerders een dikkere insulaire en sensorische cortex hebben: gebieden geassocieerd met bewustzijn van het huidige moment. [Richard Davidson](https://richardjdavidson.com) (University of Wisconsin) toonde aan dat 8 weken MBSR-meditatie (Mindfulness-Based Stress Reduction) de activering van de linker prefrontale cortex verhoogt, geassocieerd met positieve aandacht en emotionele regulatie.
+## Een routine rond wat er in de stelling verandert
 
-Toegepast op schaken vertaalt mindfulness zich in twee afzonderlijke praktijken:
+Hier volgt een didactisch voorstel, aan te passen aan je speeltempo. Begin na de zet van je tegenstander met wat er is veranderd: een lijn is opengegaan, een verdediger is weg, een pion is opgerukt, een schaak is mogelijk geworden. Zoek dan een concrete dreiging voordat je je eigen plan weer oppakt.
 
-**Buiten de partij:** 10-15 minuten gerichte-aandachtsmeditatie per dag (concentratie op de ademhaling, terugkeer van de aandacht bij elke afdwaling). Deze praktijk versterkt de aandachts"spier" in het algemeen.
+**Geconstrueerd voorbeeld.** Na 1.e4 e5 2.Pf3 Pc6 3.Lc4 Pd4 overweeg je met het paard op e5 te slaan. Volg je automatisch het idee "de centrumpion winnen", dan kun je 4.Pxe5 Dg5 missen. De zwarte dame valt het paard op e5 en de pion op g2 aan. De nuttige vraag was dus niet alleen "kan mijn paard slaan?", maar "welke activiteit van de tegenstander laat mijn zet toe?"
 
-**Tijdens de partij:** Herkenning van afdwaalmomenten ("ik dacht net na over wat ik straks ga eten") en actieve terugkeer naar de stelling. De regel: niet weerstand bieden aan de afdwaling, ze herkennen en terugkeren. Weerstand creëert spanning; herkennen en terugkeren creëert vloeiendheid.
+Deze reeks is geen openingsadvies en ook geen volledige weerlegging van het slaan. Ze toont een controle die je in andere schaakstellingen kunt gebruiken: bekijk de actieve zetten van de andere kant voordat je over de schijnbare winst besluit.
 
-## De microspauzes: aandacht beheren over 4-5 uur
+Een korte routine houdt op zodra de vraag is opgelost. Werk je in een eenvoudige stelling werktuiglijk een lijst van tien controles af, dan kun je de tijd verbruiken die je later op het kritieke moment mist. Het doel is een zinvolle analyse weer op gang te brengen, niet een formulier op te zeggen.
 
-Voor lange klassieke partijen is het onmogelijk om een maximaal aandachtsniveau vast te houden gedurende 4-5 uur. De oplossing is niet om koste wat kost "vol te houden": het is om **actief de afwisseling concentratie/herstel te beheren**.
+## Oefening met uitwerking: verdwenen stukken en verboden verdedigingen
 
-Microspauzes van 30-60 seconden, regelmatig toegepast (elke 20-30 minuten), vertragen de verslechtering van aanhoudende aandacht zonder de continuïteit van de reflectie te verstoren.
+We zetten de vorige reeks voort: **1.e4 e5 2.Pf3 Pc6 3.Lc4 Pd4 4.Pxe5 Dg5 5.Pxf7 Dxg2 6.Tf1 Dxe4+ 7.Le2**. Deze zetten zijn reglementair, maar de reeks is niet gedwongen: wit maakt keuzes die de val mogelijk maken. De oefening beveelt deze opening niet aan. Ze dient om te onderzoeken welke informatie elke zet verandert.
 
-Protocol voor een microspauze tijdens een partij:
-1. Handen op de knieën leggen, licht rechtop gaan zitten
-2. In de verte kijken (horizon of neutrale muur), niet het bord
-3. 3-5 diepe ademhalingen (4 seconden inademen, 6 seconden uitademen)
-4. Terugkeren naar het bord met de vraag: "Wat is nu het belangrijkste kenmerk van deze stelling?"
+Noteer drie dingen voordat je de stukken verplaatst: waar staat nu het witte paard dat op g1 begon, welke witte pionnen zijn verdwenen en welk stuk staat tussen de zwarte dame en de witte koning? Kun je de stelling niet meer reconstrueren, speel de zetten dan na in plaats van door te rekenen op een onzeker denkbeeldig bord.
 
-Deze praktijk lijkt op wat je bij sommige grootmeesters ziet: momenten waarop ze opstaan, kort lopen, en dan terugkeren. Dit is geen afleiding: het is bewust aandachtsbeheer.
+### Eerste halte: wat je door de dreiging kunt vergeten
 
-## Concentratie trainen: progressief protocol
+Na **4...Dg5** heeft de dame het paard op e5 en de pion op g2 in het vizier. Met **5.Pxf7** slaat wit een pion en valt het paard de velden d8 en h8 aan, vaak goed voor een vork op dame en toren. Dat kan je aandacht naar verhoopte materiaalwinst trekken. Maar de zwarte dame staat niet meer op d8: ze staat al op g5. In de echte stelling is er geen vork op dame en toren.
 
-Zoals elke spier traint aanhoudende aandacht zich progressief: niet door vanaf het begin te proberen "zo lang mogelijk" geconcentreerd te blijven.
+Dit detail biedt een bijzonder nuttige controle: een vertrouwd idee uit een andere variant kan overleven nadat een stuk is verplaatst. Het paard op f7 bestrijkt wel degelijk d8 en h8; dat volstaat niet om vast te stellen wat er op die velden staat. Na **5...Dxg2** moet je ook de pion op g2 in gedachten weghalen. Laat je hem nog steeds f3 verdedigen, dan maak je een tweede fout in je beeld van de stelling.
 
-**Techniek van de concentratieblokken** (geïnspireerd op de Pomodoro-techniek van Francesco Cirillo):
+### Tweede halte: een schaak beantwoorden verandert de verdediging
 
-- **Week 1-2:** Sessies van 25 minuten tactiekoplossing, 100% geconcentreerd, met 5 minuten pauze tussen elk blok. 2-3 blokken per sessie.
-- **Week 3-4:** De blokken verlengen tot 35-40 minuten. De pauzes behouden.
-- **Maand 2:** Blokken van 50 minuten. Introductie van volledige partijen met bewust beheer van microspauzes.
-- **Maand 3+:** Klassieke partijen met microspauzeprotocol elke 30 minuten.
+Wit speelt **6.Tf1**, daarna volgt **6...Dxe4+ 7.Le2**. De toren van h1 staat op f1. De loper van f1 is naar e2 gegaan en onderbreekt nu de lijn e4-e3-e2-e1 tussen de zwarte dame en de witte koning. De pion op e4 is geslagen. Neem de tijd om deze nieuwe stelling te controleren voordat je de volgende zwarte zet zoekt.
 
-Het doel is niet om de pauzes te elimineren: het is om de duur en kwaliteit van de concentratieblokken geleidelijk te verhogen.
+**De stelling om op te zetten.** Wit: koning e1, dame d1, torens a1 en f1, lopers c1 en e2, paarden b1 en f7, pionnen a2, b2, c2, d2, f2 en h2. Zwart: koning e8, dame e4, torens a8 en h8, lopers c8 en f8, paarden d4 en g8, pionnen a7, b7, c7, d7, g7 en h7. Zwart is aan zet.
 
-## Wat de concentratie ondermijnt zonder dat je het merkt
+**Vraag: kan zwart mat geven in één zet?** Een goed antwoord legt uit waarom de loper op e2 het stuk dat de koning aanvalt niet kan slaan. Probeer het eerst zelf.
 
-**De digitale omgeving.** Het regelmatig controleren van de telefoon tussen trainingssessies fragmenteert de achtergrondaandacht; zelfs wanneer de telefoon tijdens de partij is opgeborgen, blijft het brein in "scanmodus", wat de aanhoudende aandacht fragmenteert. Studies van [Larry Rosen](https://drlarryrosen.com) (California State University) tonen aan dat de loutere zichtbare aanwezigheid van een smartphone het werkgeheugen vermindert.
+**Uitwerking: 7...Pf3#.** Het paard op f3 valt de koning op e1 aan. De loper op e2 lijkt het langs zijn diagonaal te kunnen slaan, maar **Lxf3 is niet toegestaan**: de loper zou het schaak van de dame op e4 tegen de koning op e1 openen. Hij staat gepend. De pion op g2, die meetkundig op f3 had kunnen slaan, heeft het bord al verlaten.
 
-**Beslissingsmoeheid.** Roy Baumeister heeft "ego-uitputting" gedocumenteerd: veel beslissingen nemen (zelfs triviale) vermindert de kwaliteit van latere beslissingen. Vermijd vóór een belangrijke partij beslissingsoverbelasting: restaurantgerechten, planningsgesprekken, administratieve keuzes, om je aandachtshulpbronnen te behouden.
+Je moet nog de andere antwoorden controleren. Tegen een paardschaak kun je niets tussenplaatsen. De witte koning kan vanaf e1 niet op f3 slaan; zijn buurvelden zijn door eigen stukken bezet of worden door zwart beheerst. Geen enkele andere toegestane zet slaat het paard. Het etiket "mat" volgt uit dit onderzoek, niet alleen uit het herkennen van een val.
 
-**Onvoldoende slaap.** Aanhoudende aandacht is een van de eerste cognitieve capaciteiten die getroffen worden door slaaptekort. Een klassieke partij spelen na een nacht van minder dan 6 uur slaap is een van de zekerste manieren om blunders aan het einde van de partij te produceren.
+### Corrigeer de redenering, niet alleen de laatste zet
 
-**Oververhitting.** Studies over cognitie en temperatuur (Simonsohn, 2014) tonen aan dat een te warme ruimte (>25°C) de aanhoudende aandacht verslechtert. Spelers die hun fysieke omgeving controleren (temperatuur van de zaal, water beschikbaar, ventilatiepauzes) maken minder fouten aan het einde van de partij.
+Vond je **Pf3** wel, maar dacht je dat **Lxf3** kon, oefen dan het controleren van gepende stukken. Liet je een pion op g2 staan, kijk dan opnieuw naar de slagzetten en hun effect op de beheerste velden. Volgde je alle stukken goed maar zocht je alleen een witte aanval op h8, oefen dan het wisselen van vraag na actieve zetten van de tegenstander.
 
-Leg voor een analysetraining een leeg blaadje naast het bord. Zet één streepje zodra je merkt dat je gedachten afdwalen, en hervat bij de laatste stelling die je nog helder zag. Zo kun je een onderbreking terugvinden zonder je hele variant opnieuw te beginnen.
+Je kunt de oefening in een andere sessie herhalen en na elke slagzet stoppen. Leg uit wat verdwijnt, wat vrijkomt en wat bedreigd blijft. Zet de haltes daarna verder uit elkaar als je reconstructie betrouwbaar wordt. Deze opbouw is een praktisch voorstel; ze is hier niet gevalideerd als programma dat een algemeen aandachtsvermogen vergroot.
 
-## Bronnen en referenties
+Het criterium is precies: de stelling weergeven en de toegestane verdedigingen verantwoorden. Een sneller antwoord dat de penning vergeet, getuigt niet van beter rekenwerk. Wil je dat onderscheid na je eigen partijen vasthouden, gebruik dan de aanpak voor het [analyseren van je partijen](/nl/blog/schaakpartijen-analyseren/).
 
-- Killingsworth, M. A., & Gilbert, D. T. (2010). A wandering mind is an unhappy mind. *Science*, 330(6006), 932.
-- Lazar, S. W., Kerr, C. E., Wasserman, R. H., Gray, J. R., Greve, D. N., Treadway, M. T., et al. (2005). Meditation experience is associated with increased cortical thickness. *NeuroReport*, 16(17), 1893-1897.
-- Davidson, R. J., Kabat-Zinn, J., Schumacher, J., Rosenkranz, M., Muller, D., Santorelli, S. F., et al. (2003). Alterations in brain and immune function produced by mindfulness meditation. *Psychosomatic Medicine*, 65(4), 564-570.
-- Mackworth, N. H. (1948). The breakdown of vigilance during prolonged visual search. *Quarterly Journal of Experimental Psychology*, 1(1), 6-21.
-- Atherton, M., Zhuang, J., Bart, W. M., Hu, X., & He, S. (2003). A functional MRI study of high-level cognition. *Cognitive Brain Research*, 16(1), 26-31.
-- Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? *Journal of Personality and Social Psychology*, 74(5), 1252-1265.
+## Volgehouden aandacht en soepelheid sluiten elkaar niet uit
+
+In een tactische stelling vraagt een variant volgen zonder de takken door elkaar te halen om continuïteit. In een rustige stelling moet je bij het vergelijken van plannen ook een idee kunnen loslaten. Tien minuten bij dezelfde voortzetting blijven is niet noodzakelijk een teken van betere concentratie: misschien ben je vergeten een andere kandidaatzet te zoeken.
+
+Maak bij het trainen onderscheid tussen die twee moeilijkheden. Raak je de stelling na enkele halve zetten kwijt, verklein dan de diepte en controleer waarheen de stukken zijn verplaatst. Volg je een variant goed maar vind je nooit een alternatief, verplicht jezelf dan een ander soort kandidaatzet te noemen: een stuk beter plaatsen, verdedigen, ruilen of van vleugel wisselen.
+
+Zo hoef je niet steeds meer opgaven met een klok voor te schrijven. Sommige trainen snelle herkenning; bij andere moet je ruimte krijgen om het antwoord van de tegenstander uit te leggen en keuzes te vergelijken. Kies de taak op basis van de fout die je zag.
+
+## Wat een pauze verandert, en wat ze niet vervangt
+
+De meta-analyse van [Albulescu en collega's](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272460) gaat over micropauzes in meerdere werksituaties. De resultaten zijn gunstiger voor de ervaren energie en vermoeidheid dan voor een algemene verbetering van de prestatie. Taken, pauzes en metingen verschillen; het is geen proef tijdens een schaaktoernooi.
+
+Je kunt er een reden in zien om op je herstel te letten, geen voorschrift om na een vast aantal zetten op te staan. Controleer de tijd en de situatie voordat je het bord verlaat en volg dan het reglement. Een pauze herstelt geen variant die je nooit hebt begrepen.
+
+Noteer bij een sessie thuis gewoon of je na de pauze een duidelijkere vraag kunt stellen. "Na de pauze zocht ik eindelijk naar de dreiging" zegt meer dan "mijn brein was weer honderd procent hersteld". Vergelijk ook de onderbroken sessies die niets verbeterden: ze horen bij je observatie.
+
+## Een balans die tot een precieze oefening leidt
+
+Kies uit drie partijen telkens een moment waarop je de draad kwijtraakte en deel het in: dreiging niet onderzocht, takken door elkaar gehaald, vastgelopen op één kandidaatzet of vermoeidheid. Kies dan één aanpassing om uit te proberen. Deze voorgestelde aanpak belooft geen ratingwinst; ze maakt je werk alleen controleerbaar.
+
+Verandert de aanpassing niets, keer dan terug naar de stelling en naar wat je al weet. Een aandachtsprobleem kan samengaan met een onbekend eindspel of slecht tijdgebruik. Je komt verder door te bepalen wat er ontbreekt dan door jezelf zonder verdere aanwijzing op te dragen je beter te concentreren.
+
+## Bronnen
+
+- Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A. en Tulbure, B. T. (2022), "Give me a break! A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance", *PLOS ONE*, 17(8), e0272460. [Volledige tekst](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272460).
 
 ## Om verder te gaan
 
-- [Echecs en flow: hoe je flow bereikt op het schaakbord](/nl/blog/schaken-en-flow/)
-- [Meditatie en schaken: mindfulness ten dienste van het trage spel](/nl/blog/meditatie-en-schaken/)
-- [Ontdek de kracht van schaken op je geheugen](/nl/blog/schaken-en-geheugen/)
+- [Schaken en flow](/nl/blog/schaken-en-flow/)
+- [Meditatie en schaken: onderzoek, oefening en grenzen](/nl/blog/meditatie-en-schaken/)
+- [Schaken en geheugen: werkgeheugen, chunks en partijen die blijven hangen](/nl/blog/schaken-en-geheugen/)

@@ -1,158 +1,122 @@
 ---
 title: "Dopamine en schaken: de neurochemie van het spel"
 excerpt: >-
-  Elke gespannen zet, elke gevonden combinatie, elke veroverde overwinning veroorzaakt een precieze
-  neurochemische golf. Wat de neurowetenschap van beloningscircuits onthult over waarom schaken zo
-  boeiend is, en waarom sommige spelers er niet meer mee kunnen stoppen.
-seoTitle: "Dopamine en schaken: hoe de neurochemie de fascinatie voor het spel verklaart"
+  Vind je een combinatie, dan wil je verder. Onderzoek naar beloning en motivatie helpt om vragen te stellen, maar meet
+  geen dosis dopamine voor elke schaakzet.
+seoTitle: "Dopamine en schaken: beloning, motivatie en grenzen"
 seoDescription: >-
-  Beloningscircuit, anticipatie, dopaminesignaal: wat de neurowetenschap onthult over waarom schaken zo
-  boeiend en soms compulsief is.
+  Dopamine, beloning en zin om opnieuw te spelen: onderscheid laboratoriumresultaten, ervaren plezier en mechanismen die
+  bij schaken niet zijn gemeten.
 frSlug: echecs-et-dopamine
 draft: false
 faq:
-  - question: "Maakt schaken echt dopamine vrij?"
+  - question: "Kun je dopamine afleiden uit mijn plezier in het spel?"
     answer: >-
-      Ja. Elke intellectueel boeiende activiteit met duidelijke doelen en feedback activeert het mesolimbische
-      dopaminecircuit. fMRI-studies naar het oplossen van complexe problemen (Kounios & Beeman, 2014) tonen
-      een activering van de nucleus accumbens op het moment van de oplossing: hetzelfde gebied dat betrokken
-      is bij voedsel- en sociale beloningen. Schaken, met zijn mix van onzekerheid, berekening en oplossing,
-      is bijzonder goed gepositioneerd om dit systeem te activeren.
-  - question: "Waarom kan schaken verslavend worden?"
+      Nee. Ervaren plezier en gedrag volstaan niet om te meten of er in een hersengebied dopamine vrijkomt.
+  - question: "Levert een tactische opgave meer dopamine op dan een partij?"
     answer: >-
-      Om dezelfde redenen als videogames: snelle feedback, zichtbare progressie (Elo), variabiliteit van de
-      resultaten (je weet nooit of je gaat winnen), en constante sociale vergelijking. Online blitz stapelt al
-      deze factoren op met permanente beschikbaarheid. Het verschil met kansspelen: bij schaken is de
-      onzekerheid niet willekeurig, ze vloeit voort uit complexiteit, wat de echte cognitieve betrokkenheid
-      behoudt. Dit maakt de progressie duurzamer maar ook moeilijker te onderbreken.
-  - question: "Cortisol en dopamine: wat is de neurochemie van een gespannen partij?"
+      Het aangehaalde onderzoek vergelijkt die twee situaties niet rechtstreeks. Een plotselinge oplossing kan bevredigend
+      zijn zonder dat je er een becijferde piek uit kunt afleiden.
+  - question: "Is blitz per definitie verslavend?"
     answer: >-
-      Een belangrijke partij activeert gelijktijdig twee systemen: dopaminerg (anticipatie, motivatie) en
-      adrenerg/cortisol (stress, waakzaamheid). In een moeilijke stelling stijgt cortisol: dit kan de
-      concentratie op korte termijn verbeteren (Yerkes-Dodson-effect) maar tast de berekening aan bij
-      overmatige stress. Spelers van hoog niveau hebben doorgaans een beter gereguleerde stressreactie dan
-      amateurs: hun cortisol stijgt minder hoog en daalt sneller.
-  - question: "Genereert het oplossen van tactieken meer dopamine dan het spelen van een partij?"
-    answer: >-
-      Waarschijnlijk wel voor problemen met een duidelijke oplossing. Het 'eurekamoment' bij het ontdekken van
-      een geforceerde combinatie genereert een bijzonder duidelijke dopaminepiek (Kounios & Beeman, 2014).
-      Volledige partijen hebben een meer verspreid profiel: dopamine stijgt en daalt gedurende de hele partij
-      afhankelijk van de stellingen. Beide zijn nuttig: tactieken voor motivatiepieken, partijen voor
-      aanhoudende betrokkenheid.
-  - question: "Hoe gebruik je neurochemie om beter te vorderen?"
-    answer: >-
-      Drie praktische principes: (1) Beëindig trainingssessies met een succes (al is het klein) om het
-      beloningscircuit positief te conditioneren. (2) Varieer de soorten training (tactiek, eindspel, lange
-      partijen) om dopamine-habituatie te vermijden. (3) Spreid online blitzsessies om verzadiging van het
-      circuit te vermijden: zoals elke stof die het beloningssysteem activeert, vermindert overmatige
-      blootstelling de gevoeligheid en vereist toenemende doses voor hetzelfde effect.
+      Nee. Het speeltempo volstaat niet om een verslaving vast te stellen. Kijk liever of je zelf kunt kiezen om te stoppen
+      en welke plaats het spel in je leven inneemt.
+heroImageAlt: Een hand die boven een schaakstuk zweeft, van waaruit brede concentrische golven uitgaan.
 ---
 
-Je brein maakt geen onderscheid tussen een goede combinatie bij het schaken en een pizza. In beide gevallen worden dezelfde circuits geactiveerd, circuleren dezelfde neurotransmitters, en wordt hetzelfde signaal "doe het nog eens" verzonden. Het verschil zit in de aard en duur van de cognitieve betrokkenheid die aan de beloning voorafgaat.
+Je vindt een combinatie die je een minuut eerder niet zag. Je glimlacht en begint aan nog een oefening. Of je wint een partij en klikt meteen op "Opnieuw spelen".
 
-De neurochemie van schaken begrijpen is niet alleen intellectuele nieuwsgierigheid. Het is begrijpen waarom sommige praktijken op de lange termijn motiveren en andere uitputten, waarom online blitz compulsief kan worden terwijl lange partijen gezond blijven, en hoe je je training kunt structureren in overeenstemming met de biologie van het brein.
+De zin om door te gaan is een echte ervaring. Het is verleidelijk haar in termen van dopamine te vertellen; dan moet je wel onderscheiden wat er is gemeten en wat we ons voorstellen.
 
-## Het beloningscircuit: een inleiding
+## Kernpunten
 
-Het **mesolimbische beloningscircuit** is een van de meest geconserveerde neurale circuits in de evolutie. Het verbindt het **ventrale tegmentale gebied** (VTA), in het middenbrein, met de **nucleus accumbens**, in het ventrale striatum, met projecties naar de prefrontale cortex.
+- Dopamine speelt een rol bij leren en motivatie; het is geen eenvoudige maat voor plezier.
+- Schultz, Dayan en Montague (1997) beschrijven signalen van voorspellingsfouten in experimentele protocollen, niet tijdens schaakpartijen.
+- Kounios en Beeman (2014) is een overzicht over het plotseling ontdekken van een oplossing, geen dopaminemeting bij een mat.
+- Met de aangehaalde bronnen kun je blitz, go, videogames en klassieke partijen niet op neurochemisch profiel indelen.
 
-![Schema van het beloningscircuit: het ventrale tegmentale gebied stuurt dopamine naar de nucleus accumbens en vervolgens de prefrontale cortex, met een versterkingslus "doe het nog eens".](/images/echecs-dopamine-01-circuit.svg)
+## Beloning is niet één enkel gevoel
 
-De oorspronkelijke functie: de aanwezigheid van een biologisch significante beloning signaleren (voedsel, partner) en motiveren om het gedrag dat ertoe leidde te herhalen. Maar dit circuit maakt geen kwalitatief onderscheid tussen soorten beloningen: het reageert op dezelfde manier op een wortel, een compliment, een financiële winst, en de ontdekking van een mat in 4 zetten.
+Berridge en Robinson (1998) onderscheiden onder meer de motiverende aantrekkingskracht van een beloning en het plezier dat je eraan beleeft. Hun overzicht bespreekt de rol van dopamine in die processen. Het rechtvaardigt niet de bewering dat een pizza en een mat precies dezelfde hersenreactie uitlokken.
 
-De centrale neurotransmitter van dit circuit is **dopamine**. In tegenstelling tot een wijdverbreid idee produceert dopamine niet direct plezier: het produceert **verlangen** en **motivatie**. Dit is het fundamentele onderscheid dat [Kent Berridge](https://en.wikipedia.org/wiki/Kent_Berridge) (University of Michigan) heeft vastgesteld tussen "wanting" (dopaminerg verlangen) en "liking" (hedonisch plezier, meer verbonden met endogene opioïden).
+Je kunt een partij willen beginnen terwijl je er niet veel plezier meer aan beleeft. Dat onderscheid helpt je ervaring te beschrijven, zonder te doen alsof je je neurotransmitters meet.
 
-## De ontdekking van Schultz: de predictiefout
+## Wat de voorspellingsfout laat zien
 
-De neurowetenschapper Wolfram Schultz (Cambridge) voerde een van de belangrijkste experimenten in de neurowetenschap van beloningen uit. In een studie uit 1997 gepubliceerd in *Science* registreerde hij de activiteit van dopaminerge neuronen bij apen die werden blootgesteld aan vruchtensap met of zonder voorafgaande signalen.
+Schultz, Dayan en Montague (1997) verbinden de activiteit van dopamineneuronen met het verschil tussen verwachte en ontvangen beloning. In de besproken experimenten kan een onverwachte beloning een reactie uitlokken; na het leren kan die reactie verschuiven naar het voorspellende signaal. Blijft een verwachte beloning uit, dan ontstaat een ander patroon.
 
-Contra-intuïtief resultaat: dopaminerge neuronen activeren niet op het moment van de beloning (het sap), maar op het moment van **het signaal dat het voorspelt** (het licht). En wanneer de verwachte beloning niet komt, is er een **remming** van de dopaminerge neuronen: een signaal van "minder dan verwacht".
+Het is een kader om bepaalde leerprocessen te begrijpen. Het toont niet aan dat elke blunder van je tegenstander meer dopamine vrijmaakt dan een eigen goede zet, en ook niet dat één Elo-punt met een hoeveelheid neurotransmitter overeenkomt.
 
-Dit concept van **beloningspredictiefout** is fundamenteel om schaken te begrijpen. Het brein vergelijkt voortdurend wat het verwachtte (gebaseerd op zijn evaluatie van de stelling) met wat er werkelijk gebeurt. Elke zet die de verwachtingen overtreft (een onvoorziene combinatie die werkt, een blunder van de tegenstander) genereert een dopaminepiek. Elke zet die achterblijft bij de verwachtingen genereert een remming.
+## Het moment waarop je de oplossing ziet
 
-![Curve van het dopamineniveau in de tijd: een duidelijke piek bij het oplossen van een tactische combinatie, veel sterker dan bij een routinezet.](/images/echecs-dopamine-02-pic.svg)
+Kounios en Beeman (2014) geven een overzicht van de neurowetenschap van *insight*, dat gevoel iets plotseling te ontdekken. De besproken methoden en taken zijn geen dopaminemeting tijdens het oplossen van schaakproblemen.
 
-Daarom is **onzekerheid de kern van de betrokkenheid bij schaken**: een te makkelijke partij (waar alle voorspellingen juist zijn) genereert weinig dopamine. Een evenwichtige partij, waarvan het resultaat tot het einde onzeker blijft, genereert een verspreid en aanhoudend dopamineprofiel.
+Je kunt dus zeggen "ik zag het ineens" zonder eraan toe te voegen "mijn nucleus accumbens gaf een piek vrij". De beleefde ervaring, een met beeldvorming gemeten activiteit en het vrijkomen van een molecuul zijn verschillende niveaus van beschrijving.
 
-## De belangrijkste momenten van dopaminevrijgave
+## Waarom je spellen voorzichtig moet vergelijken
 
-Bij schaken komen verschillende specifieke momenten overeen met gedocumenteerde pieken in dopaminerge activiteit (direct naar analogie met fMRI-studies over probleemoplossing):
+De besproken bronnen zetten schaken, go, videogames en kansspelen niet op een dopamineschaal. Ze tonen ook niet aan dat elke klassieke partij gezond is en elke blitzpartij dwangmatig.
 
-### De ontdekking van de combinatie
+Met een interface waarin je partijen aan elkaar kunt rijgen, stel je stoppen makkelijk uit: dat is een zichtbare eigenschap van het systeem. Zeggen dat ze "het circuit verzadigt" of vierentwintig uur herstel oplegt, zou specifieke metingen vragen die hier ontbreken.
 
-John Kounios (Drexel University) en [Mark Beeman](https://beemanlab.com) (Northwestern) bestudeerden het moment van inzicht (het "aha-moment") bij het oplossen van problemen. Hun studie uit 2014 in *Psychological Science* gebruikt fMRI en EEG om aan te tonen dat op het moment dat de oplossing opduikt, er een uitbarsting van gamma-activiteit is in de rechter temporale cortex, onmiddellijk gevolgd door een activering van het beloningscircuit.
+## Kijk naar wat je werkelijk doet
 
-Dit moment, plotseling herkennen dat je toren op b7 een mat in 3 forceert die de tegenstander niet kan vermijden, heeft precies dit profiel. Het is een inzicht, en inzichten activeren het beloningscircuit.
+Begin in je eigen spel met concretere vragen: had je ervoor gekozen deze partij te spelen? Hoeveel tijd wilde je eraan besteden? Ging je door om punten terug te winnen terwijl je al wilde stoppen?
 
-### De blunder van de tegenstander
+Je kunt vooraf een eindtijd bepalen, een studiethema kiezen of afwisselen met iets anders. Zo deel je je tijd in; het is geen protocol om je dopamine te resetten.
 
-Een gemiste zet van de tegenstander die je had voorzien, genereert een sterkere dopaminepiek dan een goede zet van je eigen hand. Waarom? Omdat de predictiefout groter is bij het onverwachte positieve: je verwachtte niet dat het zo goed zou gaan. De anticipatie was "moeilijke stelling" en het resultaat is "winnende stelling": het verschil is enorm.
+Geef jezelf ook de ruimte om van een sessie te genieten zonder overwinning aan het eind. Begrijpen waarom een variant mislukt, kan een geslaagd stuk werk zijn. Je hoeft geen laatste makkelijke opgave op te lossen om je brein "positief te conditioneren".
 
-Dit fenomeen verklaart een veelvoorkomende gedragsbias bij schaken: spelers onderschatten vaak de stellingen na een blunder van de tegenstander, ze blijven met te veel vertrouwen spelen, meegesleept door de dopaminerge euforie, en maken op hun beurt fouten.
+Komt het spel regelmatig in de knel met je verplichtingen of lijd je eronder, zoek dan steun voor de situatie waarin je zit. Een veronderstelde neurochemische verklaring vervangt dat gesprek niet.
 
-### De Elo-progressie
+Lees verder over [uitputting door het spel](/nl/blog/burnout-schaken/) en [stress in een toernooi](/nl/blog/stress-toernooi-schaken/).
 
-De Elo-rating is een bron van uitgestelde maar krachtige dopaminebeloning. Elk gewonnen punt is een micro-beloning. Elke overschrijding van een symbolische drempel (1500, 1700, 2000) is een sterkere beloning.
+## Waar komt het voorspellingsmodel precies vandaan?
 
-Dit systeem van zichtbare en gekwantificeerde progressie is een van de meest effectieve mechanismen om betrokkenheid op lange termijn te behouden, en ook een van de riskantste voor profielen die vatbaar zijn voor [gedragsverslaving](/nl/blog/verslaving-aan-schaken/).
+In het [artikel van Schultz, Dayan en Montague](https://www.gatsby.ucl.ac.uk/~dayan/papers/sdm97.pdf) wordt onderzoek bij primaten naast leermodellen gelegd. De beschreven experimenten gebruiken onder meer een zintuiglijk signaal, een handeling en een voedselbeloning. Registraties volgen de activiteit van neuronen, en dat is iets anders dan het gerapporteerde plezier meten of de totale hoeveelheid dopamine in het hele brein bepalen.
 
-## Vergelijking met andere spellen: het specifieke profiel van schaken
+Na het leren kan de kortdurende activiteit verschuiven van de beloning naar het signaal dat haar aankondigt. Ook het uitblijven van een verwachte beloning verandert de reactie. Centraal staat de afwijking van een voorspelling, niet een universele gelijkstelling van voldoening en hoeveelheid dopamine. In dit protocol komt geen schaakklok en geen meting van Elo-punten voor.
 
-Om de positie van schaken in het neurochemische landschap te begrijpen, is een vergelijking nuttig:
+Een plaatselijke meting en een wiskundig model kunnen een mechanisme verhelderen zonder heel menselijk gedrag te verklaren. Je kunt opluchting beschrijven na een geredde remise, trots na een combinatie of frustratie na een gemiste winst. Die ervaringen hebben een verschillende context; schrijf je er hetzelfde neurochemische kenmerk aan toe, dan verdwijnt juist wat je wilde uitleggen.
 
-**Kansspelen (roulette, gokautomaten).** Maximaal dopamineprofiel voor onzekerheid: de beloning is onvoorspelbaar en variabel. Maar: geen leren mogelijk, geen echte progressie. Dopamine draait leeg zonder cognitieve verrijking.
+## Een leerproces in cijfers, zonder denkbeeldige dosis
 
-**Videogames met progressie.** Vergelijkbaar profiel met schaken voor zichtbare progressie, met kortere en frequentere beloningslussen (korte missies, XP, loot). Minder cognitieve last maar meer verslavende betrokkenheid.
+Hier volgt een **fictieve didactische analogie**. Je verwacht een oefening te halen met een verwachtingswaarde van 0,4. Het resultaat is 1 als je de oplossing vindt en anders 0. In een vereenvoudigd model is de fout het resultaat min de verwachting: 1 − 0,4 = 0,6 na succes, of 0 − 0,4 = −0,4 na mislukking.
 
-**Go.** Zeer vergelijkbaar profiel met schaken, dezelfde complexiteit, dezelfde onzekerheid, dezelfde progressie. Studies over Go (bijzonder talrijk in Japan en Korea) tonen vergelijkbare cognitieve effecten.
+Met een willekeurig gekozen leersnelheid van 0,2 geeft een aanpassing van de vorm "nieuwe verwachting = oude verwachting + 0,2 × fout" na het succes 0,52. Deze berekening laat zien hoe een onverwachte ervaring een voorspelling verandert. De waarden zijn getallen uit het model, **geen concentraties van een neurotransmitter**. Het voorspelt niet hoe sterk je plezier is of hoeveel zin je hebt om door te gaan.
 
-**Online blitz versus klassieke partij.** Het belangrijkste onderscheid voor schaakspelers. Blitz (1-5 minuten) heeft een sneller en intenser dopamineprofiel: feedback in enkele minuten, Elo onmiddellijk herberekend, volgende partij met één klik toegankelijk. De klassieke partij heeft een meer verspreid en dieper profiel: de betrokkenheid duurt uren, de beloning wordt uitgesteld, de spanning bouwt geleidelijk op.
+De analogie heeft nog andere grenzen. Een partij geeft bij elke zet informatie, de moeilijkheid wisselt en het resultaat hangt af van een tegenstander. Je kunt leren ondanks een nederlaag, of winnen zonder een stelling te hebben begrepen. Herleid je al het leren tot de uitslag, dan gaat de rijkdom van die terugkoppeling verloren.
 
-Vanuit neurochemisch oogpunt lijkt **chronische blitz** meer op compulsief zoekgedrag naar beloning; **klassieke partijen** op gezonde cognitieve betrokkenheid met een gemoduleerd beloningssysteem.
+## Opnieuw willen spelen en graag spelen: twee waarnemingen
 
-## Cortisol, adrenaline en de chemie van de gespannen partij
+Het [overzicht van Berridge en Robinson](https://sites.lsa.umich.edu/berridge-lab/wp-content/uploads/sites/743/2019/10/BerridgeRobinsonBrResRev1998.pdf) onderzoekt verschillende functies die aan dopamine worden toegeschreven, waaronder leren en motiverende aantrekkingskracht (*incentive salience*). Het onderscheidt met name hoe sterk een beloning je aantrekt en hoeveel genot ze geeft. Het test geen "detox" voor schakers.
 
-Dopamine is niet de enige actieve molecule tijdens een schaakpartij.
+**Fictieve situatie:** na drie nederlagen beleef je geen plezier meer aan de partijen, maar je wilt terug naar je beginrating voordat je de app sluit. De nuttige vaststelling is dat de zin om te herstarten en het plezier in het spel uiteenlopen. Je kunt ook doorgaan uit gewoonte, omdat een vriend nog online is, of omdat je een onafgemaakte taak moeilijk laat liggen. Op hersenniveau kun je met een beschrijving van gedrag niet tussen al die verklaringen kiezen.
 
-In een moeilijke stelling (vooral in een toernooi met inzet) activeren het **sympathische** systeem (adrenaline) en de **HPA-as** (cortisol). Adrenaline verhoogt de waakzaamheid en versnelt de verwerking van informatie. Cortisol mobiliseert energie om de waargenomen dreiging het hoofd te bieden.
+Je kunt voor en na een sessie noteren wat je had besloten, wat je werkelijk deed en wat je eraan had. Deze persoonlijke observatie is geen [diagnose van verslaving](/nl/blog/verslaving-aan-schaken/) en geen neurowetenschappelijk experiment. Ze kan wel een organisatieprobleem zichtbaar maken waar je iets aan kunt doen.
 
-In matige dosis verbetert deze activering de prestatie: dit is de wet van **Yerkes-Dodson** (1908): er bestaat een optimaal activeringsniveau waarboven de prestatie afneemt. De "positieve stress" (eustress) van een gespannen stelling kan de concentratie scherper maken.
+Een eenvoudige vergelijking helpt daarbij. Noteer na een spannende partij het moment waarop je de volgende aanklikte, en wat je verwachtte te krijgen: dezelfde tegenstander, een snelle kans op herstel of nog eens dat mooie soort stelling. Vergelijk dat met een avond waarop het platform geen knop voor een onmiddellijke revanche toont. Het verschil is interessant als beschrijving van je gedrag. In geen van beide situaties heb je gemeten welke stof er in je hersenen vrijkwam. Zelfs twee spelers die op precies dezelfde knop drukken, kunnen iets heel anders beogen. Vraag dus eerst naar de reden van het doorklikken voordat je er een neurochemisch verhaal aan verbindt.
 
-In overmatige dosis remt cortisol de prefrontale cortex: precies het gebied dat verantwoordelijk is voor planning, berekening en het onderdrukken van slechte reacties. Een te gestresste speler speelt impulsiever, berekent minder ver en is gevoeliger voor blunders.
+## Organiseer leerzame feedback in plaats van een piek te zoeken
 
-Spelers van hoog niveau hebben bijzondere neurochemische profielen in toernooien: hun cortisol stijgt minder hoog dan bij amateurs en daalt sneller na de partij. Deze stressregulatie is deels aangeboren, deels trainbaar: dit is het hele onderwerp van mentale voorbereiding.
+Wil je vooruitgaan, kies dan feedback die past bij wat je traint. Leg bij een pionneneindspel het sleutelveld uit voordat je de koning verplaatst. Schrijf bij een tactische opgave de beste verdediging van de tegenstander op. Zoek bij een opening het plan achter een zet. Een snelle overwinning is niet de enige leerzame terugkoppeling.
 
-![Wet van Yerkes-Dodson aan het schaakbord: de speelkwaliteit is maximaal bij matige stress (eustress), eronder degradeert verveling de concentratie, erboven remt overmatige cortisol de prefrontale cortex en vermenigvuldigt blunders.](/images/echecs-dopamine-03-yerkes-dodson.svg)
+Een praktisch voorstel is een sessie af te sluiten met één vraag die je begrijpt en één vraag om te herzien, zonder verplichting een laatste puzzel op te lossen. Een onopgeloste moeilijkheid mag je voor de volgende keer bewaren. Zo wordt het einde van de sessie geen eindeloze zoektocht naar een geruststellend resultaat.
 
-## Serotonine en sociale status: het schaakbord als arena
+Het criterium is concreet: begrijp je de stelling beter, houd je je aan de gekozen tijd en beleef je er plezier aan? Dat kun je waarnemen. Noem je het "dopamine-optimalisatie", dan voeg je geen enkele meting toe en geef je een eenvoudig trainingsadvies misschien een misleidend gezag.
 
-**Serotonine** is betrokken bij de regulatie van sociale status en het gevoel van eigenwaarde. Studies bij primaten tonen aan dat dominante individuen hogere serotonineniveaus hebben, en dat veranderingen in sociale rang de serotonineniveaus wijzigen.
+## Ontwerp een opgave waarin de oplossing van betekenis verandert
 
-Bij schaken is de Elo-rating een extreem precieze en zichtbare proxy voor sociale status. Een overwinning tegen een hoger gerangschikte speler verhoogt niet alleen dopamine (beloning) maar waarschijnlijk ook serotonine (verbeterd statusgevoel). Een nederlaag tegen een lager gerangschikte speler produceert het tegenovergestelde effect.
+Neem twee kaarten en schrijf op de achterkant van beide hetzelfde doel: vind een zet die materiaal wint. Laat op de eerste een directe vork zien. Laat op de tweede een vork zien die er identiek uitziet, maar geef de andere kant een tussenschaak dat de dame bevrijdt. Zeg je partner dat er misschien een oplossing is en vraag om een antwoord voordat je de kaart omdraait. Zo krijg je een waarneming om te bespreken: wat verwachtte je partner en wat bleek? De verrassing kan in de tweede stelling groot zijn, ook al levert ze geen punt op.
 
-Daarom worden nederlagen tegen "mindere" tegenstanders vaak intenser ervaren dan nederlagen tegen "betere" tegenstanders: ze impliceren een bedreiging voor de waargenomen status.
+Laat een tweede partner de kaarten in de andere volgorde spelen. Wie het tussenschaak al heeft gezien, zoekt misschien een addertje in de eenvoudige vork. De twee kaarten zijn dezelfde gebleven, maar de verwachting van wie ze bekijkt is veranderd. Zo maak je het verschil concreet tussen hoe boeiend een ontdekking is en hoe goed de zet objectief is. Je kunt de antwoorden observeren en erover laten vertellen. Een chemische stof meet je er niet mee.
 
-![Serotonine en sociale status aan het schaakbord: overwinning tegen een hoger gerangschikte tegenstander (stijging dopamine + serotonine), nederlaag tegen een lager gerangschikte (intensere daling van serotonine), de Elo-rating fungeert als een precieze proxy voor sociale status.](/images/echecs-dopamine-04-serotonine-statut.svg)
+Deze opzet helpt vooral om een sessie met opgaven te verbeteren. Garanderen alle kaarten een winnende combinatie, dan kun je slagen door eindeloos het spectaculaire offer te zoeken dat de organisator stilzwijgend belooft. Meng je stellingen met en zonder gedwongen winst, dan moet de speler verantwoorden wanneer het zoeken ophoudt. Geef het punt ook als iemand goed uitlegt waarom de combinatie niet klopt en een redelijke zet voorstelt. Zo verander je heel concreet wat de sessie beloont.
 
-## Neurochemie gebruiken om te vorderen
-
-Deze mechanismen begrijpen maakt het mogelijk om de training intelligenter te structureren:
-
-**Eindig met een succes.** Het beloningscircuit is gevoelig voor het laatste evenement van een sessie. Een tactieksessie beëindigen met een opgelost probleem (al is het makkelijk) conditioneert het circuit positief en verhoogt de kans om terug te komen trainen.
-
-**Varieer om habituatie te vermijden.** Herhaalde blootstelling aan hetzelfde type stimulus vermindert de dopaminerge reactie (habituatie). Afwisselen tussen eindspelen, openingen, tactische problemen en lange partijen houdt het circuit fris.
-
-**Spreid de blitz.** Als je online blitz speelt, overweeg beperkte sessies (maximaal 30-45 minuten) met pauzes van minstens 24 uur. Permanente beschikbaarheid en ultrasnelle feedback zijn precies de omstandigheden van compulsieve betrokkenheid die gedocumenteerd zijn in studies over online games.
-
-**Vier tussentijdse vooruitgang.** Een partij naspelen waarin je een moeilijk eindspel goed hebt gespeeld, activeert het beloningscircuit en versterkt het geheugen van dit gedrag. Atleten gebruiken de "beoordeling van successen" als een bewust hulpmiddel voor positieve conditionering.
-
-Een eenvoudig onderscheid helpt om bij je eigen analyses bij de feiten te blijven. Noteer na een spannende partij het moment waarop je de volgende partij aanklikte. Schrijf ook op wat je verwachtte te krijgen: dezelfde tegenstander, een snelle kans op herstel of nog eens dat mooie soort stelling. Vergelijk dat eens met een avond waarop het platform geen knop voor een onmiddellijke revanche toont. Het verschil is interessant als beschrijving van je gedrag. Je hebt in geen van beide situaties gemeten welke stof er in je hersenen vrijkwam. Zelfs twee spelers die op precies dezelfde knop drukken, kunnen daarbij iets heel anders beogen. Vraag eerst naar de reden van het doorklikken voordat je aan het schaakdagboek een neurochemisch verhaal verbindt.
+Bekijk na een tiental beslissingen de antwoorden op bekende en nieuwe kaarten apart. De pointe van een beroemde opgave terugvinden kan voldoening geven, maar zegt nog niet of de speler een onbekende verdediging opmerkt. Wil je dat beoordelen, verander dan de plaats van de koning of een vluchtveld en vraag wat die verandering met de combinatie doet. Het criterium wordt dan een uitleg die je op het bord kunt controleren.
 
 ## Bronnen
 
-- Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. *Science*, 275(5306), 1593-1599.
-- Berridge, K. C., & Robinson, T. E. (1998). What is the role of dopamine in reward: Hedonic impact, reward learning, or incentive salience? *Brain Research Reviews*, 28(3), 309-369.
-- Kounios, J., & Beeman, M. (2014). The cognitive neuroscience of insight. *Annual Review of Psychology*, 65, 71-93.
-- Yerkes, R. M., & Dodson, J. D. (1908). The relation of strength of stimulus to rapidity of habit-formation. *Journal of Comparative Neurology and Psychology*, 18(5), 459-482.
-- Sapolsky, R. M. (2017). *Behave: The Biology of Humans at Our Best and Worst*. Penguin Press.
-- Kuss, D. J., & Griffiths, M. D. (2012). Internet gaming addiction: A systematic review of empirical research. *International Journal of Mental Health and Addiction*, 10(2), 278-296.
+- Schultz, W., Dayan, P. en Montague, P. R. (1997). *A Neural Substrate of Prediction and Reward*. Science, 275, 1593-1599. [Artikel](https://www.gatsby.ucl.ac.uk/~dayan/papers/sdm97.pdf).
+- Berridge, K. C. en Robinson, T. E. (1998). *What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?* Brain Research Reviews, 28, 309-369. [Artikel](https://sites.lsa.umich.edu/berridge-lab/wp-content/uploads/sites/743/2019/10/BerridgeRobinsonBrResRev1998.pdf).
+- Kounios, J. en Beeman, M. (2014). *The Cognitive Neuroscience of Insight*. Annual Review of Psychology, 65, 71-93. [Overzicht](https://psychology.northwestern.edu/people/faculty/core/profiles/ann_rvw_psy_2014.pdf).

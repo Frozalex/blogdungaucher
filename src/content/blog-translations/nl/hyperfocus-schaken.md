@@ -1,196 +1,115 @@
 ---
-title: "Hyperfocus en volgehouden aandacht bij schaken: twee tegengestelde aandachtsregimes"
+title: "Hyperfocus en volgehouden aandacht bij schaken: verdieping begrijpen"
 excerpt: >-
-  Je bent twee uur verdiept in een combinatie zonder te zien hoe de klok tikt: dat is hyperfocus. Je
-  houdt vijf uur een klassieke partij vol terwijl je helder blijft: dat is volgehouden aandacht. De
-  neurowetenschap onderscheidt deze twee toestanden en hun prijs: de een geeft diepte, de ander duur.
-  En je hebt niet de luxe het verkeerde te kiezen.
-seoTitle: "Hyperfocus vs volgehouden aandacht bij schaken: twee neurowetenschaftelijke regimes"
-seoDescription: "Hyperfocus en volgehouden aandacht: wat de neurowetenschap onderscheidt, waarom de een kostbaar is in blitz en de ander onmisbaar in klassiek, en hoe je ze beheert zonder op te branden."
+  Helemaal opgaan in een stelling en lang aandachtig blijven tijdens een partij zijn verschillende ervaringen. Op basis
+  van het onderzoek kun je ze niet tegenover elkaar zetten als twee hersenstanden die je per speeltempo kiest.
+seoTitle: "Hyperfocus en volgehouden aandacht bij schaken"
+seoDescription: >-
+  Hyperfocus, flow en volgehouden aandacht bij schaken: omstreden definities en observaties uit je sessies, zonder een
+  hersenprofiel aan elk tempo te koppelen.
 frSlug: hyperfocus-attention-soutenue-aux-echecs
 draft: false
+heroImageAlt: Twee identieke kaarsen naast elkaar, de ene bijna opgebrand, de andere nauwelijks aangebroken.
 ---
 
-Je begint een eindspel te analyseren na het avondeten. Je kijkt op: het is drie uur 's nachts. Je hebt de tijd niet voelen verstrijken, je had geen honger, je hebt berichten niet beantwoord. Dat is hyperfocus.
+Na het avondeten begin je een eindspel te analyseren. Als je opkijkt, is het veel later dan gepland. Je hebt de tijd niet zien verstrijken. Het woord "hyperfocus" wordt vaak gebruikt om dat opgaan in iets te beschrijven.
 
-Je speelt een klassieke partij. Vijf uur, dertig zetten per speler, gespannen momenten en rustige momenten. Aan het einde ben je uitgeput maar je hebt het volgehouden, helder tot de laatste zet. Dat is volgehouden aandacht.
+Je kunt er niet uit afleiden welke gebieden in je brein actief waren, en ook niet of je door deze sessie beter hebt geleerd.
 
-Dit zijn twee onderscheiden neurowetenschaftelijke toestanden. Ze verwarren kost punten in toernooien.
+## Een term waarvan de definitie ter discussie staat
 
-## Aandacht is geen enkelvoudig systeem
+Ashinoff en Abu-Akel (2021, online verschenen in 2019) onderzoeken de definities en metingen van hyperfocus. Ze wijzen op het geringe aantal onderzoeken dat er uitdrukkelijk over gaat en op het ontbreken van een gedeelde definitie in de literatuur die ze analyseren.
 
-De meest gemaakte denkfout over aandacht is haar te behandelen als een generieke bron: "je moet geconcentreerd zijn". Maar [Michael Posner](https://nl.wikipedia.org/wiki/Michael_Posner_(psycholoog)), pionier in de cognitieve neurowetenschap van aandacht, toonde al in de jaren negentig aan dat menselijke aandacht berust op drie neuroanatomisch afzonderlijke subsystemen:
+Ze stellen een werkdefinitie voor rond sterke concentratie op een interessante taak en een verminderde waarneming van de omgeving. Dat onderzoeksvoorstel moet je onderscheiden van een gevalideerd hersenkenmerk voor iedereen die in schaken opgaat.
 
-- **Alertheid** (*alerting*): handhaving van een algemene waaktoestand. Verbonden aan de anterieure cingulate cortex en de noradrenerge kernen van de hersenstam.
-- **Oriëntatie** (*orienting*): selectie van een doel uit een veld van stimuli. Aangestuurd door het dorsofronto-parietale netwerk.
-- **Uitvoerend** (*executive control*): oplossen van conflicten, onderdrukking van afleidende prikkels. Dorsolaterale prefrontale cortex, anterieure cingulate cortex.
+Volgehouden aandacht betekent dat je in de loop van de tijd bij een taak betrokken blijft. Ook sterk in iets opgaan kan lang duren: de twee uitdrukkingen beschrijven dus niet noodzakelijk tegengestelde mechanismen.
 
-Volgehouden aandacht en hyperfocus mobiliseren deze subsystemen in verschillende verhoudingen, met tegengestelde resultaten.
+## Flow en hyperfocus: hier is geen grens vastgesteld
 
-## Volgehouden aandacht definiëren
+Hetzelfde overzicht brengt hyperfocus in verband met flow en bespreekt hun mogelijke overlap. Het rechtvaardigt geen strikte scheiding als "flow is beheersbaar en gunstig, hyperfocus is onbeheersbaar en uitputtend".
 
-**Volgehouden aandacht** is het vermogen om cognitieve betrokkenheid bij een taak gedurende lange tijd te handhaven terwijl men beschikbaar blijft voor relevante stimuli. Het is een toestand van matige en stabiele alertheid, geen maximale absorptie.
+Je kunt je plezier beschrijven, je moeite om te stoppen of het verlies van tijdsbesef. Die waarnemingen volstaan niet om twee neurale toestanden aan te wijzen die elkaar uitsluiten. Over de ervaring van betrokkenheid lees je ook [schaken en flow](/nl/blog/schaken-en-flow/).
 
-In het laboratorium wordt het gemeten met taken als de **Sustained Attention to Response Task** (SART) of de **Continuous Performance Test**. De proefpersoon moet op een knop drukken voor frequente stimuli en zich onthouden bij zeldzame stimuli. De prestatie daalt doorgaans na 15 tot 30 minuten: dit wordt de **vigilance decrement** genoemd.
+## ADHD en autisme: verzin geen schaakprofielen
 
-Bij schaak in klassieke tijdbeheersing is volgehouden aandacht precies wat je nodig hebt. Je moet uren betrokken blijven, je moet een tactische dreiging kunnen opsporen die verschijnt in een positie die je rustig waande, je moet berekening over diepe varianten volhouden zonder je brein te verzadigen.
+Hyperfocus wordt in meerdere klinische contexten besproken, maar de ervaring zelf is geen diagnose van ADHD of autisme. De aangehaalde bronnen tonen niet aan dat mensen met ADHD beter blitzen, en ook niet dat autistische spelers noodzakelijk een uitzonderlijk geheugen voor hun repertoire hebben.
 
-De neurale signatuur is een matige maar stabiele activering van het uitvoerend aandachtsnetwerk, met een effectieve maar soepele onderdrukking van het standaardmodus-netwerk.
+Je kunt ADHD op basis van deze bronnen evenmin herleiden tot een tekort aan dopamine, of aan hyperfocus een volledige onderdrukking van het default mode netwerk toeschrijven. [Het artikel over dat netwerk](/nl/blog/default-mode-netwerk-schaken/) legt uit waar die vergelijking ophoudt.
 
-## Hyperfocus definiëren
+Hindert een aandachtsprobleem je op meerdere gebieden van je leven, dan verdient het een passend onderzoek; je favoriete speeltempo alleen vertelt je niet wat er aan de hand is.
 
-**Hyperfocus** is een toestand van intense en langdurige mentale absorptie in een activiteit, gepaard met gedeeltelijk of volledig verlies van tijdsbewustzijn, lichaamsbewustzijn en omgevingsbewustzijn.
+### Wat een vragenlijstonderzoek toevoegt
 
-De term werd aanvankelijk klinisch gebruikt in de context van ADHD door [Thomas E. Brown](https://en.wikipedia.org/wiki/Thomas_E._Brown) en andere onderzoekers in de jaren 2000. Hij beschrijft een paradoxaal kenmerk: mensen met ADHD, die per definitie een aandachtstekort hebben, kunnen in toestanden van extreme betrokkenheid treden bij activiteiten die zij fascinerend vinden. Het tekort betreft niet aandacht in het algemeen, maar de **regulatie** van aandacht.
+Hupfeld, Abagis en Shah (2019) ontwikkelden een vragenlijst over hyperfocus bij volwassenen en legden die voor aan een eerste groep van 251 en een tweede groep van 372 mensen, met en zonder ADHD. Deelnemers met meer ADHD-symptomen meldden vaker hyperfocus, op school, bij hobby's en achter een scherm.
 
-Sindsdien is hyperfocus breder erkend, in de algemene bevolking zoals in meerdere neurodivergente profielen (ADHD, autisme, hoogbegaafdheid). Een recente studie (Hupfeld, Abagis & Shah, 2019) documenteerde de prevalentie ervan zowel in de algemene als in neurodivergente populaties.
+Dat is een verband in wat mensen over zichzelf rapporteren. Het onderzoek gaat niet over schaken, meet geen hersenactiviteit en zegt niet of iemand in zo'n periode beter leert of beter speelt. Je kunt de uitkomst ook niet omdraaien: wie een avond in een eindspel verdwijnt, heeft daarmee nog geen ADHD. En wie ADHD heeft, hoeft zich in dit beeld niet te herkennen.
 
-De neurale signatuur van hyperfocus verschilt van volgehouden aandacht: intense en **langdurige** activering van het uitvoerend aandachtsnetwerk, *totale* onderdrukking van het standaardmodus-netwerk (DMN), en verminderde activiteit van gebieden betrokken bij tijdsperceptie en lichaamssignalen (insula, inferieure pariëtale cortex).
+Over autisme bestaat een andere gedachtelijn. Murray, Lesser en Lawson (2005) betogen vanuit een literatuuroverzicht en persoonlijke ervaringen dat aandacht bij autistische mensen vaak anders wordt verdeeld, met een beperkter aantal interesses tegelijk. Ze noemen dat *monotropisme*. Het is een theoretisch kader, geen test en geen voorspelling over iemands openingen, tempo of speelsterkte. Aan het bord vraag je dus beter aan de speler zelf wat prettig werkt.
 
-## Wat hyperfocus aan schaken bijdraagt
+## Wat je tijdens een sessie kunt waarnemen
 
-Goed ingezet is hyperfocus een reëel competitief voordeel.
+Stel een concrete vraag: helpt je betrokkenheid je om te werken aan wat je van plan was? Je kunt een uur aan een boeiende variant hebben besteed en toch je oorspronkelijke doel hebben losgelaten.
 
-**Bij tactische problemen.** Een sessie tactiek op Lichess of in een combinatieboek in hyperfocus levert een leerdichtheid die normale volgehouden aandacht niet bereikt. Je ziet patronen die je in verspreide modus niet had gezien. Een uur hyperfocus op puzzels kan drie uur afgeleid training waard zijn.
+Kies voor de sessie een doel en een eindtijd. Helpt het je, gebruik dan een extern signaal met een tussenpoos die je past. Dat zijn hulpmiddelen om je te organiseren, geen gevalideerd protocol van 25 minuten om een hersennetwerk te "besturen".
 
-**Bij diepgaande partijanalyse.** Wanneer je uren lang een openingsvariant ontleedt met een engine, stelt hyperfocus je in staat de combinatorische complexiteit in het geheugen te houden zonder de verzadiging die je zou doen opgeven.
+Noteer na de sessie wat je nu beter kunt uitleggen en waardoor je de draad kwijtraakte. De duur alleen bewijst niet dat je goed hebt geleerd. Een verhouding als "één uur verdiept is drie uur waard" is hier niet vastgesteld.
 
-**Bij blitz en puzzle rush.** Paradoxaal genoeg kunnen ultrasnelle tempo's een gunstig terrein zijn voor hyperfocusprofielen, omdat het externe ritme de neurale betrokkenheid synchroniseert en de drift naar het DMN voorkomt. Meerdere spelers met gediagnostiseerde ADHD melden beter te spelen in blitz dan in klassiek, en de wetenschap bevestigt deze paradox.
+## Met de klok erbij
 
-**Bij het leren van een volledig repertoire.** Lange sessies waarbij je een volledig openingsrepertoire van een coach absorbeert, verlopen doeltreffender in hyperfocus dan in korte verspreide sessies.
+In elk tempo moet je een manier houden om de tijd te volgen. Ga je sterk in iets op, dan kun je de klok of een dreiging verwaarlozen; dat risico verdwijnt niet in blitz omdat de klok zichtbaar zou zijn.
 
-## Wat hyperfocus je kost
+In de bronnen van dit artikel staat geen gevalideerde tabel die "volgehouden aandacht voor klassiek, hyperfocus voor blitz" voorschrijft. Kijk liever naar je beslissingen en je tijdgebruik in je eigen partijen en pas daarna je routine aan.
 
-Maar hyperfocus heeft een prijs die zwaar kan wegen.
+Het doel is dat je kunt werken, spelen en stoppen op een manier die je past, zonder van een persoonlijke ervaring een zekere neurologische verklaring te maken.
 
-**Verlies van tijdsperceptie.** In een klassieke partij is dit catastrofaal. Je treedt in hyperfocus bij een berekening, je komt eruit met 30 seconden in plaats van de 15 minuten die je dacht te hebben, je speelt je zet in tijdnood. Tijdsbeheer is niet meer beschikbaar omdat de regio's die het bewaken zijn uitgeschakeld.
+## Beschrijf je verdieping met meerdere vragen
 
-**Perifere tactische blindheid.** Hyperfocus zoomt in op een specifiek gebied van het schaakbord. Je ziet de combinatie op de koningsvleugel met hallucinante helderheid. Je ziet de dreiging op de damevleugel die de tegenstander voorbereidt niet. Dit is het schaakequivalent van de **tunnelvisie** gedocumenteerd bij vliegtuigpiloten in noodsituaties.
+"Ik was geconcentreerd" kan heel verschillende ervaringen betekenen. Misschien volgde je zonder afleiding de juiste vraag; misschien rekende je eindeloos dezelfde variant na, vergat je de klok of ging je door met een analyse terwijl je het doel al kwijt was. Aan de duur kun je die situaties niet onderscheiden.
 
-**Uitputting na hyperfocus.** Het verlaten van een langdurige hyperfocustoestand laat een neuro-cognitieve vermoeidheid achter die volgehouden aandacht niet veroorzaakt. Deze vermoeidheid kan meerdere uren aanhouden en de volgende partij van hetzelfde toernooi in gevaar brengen.
+Het overzicht van Ashinoff en Abu-Akel stelt meerdere toetsbare kenmerken van hyperfocus voor, waaronder betrokkenheid bij de taak, intense aandacht, een verminderde waarneming van wat niet ter zake doet en een betere prestatie. Het is een voorstel voor een definitie dat nog beoordeeld moet worden, geen gevalideerde test om achteraf elke lange schaaksessie een etiket te geven.
 
-**Moeite met uitstappen.** Een ander klassiek symptoom van hyperfocus: je weet dat je je hoofd zou moeten optillen, eten, naar bed gaan. Je lukt het niet. Het uitvoerend controlesysteem dat de uitstap moet initiëren, is zelf gevangen. Veel onlinespelers belanden in een reeks van 20 partijen na die ene die ze als laatste hadden gepland.
+Wil je over je ervaring praten zonder een diagnose te stellen, benoem dan vier dingen: waar je aandacht op gericht was, welke informatie je verwaarloosde, of je van taak kon wisselen en wat het werk opleverde. Aan een goede beschrijving heb je meer dan aan een algemeen etiket.
 
-## Flow is niet hetzelfde als hyperfocus
+## Wat is relevant op een schaakbord?
 
-Hyperfocus en **[flow](/nl/blog/schaken-en-flow/)** (het begrip geïntroduceerd door [Mihály Csíkszentmihályi](https://nl.wikipedia.org/wiki/Mih%C3%A1ly_Cs%C3%ADkszentmih%C3%A1lyi)) worden vaak verward. Het zijn verwante maar onderscheiden toestanden.
+Sommige afleidingen komen van buiten: een gesprek, een melding, het geluid van een deur. Maar de klok en de laatste zet van je tegenstander horen bij de taak. Negeer je ze omdat je in een variant opgaat, dan is dat niet vanzelf een teken van doeltreffende concentratie.
 
-Flow kenmerkt zich door:
-- Een nauwkeurig evenwicht tussen de moeilijkheid van de taak en de vaardigheid van de persoon.
-- Een gevoel van plezier en beheersing tijdens de activiteit.
-- Zelfregulering: je kunt bewust uit de flow stappen.
+Fictief voorbeeld: je berekent een aanval op de koningsvleugel en keert steeds terug naar je favoriete offer. Intussen ben je vergeten dat een vijandelijke toren je dame aanvalt. Het probleem is niet noodzakelijk een gebrek aan inspanning. Je inspanning ging naar een deelprobleem dat de stelling niet meer samenvat.
 
-Hyperfocus kenmerkt zich door:
-- Een absorptie die niet afhangt van het moeilijkheid/vaardigheid-evenwicht (je kunt in hyperfocus treden bij iets wat veel te moeilijk is, of bij iets repetitief).
-- Wisselende emotionele kwaliteit: obsessieve interesse eerder dan rustig plezier.
-- Verlies van zelfregulering: uitstappen is moeilijk, soms pijnlijk.
+Een voorgestelde controle is na een lange tak terugkeren naar het echte bord: wie is aan zet, hoe staat het materiaal, wat is de directe dreiging, hoeveel tijd is er nog? Deze heroriëntatie meet geen hersennetwerk. Ze dient om na te gaan of de vraag die je bestudeert nog de vraag is die de stelling stelt.
 
-In de praktijk is flow een nagestreefde en globaal gunstige toestand. Hyperfocus is een krachtig instrument maar vraagt voorzichtigheid. Een speler kan zijn hele carrière flow als hoofdregime gebruiken. Hyperfocus moet worden gereserveerd voor specifieke contexten.
+## Volgehouden aandacht is geen mentale stilstand
 
-## ADHD en schaken: een bijzonder instructief geval
+Betrokken blijven in een lange partij vraagt ook dat je van functie wisselt: kandidaatzetten bedenken, rekenen, vergelijken, beslissen en de klok volgen. Nuttige aandacht kan dus stabiel zijn in haar doel en toch soepel in haar handelingen.
 
-ADHD is geen perifeer onderwerp voor het begrijpen van aandacht bij schaken. Het is centraal, omdat het de mechanica van aandacht onthult door te tonen wat er gebeurt wanneer de regulatie ervan faalt.
+Je kunt die overgangen oefenen met stellingen van een passende moeilijkheid. Formuleer na het berekenen van een kandidaatzet opnieuw je beoordeling en onderzoek een ander soort optie: een verdediging, een ruil, een stuk beter plaatsen. Dit advies garandeert niet dat je "uit de hyperfocus komt"; het geeft een zoektocht die in herhaling vervalt gewoon een controleerbare taak.
 
-ADHD kenmerkt zich door een **tekort aan dopaminerge modulatie** in de prefrontale circuits. Concreet resulteert dit in:
+Een oefensessie en een officiële partij geven je niet dezelfde vrijheid. Bij het trainen kun je het rekenen onderbreken, de stukken verplaatsen en hulp gebruiken om te corrigeren. In een partij moet je het reglement volgen en binnen de beschikbare tijd beslissen. Maak van een soepele oefening geen eindeloos ritueel terwijl je klok loopt.
 
-- Moeite om betrokkenheid te handhaven bij weinig stimulerende taken.
-- Aandacht gevangen door de meest opvallende stimuli (positief of negatief).
-- Snelle terugval naar het DMN zodra de taak onvoldoende wordt bekrachtigd.
-- *Maar ook* een vermogen om diep in hyperfocus te treden bij activiteiten die het beloningssysteem voldoende activeren.
+## Jezelf observeren zonder klinische grens
 
-Schaken vinkt meerdere vakjes aan die dit systeem activeren bij mensen met ADHD:
-- Snelle feedback (een zet geeft onmiddellijk een nieuwe stelling).
-- Constante nieuwigheid (elke partij is anders).
-- Een zichtbaar en kwantificeerbaar beloningssysteem (Elo, overwinning, geslaagde tactiek).
+Noteer na een sessie wat je van plan was en wat je werkelijk hebt gedaan. Voeg toe wat je zonder de oplossing kunt uitleggen. Wilde je een eindspel bestuderen en heb je de hele sessie een opening verkend, dan kan dat een interessante ontdekking zijn of een manier om het doel te ontwijken; alleen de context maakt dat duidelijk.
 
-Dit verklaart waarom veel mensen met ADHD melden dat ze uren kunnen schaken terwijl ze een hoofdstuk van een cursus niet af kunnen lezen. Het spel biedt wat de school niet biedt: regelmatige en onvoorspelbare dopaminerge stimulatie.
+Kijk ook naar het einde: kon je op het gekozen moment stoppen? Ging het werk ten koste van je slaap of een belangrijke afspraak? Een prettige sessie kan organisatorisch iets kosten zonder een symptoom te zijn. Een moeilijkheid die op meerdere gebieden terugkeert, verdient een passend gesprek, zonder een diagnose af te leiden uit alleen een passie voor schaken.
 
-De keerzijde is bekend: erg lange partijen met rustige positionele fasen kunnen zwaar zijn. Het ADHD-profiel speelt vaak beter bij snelle tempo's, of in scherpe openingen die de stimulatie hooghouden. Het niet-ADHD-profiel kan over 5 uur stabieler zijn.
+Verhalen van spelers zijn nuttig om ervaringen te beschrijven, maar het zijn geen gecontroleerde vergelijkingen tussen profielen. Zegt een grootmeester dat hij in een stelling kan verdwijnen, dan bewijst dat niet dat jij met zijn ritme dezelfde resultaten haalt.
 
-## Autisme en hyperfocus: een kwalitatief verschil
+## Pas één beperking tegelijk aan
 
-Hyperfocus bestaat ook bij autistische personen, maar de kwaliteit ervan verschilt. De literatuur (Murray et al., 2005) spreekt liever van **monotropisme**: een neiging om slechts één aandachtskanaal tegelijk te kunnen mobiliseren, maar met maximale intensiteit.
+Let je thuis niet op je eindtijd, probeer dan een extern signaal en bereid de volgende vraag voor voordat je stopt. Besteed je te veel tijd aan één tak, oefen dan kandidaatzetten vergelijken binnen een gekozen duur. Versnippert je aandacht, beperk dan de onderbrekingen tijdens een duidelijk omschreven taak.
 
-Bij schaken manifesteert autistisch monotropisme zich typisch als:
-- Een extreme absorptiecapaciteit voor een specifieke openingsvariant, wekenlang.
-- Moeite om snel te schakelen tussen verschillende systemen (de overgangen tussen opening en middenspel kunnen inspanning vereisen).
-- Een uitzonderlijk geheugen voor bestudeerde stellingen, en armer voor stellingen die deze monotropische aandacht niet hebben ontvangen.
+Deze veranderingen horen bij verschillende waarnemingen. Je hoeft ze niet onder één universele hyperfocusmethode te brengen. Houd als maatstaf de kwaliteit van het werk en de plaats ervan in je leven: meer begrijpen, de relevante informatie vasthouden en zelf kunnen kiezen wanneer je doorgaat of stopt.
 
-Deze configuratie kan spelers voortbrengen die zeer sterk zijn in hun repertoire maar kwetsbaarder buiten de gebaande paden.
+## Wanneer een variant uitdiepen het verkeerde doel wordt
 
-## Grootmeesters zijn niet allemaal hyperfocus
+Hier volgt een fictieve situatie in de club. De witspeler onderzoekt minutenlang het slaan van een pion op de damevleugel. Hij heeft vier mogelijke antwoorden gezien en een reeks van acht halve zetten gecontroleerd. Terug in de beginstelling wijst zijn partner hem op een direct schaak tegen zijn koning op de andere vleugel. Zijn die minuten concentratie verloren? Dat hangt af van wat je vraagt: zijn variant kan heel precies zijn en de keuze van de eerste vraag tegelijk slecht. Meet je alleen de lengte van de variant, dan beloon je het eerste zonder het tweede ooit te registreren.
 
-Een te corrigeren misvatting: grootmeesters zouden permanente hyperfocusmachines zijn. Dat klopt niet.
+Probeer een correctie die beide vaardigheden zichtbaar maakt. Schrijf op het analyseblad eerst op welke lijn of welk veld de laatste zet van de tegenstander heeft vrijgemaakt. Schrijf daarna op waarom het slaan van de pion nu tijd verdient. Noemt het eerste antwoord een dreiging tegen de koning en gaat het tweede daar helemaal aan voorbij, dan heb je het moment gevonden waarop je breder moet kijken. Pareert het slaan ook de dreiging, reken dan verder. De duur van het nadenken alleen geeft je die informatie niet.
 
-Expertisestudies in schaken (Gobet et al., 2004) tonen aan dat de beste spelers afwisselen tussen:
-- Fasen van stabiele volgehouden aandacht, bijzonder nuttig in strategische stellingen en lange eindspelen.
-- Korte fasen van gelokaliseerde hyperfocus, voor nauwkeurige tactische berekening wanneer de stelling dat vereist.
+Kies voor je volgende training twee diagrammen met een lange, verleidelijke reeks. In het eerste lost de reeks het echte probleem op; in het tweede maakt een mogelijkheid van de tegenstander haar zinloos. Geef beide aan een partner, met evenveel tijd. Vraag je partner het moment te markeren waarop de vraag verandert, en het detail in de stelling dat daartoe aanleiding geeft. Je kunt die beslissing bespreken zonder de speler een klinisch profiel toe te schrijven. Een goede koerswijziging kan komen door een eindelijk opgemerkt schaakveld, een tussengeplaatste verdediging of de ontdekking dat de gezochte winst al gedekt was. Juist die precieze redenen maken de training opnieuw bruikbaar.
 
-Het is deze **schakelflexibiliteit** die expertise kenmerkt, meer dan het bruto hyperfocusvermogen. Een speler die alleen hyperfocus kan, verbrandt zijn energie bij de eerste tactische crisis en heeft niets meer voor later. Een speler die alleen volgehouden aandacht gebruikt, mist combinaties die een korte maar totale absorptie vereisen.
+## Bronnen
 
-Sommige spelers bespreken dit expliciet. [Magnus Carlsen](https://nl.wikipedia.org/wiki/Magnus_Carlsen) heeft in meerdere interviews zijn schaakwerkmodus beschreven als een afwisseling tussen ontspannen sessies (waarbij hij op de achtergrond iets anders doet) en zeer gefocuste sessies. Deze georganiseerde afwisseling, meer dan de totale duur, lijkt de signatuur te zijn van de elite.
-
-## Volgehouden aandacht trainen
-
-Volgehouden aandacht kan worden geoefend. Enkele aanpakken met een solide empirische basis:
-
-**Analysesessies van toenemende duur.** Begin met 20 minuten continue analyse van een complexe stelling. Verhoog geleidelijk naar 60, dan 90, dan 120 minuten. Het vermogen neemt toe met training, maar niet lineair: er zijn drempels bij 30, 60, 90, 120 minuten.
-
-**Trainingspartijen in tempo cadenceren.** Regelmatig lange-tempo-partijen spelen (snel 15+10 of meer) traint volgehouden aandacht doeltreffender dan het stapelen van korte partijen. Een goede vuistregel: minstens één lange partij per week.
-
-**Onnodige afleidingsbronnen verminderen.** Volgehouden aandacht wordt aangetast door schakelingen naar andere taken, zelfs als die onschuldig lijken. Meldingen uitschakelen, spelen in een constante omgeving, een pre-partijritueel volgen.
-
-**Duursport.** Meerdere studies (Hillman et al., 2008) hebben een positief effect gedocumenteerd van regelmatige matige lichamelijke activiteit op volgehouden aandacht, met name bij kinderen en ouderen. Het effect is kleiner bij fitte volwassenen maar blijft meetbaar.
-
-## Hyperfocus temmen
-
-Hyperfocus wordt eerder beheerd dan getraind. Enkele protocollen:
-
-**Externe alarmen.** Wanneer je in hyperfocus werkt, zet een stil alarm om de 25 minuten (Pomodoro-techniek). Het externe alarm omzeilt het falen van je gevangen uitvoerend controlesysteem. Je stapt misschien niet uit, maar je hebt tenminste een realiteitssignaal.
-
-**Niet in hyperfocus treden in kritieke vensters.** Als je een klassieke partij speelt met tijdsbeheer, probeer dan geen hyperfocus op een tactische variant: je verliest het horloge. Reserveer hyperfocus voor thuisanalyse, zonder tijdsdruk.
-
-**De uitstap voorbereiden.** Voordat je aan een sessie begint waarvan je weet dat die hyperfocusvriendelijk is, bepaal wat je na afloop doet (eten, naar buiten, slapen). Deze anticipatie creëert een ankerpunt dat uitstappen mogelijk maakt.
-
-**Je triggers herkennen.** Iedereen heeft zijn eigen toegangspoorten tot hyperfocus: een puzzel die je niet kunt oplossen, een nieuwe openingslijn, een fascinerende motor-tegen-motor-partij. Je triggers kennen helpt om te kiezen wanneer je ze activeert.
-
-**Herstellen na afloop.** Een lange hyperfocussessie verdient een herstelprotocol: water, koolhydraten, wandelen, slaap indien mogelijk. Niet rechtstreeks overstappen op een andere intensieve cognitieve taak.
-
-## Het juiste regime per tempo
-
-Onderstaand overzicht geeft aan welke aandachtsinstelling per context de voorkeur verdient:
-
-- **Klassieke partij (2 uur+ per speler).** Volgehouden aandacht. Hyperfocus is een risico (tijdverlies, perifere blindheid). Uitsluitend gebruiken in zeer korte flitsen op acute tactische momenten.
-
-- **Snel (15+10 tot 45+15).** Gemengd. Volgehouden aandacht draagt het leeuwendeel, hyperfocus kan worden ingezet bij tactische stellingen zonder groot tijdnoodrisico.
-
-- **Blitz (3+0 tot 5+3).** Hyperfocus is vaak het hoofdwapen. Het snelle ritme synchroniseert het systeem en tijdsperceptie is minder kritisch omdat de klok zeer zichtbaar is.
-
-- **Puzzle rush, online tactiek.** Zuivere hyperfocus. Dit is het optimale regime.
-
-- **Thuisanalyse zonder tijdbeperking.** Hyperfocus voor diepte, afgewisseld met pauzes voor incubatie.
-
-- **Lange openingsstudie.** Hyperfocus met externe alarmen om uitputting te vermijden.
-
-- **Lessen, coaching, luisteren naar analyses.** Volgehouden aandacht. Hyperfocus in deze context leidt tot absorptie van een detail ten koste van het geheel.
-
-**Na het lezen:** observeer bij je volgende tactiekssessie gedurende 15 minuten of je in volgehouden aandacht of in hyperfocus bent, zonder iets te veranderen. Alleen al deze metacognitie wijzigt de regulatie van het systeem.
-
----
-
-## Kernpunten
-
-- Volgehouden aandacht en hyperfocus zijn twee onderscheiden neurowetenschaftelijke toestanden, niet twee intensiteitsniveaus van dezelfde toestand.
-- Volgehouden aandacht begunstigt duur en perifere helderheid: essentieel in klassieke tempo's.
-- Hyperfocus begunstigt diepte en totale absorptie: waardevol voor tactiek, diepgaande analyse en blitz.
-- Hyperfocus heeft een neuro-cognitieve prijs: verlies van tijdsperceptie, perifere tactische blindheid, uitputting na de sessie.
-- Schaakexpertise is niet permanente hyperfocus, maar **schakelflexibiliteit** tussen beide regimes naargelang de context.
-
-### Bronnen en referenties
-
-- **Posner, M. I., & Petersen, S. E.** [*The Attention System of the Human Brain.*](https://www.annualreviews.org/doi/10.1146/annurev.ne.13.030190.000325) *Annual Review of Neuroscience*, 13, 25-42, 1990. (Grondleggend artikel over de driedelige indeling van aandacht.)
-- **Hupfeld, K. E., Abagis, T. R., & Shah, P.** [*Living "in the Zone": Hyperfocus in Adult ADHD.*](https://link.springer.com/article/10.1007/s12402-018-0272-y) *ADHD Attention Deficit and Hyperactivity Disorders*, 11(2), 191-208, 2019. (Empirische documentatie van hyperfocus bij volwassenen met ADHD.)
-- **Murray, D., Lesser, M., & Lawson, W.** [*Attention, Monotropism and the Diagnostic Criteria for Autism.*](https://journals.sagepub.com/doi/10.1177/1362361305051398) *Autism*, 9(2), 139-156, 2005. (Monotropische theorie van autisme.)
-- **Hillman, C. H., Erickson, K. I., & Kramer, A. F.** [*Be Smart, Exercise Your Heart: Exercise Effects on Brain and Cognition.*](https://www.nature.com/articles/nrn2298) *Nature Reviews Neuroscience*, 9(1), 58-65, 2008. (Effecten van lichaamsbeweging op aandacht.)
-- **Gobet, F., de Voogt, A., & Retschitzki, J.** *Moves in Mind: The Psychology of Board Games.* Psychology Press, 2004. (Referentie over cognitieve expertise bij schaken en andere bordspellen.)
-- **Brown, T. E.** *Attention Deficit Disorder: The Unfocused Mind in Children and Adults.* Yale University Press, 2005. (Klinische referentie over ADHD en hyperfocus.)
+- Ashinoff, B. K. en Abu-Akel, A. (2021; online 2019), *Hyperfocus: the forgotten frontier of attention*, Psychological Research, 85, 1-19, [volledig overzicht](https://link.springer.com/article/10.1007/s00426-019-01245-8).
+- Hupfeld, K. E., Abagis, T. R. en Shah, P. (2019), *Living "in the zone": hyperfocus in adult ADHD*, ADHD Attention Deficit and Hyperactivity Disorders, 11(2), 191-208, [artikelpagina en samenvatting](https://link.springer.com/article/10.1007/s12402-018-0272-y).
+- Murray, D., Lesser, M. en Lawson, W. (2005), *Attention, monotropism and the diagnostic criteria for autism*, Autism, 9(2), 139-156, [artikelpagina en samenvatting](https://journals.sagepub.com/doi/10.1177/1362361305051398).

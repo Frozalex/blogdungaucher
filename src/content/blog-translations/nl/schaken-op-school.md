@@ -1,176 +1,158 @@
 ---
-title: "Schaken op school: wat onderzoek werkelijk zegt over leren"
+title: "Schaken op school: wat je op basis van onderzoek kunt zeggen"
 excerpt: >-
-  Armenië maakt schaken verplicht op de basisschool. Venezuela lanceerde het grootste nationale
-  programma uit de geschiedenis. Maar wat zegt wetenschappelijk onderzoek werkelijk over de effecten
-  van schaken op schoolresultaten? Het antwoord is genuanceerder dan de slogans.
-seoTitle: "Schaken op school: werkelijke voordelen voor leren volgens de wetenschap"
+  Een bescheiden effect in een meta-analyse, geen schoolwinst in een groot Engels onderzoek: hoe je over schaken op school
+  kunt nadenken zonder betere cijfers te beloven.
+seoTitle: "Schaken op school: onderzoek en grenzen van transfer"
 seoDescription: >-
-  Meta-analyse Sala & Gobet, het Armeense programma, Venezuela: wat onderzoek werkelijk zegt over de
-  impact van schoolschaken op resultaten en cognitieve ontwikkeling.
+  Sala en Gobet, het EEF-onderzoek: schaken garandeert geen betere cijfers. Resultaten, beperkingen en realistische doelen
+  voor in de klas.
 frSlug: echecs-et-ecole
 draft: false
 faq:
-  - question: "Verbeteren schaken de resultaten in wiskunde?"
+  - question: "Verbetert schaken de resultaten in wiskunde?"
     answer: >-
-      De gegevens suggereren een positief maar gematigd effect. De meta-analyse Sala & Gobet (2016, 24
-      studies) vindt een significant globaal effect (d = 0,38). De meta-analyse van 2017 van hetzelfde
-      duo, waarin alleen studies met gematchte controlegroepen zijn opgenomen, toont echter zwakkere
-      effecten. De voordelen in wiskunde zijn sterker voor rekenen en probleemoplossing dan voor
-      abstracte concepten.
-  - question: "Op welke leeftijd moet je beginnen met schaken voor schoolvoordelen?"
+      Een algemene winst is niet vastgesteld. De meta-analyse van 2016 vindt een positief gemiddeld effect, beperkt door de
+      methoden van de onderzoeken. Het grote EEF-onderzoek vindt een jaar na het programma geen winst in wiskunde, lezen of
+      natuurwetenschappen, en experimenten met actieve controlegroepen vinden geen significant verschil in
+      probleemoplossen.
+  - question: "Is er een ideale leeftijd voor voordelen op school?"
     answer: >-
-      De studies richten zich vooral op kinderen van 6 tot 12 jaar. De meest effectieve programma's
-      beginnen rond 6 tot 7 jaar (groep 3/4): een leeftijd waarop executieve functies zich actief
-      ontwikkelen en bijzonder gevoelig zijn voor interventies. De voordelen voor lezen en wiskunde zijn
-      al vanaf het eerste jaar van kwalitatief goede instructie gedocumenteerd.
-  - question: "Kunnen schaken andere buitenschoolse activiteiten vervangen?"
+      De besproken bronnen bepalen geen optimale leeftijd die overdracht naar school zou garanderen. Pas de taken aan op het
+      begrip en de interesse van de leerlingen. Vroeg leren schaken bewijst geen algemene toename van intelligentie.
+  - question: "Zijn minstens 30 uur les nodig voor betere cijfers?"
     answer: >-
-      Nee: studies hebben niet aangetoond dat schaken een algemeen voordeel hebben boven andere
-      gestructureerde spelactiviteiten (instrumentale muziek, Go, strategiespellen). Het voordeel van
-      schaken specifiek ligt in de combinatie van formele regels, meerstaps planning en cognitieve
-      autonomie. Een uur pianoles per week levert vergelijkbare voordelen op voor executieve functies.
-  - question: "Wat is het meest effectieve model van een schoolschaakprogramma?"
+      Er is geen universele drempel aangetoond. Het EEF-onderzoek bood 30 uur les zonder een jaar later schoolwinst te
+      vinden. De duur van een programma is geen dosis die een resultaat garandeert.
+  - question: "Kan schaken lessen of andere activiteiten vervangen?"
     answer: >-
-      De studies convergeren naar meerdere factoren: (1) expliciete instructie van strategische
-      principes, niet alleen de regels; (2) minstens 30 uur onderwijs per schooljaar (minimaal 1 uur per
-      week); (3) specifiek opgeleide leraren: een schaaktrainer doet het beter dan een leerkracht zonder
-      schaakopleiding; (4) integratie in het curriculum in plaats van een randactiviteit.
-  - question: "Waarom heeft Armenië schaken verplicht gemaakt?"
+      Het is geen gevalideerde vervanging van onderwijs of van gerichte hulp bij wiskunde of lezen. De plaats ervan bespreek
+      je op grond van culturele, speelse en educatieve doelen, de kosten en de activiteiten waaraan de tijd anders zou
+      worden besteed.
+  - question: "Wat toont het verplichte Armeense programma aan?"
     answer: >-
-      De Armeense beslissing (2011) combineert meerdere motivaties: cultureel erfgoed (Tigran
-      Petrosjan, wereldkampioen, is Armeens), cognitieve ontwikkeling van de jeugd, en soft power:
-      Armenië is een van de best presterende landen ter wereld per hoofd van de bevolking in
-      competitief schaken. Het programma "Chess in Schools" wordt gedeeltelijk gefinancierd door de
-      FIDE en dient als model voor verschillende Oost-Europese landen.
+      De Armeense schaakbond vermeldt dat schaken sinds 2011 verplicht is in leerjaar 2 tot en met 4 van de openbare
+      scholen. Dat documenteert een schoolorganisatie op grote schaal, op zichzelf geen bewijs van betere cijfers of
+      executieve functies.
+heroImageAlt: Een onafgemaakte loopbrug van krijt tussen twee podia, met een veld in dambordpatroon.
 ---
 
-In 2011 deed Armenië iets dat maar weinig landen hebben durven doen: schaken verplicht stellen op alle basisscholen. Niet als optionele buitenschoolse activiteit, niet als pilootproject in enkele vrijwillige klassen. Als vak op het curriculum, op gelijke voet met wiskunde of lezen. Drie uur per week, voor alle leerlingen van 6 tot 9 jaar.
+Een schaakbord in de klas kan leerlingen de kans geven een spel te ontdekken, een keuze uit te leggen en een partner te ontmoeten. Dat volstaat om een pedagogisch gesprek te openen. Het toont niet aan dat schaken de cijfers of het intelligentiequotiënt verhoogt.
 
-Dat is radicaal. Dat is ambitieus. En het is ook de gelegenheid om de echte vraag te stellen: wat zegt onderzoek over de effecten van schaken op school?
+Het onderzoek geeft een gemengd beeld: een meta-analyse uit 2016 vindt een positief gemiddeld effect, beperkt door de kwaliteit van de vergelijkingen; een groot Engels onderzoek vindt een jaar na het programma geen betere schoolresultaten. Wil je beslissen welke plaats schaken op school krijgt, houd die resultaten dan los van de culturele, speelse en educatieve doelen die een team zich kan stellen.
 
-Het antwoord is genuanceerder (en eerlijker) dan wat toernooiaffiches en persberichten van federaties laten uitschijnen.
+## Kernpunten
 
-## De grote wereldwijde programma's: een cartografie
+- De meta-analyse van 2016 vindt in totaal g = 0,338, maar actieve controlegroepen zijn zeldzaam en overdracht is niet vastgesteld.
+- Het EEF-onderzoek in 100 scholen vindt na een jaar geen winst in wiskunde, lezen of natuurwetenschappen.
+- De experimenten van 2017 met actieve controlegroepen tonen geen significant verschil in wiskundig probleemoplossen.
+- Dat het spel een beroep doet op planning of geheugen, toont geen algemene cognitieve verbetering aan.
+- Een schoolproject kan gericht zijn op het leren van het spel en op toegang tot cultuur, zonder hogere cijfers of een hoger IQ te beloven.
 
-### Armenië: het meest radicale model
+## Echte programma's met verschillende doelen
 
-Sinds 2011 is Armenië het enige land ter wereld dat schaken **verplicht** heeft gesteld op de basisschool. Het programma "Chess in Schools" wordt gezamenlijk gefinancierd door de overheid en de [Internationale Schaakfederatie (FIDE)](https://www.fide.com), met een initiële investering van 1,5 miljoen euro om leraren op te leiden en handboeken te produceren.
+### Armenië: een schoolvak sinds 2011
 
-Het Armeense programma onderscheidt zich door zijn systematisering: officieel handboek in het Armeens, lerarenopleiding (meer dan 1.300 leraren opgeleid bij de lancering), jaarlijkse nationale evaluatie. De motivatie is meervoudig: erfenis van [Tigran Petrosjan](https://nl.wikipedia.org/wiki/Tigran_Petrosjan), wereldkampioen 1963-1969, nationale trots, en de overtuiging dat schaken strategisch denken ontwikkelen dat in alle domeinen nuttig is.
+De [Armeense schaakbond](https://chessfed.am/en/static-page/detail/2) vermeldt dat het spel in 2011 een verplicht vak werd in leerjaar 2 tot en met 4 van de openbare scholen. Het gaat dus niet om alle jaren van de basisschool, en op zichzelf bewijst het geen winst in wiskunde.
 
-De langetermijnresultaten zijn nog gedeeltelijk gedocumenteerd (het programma bestaat minder dan 15 jaar), maar de eerste evaluaties tonen een verbetering van de wiskundeprestaties en een vermindering van schoolverzuim in de schaakklassen.
+Deze invoering laat zien dat een land schaakonderwijs op grote schaal kan organiseren. Wil je weten wat het effect op ander leren is, dan heb je evaluaties nodig die het schaakonderwijs kunnen scheiden van de andere kenmerken van het schoolsysteem. Een politieke beslissing vervangt die vergelijking niet.
 
-### Venezuela: de vergeten pionier
+### Frankrijk: het programma Class'Échecs
 
-Lang vóór Armenië lanceerde **Venezuela** in 1988 het grootste nationale schoolschaakprogramma uit de geschiedenis. Onder impuls van minister [Luis Alberto Machado](https://en.wikipedia.org/wiki/Luis_Alberto_Machado) en zijn project "Ontwikkeling van de intelligentie" werden meer dan 100.000 kinderen in twee jaar tijd opgeleid in schaken.
+[Éduscol presenteert Class'Échecs](https://eduscol.education.gouv.fr/6618/introduction-du-jeu-d-echecs-l-ecole-et-programme-class-echecs) als een programma van de Franse schaakbond om het leren van het spel op de basisschool te bevorderen, met vrijwillige leerkrachten, lesmateriaal en mogelijke banden met clubs.
 
-De bijbehorende studie, uitgevoerd door [Stuart Margulies](https://www.researchgate.net/publication/232449019) (1992, *Chess in Education Research Summary*), toonde significante verbeteringen in lezen bij de leerlingen van het programma. Hoewel bekritiseerd om zijn methodologische beperkingen (geen strikte controlegroep), blijft deze studie een historische referentie.
+De officiële presentatie beschrijft pedagogische doelen. Lees ze als doelen van het programma, en maak van de formulering geen experimenteel bewijs van betere cijfers, een beter geheugen of meer zelfvertrouwen bij elke leerling.
 
-### De Verenigde Staten en de beweging "Chess in Schools"
+### New York: toegang via scholen en verenigingen
 
-New York, Los Angeles, Chicago: veel grote Amerikaanse steden hebben buitenschoolse schaakprogramma's in hun openbare scholen, vaak gefinancierd door particuliere stichtingen of betrokken grootmeesters. De [Chess in the Schools Foundation](https://chessintheschools.org) van New York volgt meer dan 30.000 leerlingen per jaar.
+De vereniging [Chess in the Schools](https://chessintheschools.org/) biedt in New York schoolactiviteiten, opleiding en toernooien aan. Dit voorbeeld laat een andere manier zien om leerlingen met het spel in contact te brengen, los van een verplicht nationaal vak. Getuigenissen en deelnemerscijfers van een organisatie zeggen iets over haar activiteit; ze volstaan niet om een oorzakelijk effect op schoolsucces te meten.
 
-[Patrick Wolff](https://en.wikipedia.org/wiki/Patrick_Wolff) (dubbel kampioen van de Verenigde Staten) en andere topspelers waren pioniers in de belangenbehartiging voor schoolprogramma's, met het argument dat de ontwikkelde vaardigheden (analyse, geduld, omgaan met nederlaag) een educatieve waarde hebben die ver voorbij het schaakbord reikt.
+### Engeland: een programma dat in een groot onderzoek is getest
 
-### Europa: tussen experiment en institutionalisering
+Het programma van de vereniging Chess in Schools and Communities is geëvalueerd met financiering van de Education Endowment Foundation (EEF). Het is hier juist interessant omdat een onderwijsvoorstel naast gemeten schoolresultaten wordt gelegd, in plaats van alleen te kijken of de deelnemers het leuk vonden.
 
-Rusland, Georgië en Duitsland hebben schaakprogramma's geïntegreerd in bepaalde instellingen. In Frankrijk beheert de [Fédération Française des Échecs](https://www.echecs.asso.fr) een programma "Échecs et Mathématiques" in samenwerking met het ministerie van Onderwijs, aanwezig in verschillende regio's maar niet verplicht.
+![Programma's in verschillende contexten: een verplicht vak in Armenië in leerjaar 2 tot en met 4, Class'Échecs in Frankrijk en een door de EEF geëvalueerd programma in Engeland.](/images/nl/echecs-ecole-01-programmes-mondiaux.svg)
 
-![Cartografie van de grote schoolschaakprogramma's wereldwijd: verplicht in Armenië, pionier Venezuela, Verenigde Staten en Europa met gedeeltelijke initiatieven.](/images/echecs-ecole-01-programmes-mondiaux.svg)
+## Wetenschappelijke resultaten om samen te lezen
 
-## De meta-analyse Sala & Gobet: de wetenschappelijke referentie
+### Sala en Gobet, 2016: een bescheiden totaaleffect met voorbehoud
 
-[Giovanni Sala](https://www.livjm.ac.uk/research/faculty-of-science/psychology/giovanni-sala/) en Fernand Gobet produceerden de meest rigoureuze wetenschappelijke synthese over de effecten van schaken op school. Hun twee meta-analyses zijn onmisbaar.
+De meta-analyse brengt 24 onderzoeken en 40 effectgroottes samen. Het gevonden totaaleffect is **g = 0,338**, met een betrouwbaarheidsinterval van 95 % van **0,242 tot 0,435**. Voor wiskunde is de schatting **g = 0,382**. Het zijn gestandaardiseerde verschillen tussen groepen, geen percentage waarmee cijfers stijgen en geen aantal IQ-punten.
 
-### Meta-analyse 2016 (Educational Research Review)
+De belangrijkste beperking is dat actieve controlegroepen vrijwel ontbreken: leerlingen die met vergelijkbare duur en aandacht iets anders doen. Zonder hen kun je schaken moeilijk scheiden van de nieuwigheid, het enthousiasme van de begeleider of de verwachtingen. De auteurs besluiten niet dat overdracht is vastgesteld en vragen om steviger onderzoeksopzetten.
 
-Deze meta-analyse analyseert **24 studies** over schoolschaakprogramma's in verschillende landen. Belangrijkste resultaten:
+### Het EEF-onderzoek: een jaar later geen schoolwinst gevonden
 
-- **Globaal effect op cognitie**: *d* = 0,54 (gemiddeld-sterk effect), maar aanzienlijke heterogeniteit tussen studies
-- **Wiskunde**: *d* = 0,38 (gemiddeld effect)
-- **Lezen**: *d* = 0,28 (zwak tot gemiddeld effect)
-- **Metacognitie**: *d* = 0,49 (gemiddeld effect)
+De Engelse evaluatie gaat over **100 scholen en 4.009 leerlingen**. Het programma omvatte **30 uur schaakles**. De resultaten op de nationale Key Stage 2-toetsen, gemeten een jaar na afloop, laten geen positief effect zien op wiskunde, lezen of natuurwetenschappen. Ook voor leerlingen die recht hebben op gratis schoolmaaltijden is het resultaat niet positief.
 
-De conclusie van Sala & Gobet (2016) is bemoedigend: "schaakinstructie lijkt de cognitieve en schoolse vaardigheden bij kinderen te verbeteren". Maar ze voegen een kritische nuance toe: **de methodologische kwaliteit van de studies is over het algemeen zwak**, met weinig studies met willekeurige toewijzing en strikt vergelijkbare controlegroepen.
+Dat is een belangrijk resultaat, maar geen bewijs dat geen enkel programma ooit een effect kan hebben. Het betreft dit programma, deze leerlingen en deze meettermijn. Dat leerkrachten of leerlingen de sessies waardeerden, doet het ontbreken van gevonden schoolwinst niet teniet.
 
-![Effectgroottes van de meta-analyse Sala en Gobet 2016: globale cognitie, metacognitie, wiskunde en lezen, met een waarschuwing over de meta-analyse van 2017.](/images/echecs-ecole-02-sala-gobet-effets.svg)
+### Sala en Gobet, 2017: vergelijken met een andere activiteit
 
-### Meta-analyse 2017 (Current Directions in Psychological Science)
+Twee experimenten in *Learning & Behavior* vergelijken schaken met actieve controles, eerst dammen en daarna go, en met passieve controles. Ze vinden geen statistisch significant verschil in wiskundig probleemoplossen of metacognitie. Het overzichtsartikel uit 2017 in *Current Directions in Psychological Science* wijst ook op de zwakke argumenten voor verre transfer.
 
-Deze tweede meta-analyse, met strengere inclusiecriteria, komt tot genuanceerdere conclusies. Door alleen studies met **actieve controlegroepen** te behouden (een ander spel of een verrijkende activiteit, niet simpelweg geen activiteit), worden de effecten significant kleiner.
+Deze publicaties zijn niet allemaal onafhankelijk: het overzicht neemt onder meer de eerdere literatuur op. Je mag ze dus niet optellen alsof het evenveel zelfstandige herhalingen zijn. Samen nodigen ze uit om geen algemene verbetering van intelligentie of schoolresultaten te beloven.
 
-De belangrijkste conclusie: de effecten van schaken op cognitie zijn **reëel maar bescheiden**, en zouden gedeeltelijk verklaard kunnen worden door niet-specifieke effecten (tijd van gestructureerde activiteit, aandacht van toegewijde volwassenen, gevoel van competentie).
+![Resultaten en beperkingen: een beschrijvend totaaleffect van g = 0,338 in de meta-analyse van 2016, met zeldzame actieve controles; geen schoolwinst gevonden in het EEF-onderzoek na een jaar.](/images/nl/echecs-ecole-02-sala-gobet-effets.svg)
 
-Met andere woorden: schaken verbeteren de cognitie van kinderen. Maar misschien niet *omdat het specifiek schaken zijn*: misschien omdat de kinderen profiteren van een gestructureerde en boeiende activiteit met een oplettende volwassene.
+## Waarom overdracht een open vraag blijft
 
-## Waarom cognitieve transfer moeilijk is
+Leren een vork te herkennen kan helpen om een andere vork te herkennen: de situaties liggen dicht bij elkaar. Beweren dat je daardoor een tekst beter begrijpt of een vergelijking beter oplost, vraagt om extra bewijs. Dat beide met "logica", "aandacht" of "redeneren" te maken hebben, volstaat niet om dat verband vast te stellen.
 
-Het concept van **cognitieve transfer**: het idee dat vaardigheden ontwikkeld in het ene domein overdraagbaar zijn naar een ander: staat centraal in de pro-schaakargumentatie op school.
+Een leerkracht kan een wiskundeactiviteit op het bord baseren: coördinaten zoeken, velden tellen, een symmetrie verkennen. Dan onderwijs je ook rechtstreeks wiskunde. Vooruitgang in die oefening zou niet vanzelf aantonen dat vrij schaken wiskunde in het algemeen verbetert.
 
-Onderzoek naar transfer (sinds Thorndike, 1901) is systematisch pessimistischer dan de populaire intuïtie. Transfer is maximaal wanneer beide domeinen expliciete gemeenschappelijke elementen delen. Schaken deelt met wiskunde formele logica en probleemoplossing in meerdere stappen. Met lezen delen ze aanhoudende concentratie en deductie.
+Een verband tussen vakken benoemen kan een interessante pedagogische aanpak zijn, maar garandeert geen overdracht. Je moet nog nagaan of de leerling het begrip zonder schaakbord kan gebruiken, bij een andere taak en na enige tijd. Ons artikel over [schaken en wiskunde](/nl/blog/schaken-en-wiskunde/) gaat verder in op de band tussen beide.
 
-Maar transfer is moeilijker dan gedacht omdat het brein zeer efficiënt is in het **contextualiseren** van vaardigheden: je wordt beter in het berekenen van schaakvarianten, niet in het berekenen van vergelijkingen. Alleen als de principes op een **expliciete en overdraagbare** manier worden onderwezen, vindt transfer plaats.
+![De voorgestelde verbanden tussen schaken en andere vakken zijn pedagogische hypothesen die je moet toetsen; een uitdrukkelijke uitleg garandeert geen overdracht.](/images/nl/echecs-ecole-03-transfert-cognitif.svg)
 
-Daar maakt de pedagogische kwaliteit het hele verschil. Een schaakprogramma dat zich beperkt tot het aanleren van de regels en de kinderen laat spelen, zal weinig transfer opleveren. Een programma dat uitlegt hoe het analyseren van een stelling (dreigingen identificeren, sterktes en zwaktes beoordelen, plannen) lijkt op het oplossen van een wiskundeprobleem of het begrijpen van een tekst, kan echte transfer opleveren.
+## Executieve functies: gebruiken is niet blijvend verbeteren
 
-![Schema dat twee situaties vergelijkt: zonder expliciete instructie is de cognitieve transfer zwak, met expliciete instructie die de verbanden met wiskunde en lezen benoemt, wordt de transfer echt.](/images/echecs-ecole-03-transfert-cognitif.svg)
+Tijdens een partij kan een leerling een variant onthouden, een plan voorbereiden, een idee herzien en aarzelen voor een slagzet. Die voorbeelden beschrijven wat de activiteit vraagt. Ze bewijzen geen algemene toename van werkgeheugen, inhibitie of flexibiliteit.
 
-## De executieve functies: het meest solide voordeel
+Om een verbetering van die functies aan te tonen heb je passende metingen vooraf en achteraf nodig, een zinvolle vergelijking en een vervolgmeting. Een goede partij of een hogere rating vervangt die metingen niet. Het hier besproken onderzoek rechtvaardigt niet dat je de algemene ontwikkeling van executieve functies het "meest solide" of een gegarandeerd schoolvoordeel van schaken noemt.
 
-Als directe transfer naar schoolcijfers ter discussie staat, tekent zich een steviger consensus af rond de **executieve functies** (EF).
+![Voorbeelden van functies die het spel aanspreekt: plannen, inhibitie en flexibiliteit; dat je ze gebruikt, toont geen blijvende algemene verbetering aan.](/images/nl/echecs-ecole-04-fonctions-executives.svg)
 
-EF zijn een geheel van hogere-orde cognitieve vaardigheden die voornamelijk worden beheerd door de prefrontale cortex: **planning** (gevolgen anticiperen), **inhibitie** (weerstand bieden aan een impulsieve reactie), **cognitieve flexibiliteit** (van plan veranderen wanneer de situatie verandert), en **werkgeheugen** (informatie actief houden tijdens een redenering).
+## Een programma ontwerpen met eerlijke doelen
 
-Deze vier vaardigheden worden direct aangesproken door schaken. En hun ontwikkeling heeft een bewezen effect op schoolsucces, onafhankelijk van IQ (Diamond, 2013, *Annual Review of Psychology*).
+**Bepaal wat je onderwijst.** De regels leren, een eenvoudig mat herkennen, een zet uitleggen of aan een wedstrijd deelnemen zijn doelen die je in de activiteit kunt waarnemen. "Leerlingen intelligenter maken" is een veel bredere belofte, die je met deze gegevens niet kunt waarmaken.
 
-De studie van [Dania et al. (2021)](https://www.mdpi.com/2076-3425/11/10/1330), uitgevoerd bij 26 schoolgaande atleten gedurende 10 weken, toonde significante verbeteringen in werkgeheugen en selectieve aandacht in de schaakgroep ten opzichte van de controlegroep. Dit is een bescheiden steekproefomvang, maar het ontwerp (RCT) is solide.
+**Bereid de volwassenen voor.** Kunnen schaken volstaat niet om een groep beginners te begeleiden. De EEF-evaluatie wijst op het belang van pedagogische vaardigheden en van samenwerking tussen begeleider en leerkracht. Dat toont niet aan dat een externe trainer altijd beter is dan de eigen leerkracht.
 
-![De vier executieve functies aangesproken door schaken: planning, inhibitie, cognitieve flexibiliteit en werkgeheugen, met hun concrete schaakequivalent.](/images/echecs-ecole-04-fonctions-executives.svg)
+**Zorg voor een toegankelijke opbouw.** Je kunt met enkele stukken beginnen, nagaan of de zetten begrepen zijn en dan dreigingen en kleine stellingen invoeren. Het zijn onderwijskeuzes om bij te stellen, geen universeel model dat bewezen beter is.
 
-## Wat een goed schoolprogramma moet bevatten
+**Kies een realistisch aantal uren.** De onderzoeken bepalen geen magische dosis van 25 of 30 uur die noodzakelijk overdracht oplevert. Het grote EEF-onderzoek bood juist 30 uur, zonder dat er later schoolwinst werd gevonden. Bespreek de beschikbare tijd samen met de andere dingen die je ermee zou kunnen doen.
 
-Op basis van de beschikbare literatuur, hier is wat het onderzoek suggereert voor een effectief schoolschaakprogramma:
+**Evalueer zonder leerlingen tot een ranglijst te herleiden.** Een kind kan een opdracht begrijpen, een fout uitleggen of respectvol spelen en toch verliezen. Voor schoolsucces heb je aparte schoolse maatstaven nodig; overwinningen in het klassentoernooi vervangen die niet.
 
-**Minimaal volume.** De studies tonen effecten vanaf **25 tot 30 uur per jaar** instructie. Daaronder zijn de resultaten te verdund om meetbaar te zijn. Dat komt overeen met 1 uur per week gedurende het schooljaar.
+## Drie activiteiten om in de klas te proberen
 
-**Expliciete instructie.** Niet volstaan met de kinderen te laten spelen. Expliciet de principes van planning en analyse onderwijzen, en verbale verbanden leggen met andere vakken: "Als je een stelling analyseert, doe je precies hetzelfde als bij lezen: je zoekt de belangrijke aanwijzingen voordat je een conclusie trekt."
+**Kijk voordat je kiest.** Laat een kleine stelling zien en vraag: "Welke stukken worden aangevallen?" Verzamel meerdere waarnemingen voordat je een zet zoekt. Het directe doel is de stelling beschrijven, zonder een automatische overdracht naar natuurwetenschappen of lezen aan te nemen.
 
-**Specifiek opgeleide leraren.** De studies tonen consequent betere resultaten wanneer de lessen worden gegeven door schaaktrainers opgeleid in pedagogiek, in plaats van door leerkrachten die haastig de regels hebben geleerd. Dit vraagt een investering in opleiding.
+**Vergelijk twee voorstellen.** In groepjes kiezen leerlingen tussen twee zetten en leggen ze hun voorkeur uit. De volwassene kan om een voorbeeld vragen dat een idee tegenspreekt. Je kunt beoordelen hoe helder de uitleg in deze taak is, zonder aan te kondigen dat het debat het kritisch denken in het algemeen vergroot.
 
-**Gestructureerde opbouw.** Effectieve programma's volgen een duidelijke pedagogische opbouw: regels → eenvoudige tactiek → strategie → partij-analyse. Een klassieker van de introductie zoals [*Bobby Fischer Teaches Chess*](https://amzn.to/4pqR0UO) volgt precies deze logica. Programma's die te vroeg naar strategie springen of te lang bij de regels blijven hangen, verliezen de kinderen.
+**Kom op een fout terug zonder te vernederen.** Laat een zet zien die een stuk ongedekt achterlaat en zoek samen een alternatief. Schrijf die aanpak niet zonder precieze bron toe aan één vaste "Russische methode". Praktisch gaat het erom een gesprek te organiseren waarin de leerling veilig op een keuze kan terugkomen.
 
-**Continue evaluatie.** De beste programma's integreren kleine klastoernooien, collectieve analyses en leerjournaals. Deze praktijken versterken metacognitie: het vermogen om na te denken over je eigen denken.
+## Gelijke kansen bereid je concreet voor
 
-## Een concreet voorbeeld: de Russische methode in de klas
+Een activiteit onder schooltijd kan het spel openstellen voor leerlingen die geen club bezoeken. Maar iedereen hetzelfde bord geven volstaat niet: sommigen kennen het spel al, anderen ontdekken de regels, en de behoeften bij lezen, hanteren van stukken of aandacht verschillen.
 
-De Russische schaakpedagogiek, verfijnd over decennia in provinciale scholen zoals in de Sovjet-jeugdpaleizen, integreert systematisch oefeningen die andere programma's vergeten:
+Zorg voor visuele uitleg, passende duo's, toegankelijk materiaal en manieren om mee te doen die niet altijd via een toernooi lopen. Kijk wie praat, wie wacht en wie zich terugtrekt. Je kunt toegang tot cultuur als doel op zich kiezen, zonder er een onbewezen vermindering van ongelijke schoolresultaten aan toe te voegen.
 
-**De probleemstelling.** Een stelling aan de kinderen presenteren zonder te vragen "wat is de beste zet", maar "wat zie je?", "welke stukken zijn actief?", "wie heeft het voordeel en waarom?". Deze aanpak traint rigoureuze observatie vóór de conclusie: een vaardigheid die rechtstreeks overdraagbaar is naar lezen en wetenschappen.
+## Een plaats in het lesrooster bepalen
 
-**De stemming.** De hele klas laten stemmen over de volgende zet, en dan discussiëren. Deze techniek ontwikkelt kritisch denken en argumentatie: directe schoolse vaardigheden.
+Omschrijf voordat je een lessenreeks begint het doel, de kosten, de begeleiding, wat ze vervangt en wat je gaat evalueren. Is een moeilijkheid bij wiskunde of lezen de prioriteit, dan is schaken geen gevalideerde vervanging van onderwijs of gerichte hulp in dat vak.
 
-**De gewaardeerde fout.** De beste Russische pedagogen vertrekken systematisch vanuit een foute zet om uit te leggen waarom hij niet werkt. Deze benadering via de fout vermindert de angst om zich te vergissen en verbetert metacognitie.
-
-## De vraag van gelijke kansen
-
-Een kwestie die zelden wordt besproken in de debatten over schaken op school: **toegankelijkheidsgelijkheid**.
-
-In landen zonder nationaal programma trekken buitenschoolse schaakclubs vaker kinderen uit welgestelde gezinnen aan: degenen die gestructureerde vrije tijd hebben, betrokken ouders, en toegang tot materiaal. Institutionalisering van schaken op school (zoals in Armenië) is een van de weinige manieren om ervoor te zorgen dat alle kinderen, ongeacht hun afkomst, van deze blootstelling profiteren.
-
-Dat is misschien het sterkste argument voor verplichte schoolprogramma's: niet zozeer dat schaken magisch zijn, maar dat ze *voor iedereen toegankelijk* zijn wanneer de school ze integreert, en dat hun voordelen (hoe bescheiden ook) het verdienen om gedemocratiseerd te worden.
+Een team kan het spel toch kiezen om zijn culturele waarde, omdat het leuk is of als ontmoetingsproject. Kijk dan of die doelen worden bereikt, luister naar de leerlingen die het minder leuk vinden en stuur bij. Het spel heeft geen belofte van een hoger IQ nodig om een doordachte plaats op school te krijgen.
 
 ## Bronnen
 
-- Sala, G., & Gobet, F. (2016). Do the benefits of chess instruction transfer to academic and cognitive skills? A meta-analysis. *Educational Research Review*, 18, 46–57.
-- Sala, G., & Gobet, F. (2017). Does far transfer exist? Negative evidence from chess, music, and working memory training. *Current Directions in Psychological Science*, 26(6), 515–520.
-- Dania, A., Kossyva, I., Psychountaki, M., & Donti, O. (2021). Effects of a chess training program on athletes' executive functions and sport performance. *Brain Sciences*, 11(10), 1330.
-- Diamond, A. (2013). Executive functions. *Annual Review of Psychology*, 64, 135–168.
-- Margulies, S. (1992). The effect of chess on reading scores : District nine chess program. *Chess in Education Research Summary*.
-- Ferreira, D., & Palhares, P. (2008). Chess and problem-solving involving patterns. *The Montana Mathematics Enthusiast*, 5(2–3), 249–256.
-- Trinchero, R. (2013). Can chess training improve Pisa scores in mathematics? *Kasparov Chess Foundation Europe*.
+- **Sala, G. en Gobet, F. (2016)**, [Do the benefits of chess instruction transfer to academic and cognitive skills? A meta-analysis](https://doi.org/10.1016/j.edurev.2016.02.002), *Educational Research Review*, 18, 46-57; [volledige tekst](https://eprints.lse.ac.uk/102237/1/main.pdf).
+- **Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M. en Wiggins, M. (2016)**, [Chess in Schools: Evaluation Report](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/EEF_Project_Report_Chess_in_Schools.pdf), Education Endowment Foundation; [presentatie van het onderzoek](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/chess-in-primary-schools).
+- **Sala, G. en Gobet, F. (2017)**, [Does chess instruction improve mathematical problem-solving ability? Two experimental studies with an active control group](https://eprints.lse.ac.uk/102187/1/Sala_Gobet2017_Article_DoesChessInstructionImproveMat.pdf), *Learning & Behavior*, 45, 414-421, doi:10.3758/s13420-017-0280-3.
+- **Sala, G. en Gobet, F. (2017)**, [Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training](https://doi.org/10.1177/0963721417712760), *Current Directions in Psychological Science*, 26(6), 515-520.
+- De pagina's van de Armeense schaakbond, Éduscol en Chess in the Schools, hierboven gelinkt, documenteren de programma's. Ze dienen hier niet als bewijs van een oorzakelijk effect op cijfers.
 
 ## Om verder te gaan
 
-- [Worden schakers beter in wiskunde? De wetenschappelijke waarheid](/nl/blog/schaken-en-wiskunde/)
-- [Schaken en Alzheimer: hoe je je brein kunt stimuleren om cognitieve achteruitgang te voorkomen](/nl/blog/schaken-alzheimer-preventie-cognitieve-achteruitgang/)
+- [Kinderen leren schaken: ontdekken in hun eigen tempo](/nl/blog/schaken-en-kinderen/)
