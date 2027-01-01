@@ -1,150 +1,177 @@
 ---
-title: "Schaken in de gevangenis: wanneer het bord een middel tot re-integratie wordt"
+title: "Schaken in de gevangenis: educatieve workshops, effecten die nog geëvalueerd moeten worden"
 excerpt: >-
-  Gedetineerden die leren de gevolgen drie zetten vooruit te voorzien, de frustratie van een verloren
-  stuk te beheersen, een tegenstander te respecteren. Wat chess therapy-programma's in de gevangenis
-  werkelijk onthullen.
-seoTitle: "Schaken in de gevangenis: re-integratie, executieve functies en recidive"
+  Er bestaan workshops en toernooien in detentie. Wat je ermee kunt organiseren, wat de bronnen documenteren en waarom
+  hun bestaan geen daling van recidive aantoont.
+seoTitle: "Schaken in de gevangenis: programma's en grenzen van bewijs"
 seoDescription: >-
-  Schaken in de gevangenis: Change Through Chess, San Quentin, Rikers Island. Meetbare effecten op
-  impulsiviteit en recidive. Chess therapy als middel tot re-integratie.
+  Chess for Freedom, Franse initiatieven en onderwijs in detentie: onderscheid gedocumenteerde activiteiten, pedagogische
+  doelen en niet-vastgestelde effecten.
 frSlug: echecs-en-prison
 draft: false
+heroImageAlt: >-
+  Pixelart: een cel met donkere stenen muren, licht door tralies dat een dambordpatroon op de vloer tekent, een zwarte
+  koning in het midden en een open deur naar een verlichte gang, met de Franse titel van het artikel in beeld.
 faq:
-  - question: "Bestaan er schaakprogramma's in gevangenissen in Nederland?"
+  - question: "Bestaan er Franse initiatieven?"
     answer: >-
-      Er bestaan losse initiatieven, gedragen door lokale clubs en vrijwilligers, soms met steun van
-      de nationale schaakbond. Een landelijk gestructureerd programma bestaat vandaag niet. Als je
-      penitentiair opvoeder of vrijwilliger bent en iets wilt opzetten, kan de schaakbond een nuttig
-      contactpunt zijn.
+      De Franse schaakbond documenteert contacten met het gevangeniswezen in 2018 en noemt Chess for Freedom in 2023. Deze
+      bronnen geven geen overzicht van alle huidige workshops; je kunt er ook niet uit afleiden dat er geen enkel nationaal
+      initiatief bestaat.
   - question: "Kunnen gedetineerden aan toernooien deelnemen?"
     answer: >-
-      Sommige instellingen organiseren interne toernooien. In enkele gedocumenteerde gevallen in het
-      Verenigd Koninkrijk en de Verenigde Staten hebben gedetineerden deelgenomen aan wedstrijden
-      tegen spelers van buiten, soms op afstand via beveiligde systemen. Change Through Chess heeft
-      meerdere van deze ontmoetingen georganiseerd, en deelnemers beschrijven ze vaak als een
-      betekenisvolle ervaring: behandeld worden als speler, niet als nummer.
-  - question: "Werkt het ook bij jongeren in moeilijkheden buiten de gevangenis?"
+      Ja, binnen opzetten die de inrichtingen toestaan. De wedstrijden van Chess for Freedom zijn gedocumenteerde
+      voorbeelden. Voor toegang tot een platform en voor deelname blijven voorwaarden gelden.
+  - question: "Vermindert schaken recidive?"
     answer: >-
-      Ja. Vergelijkbare programma's bestaan in achterstandswijken, scholen in prioritaire
-      onderwijszones en jeugdinrichtingen. De aangesproken cognitieve mechanismen zijn identiek. De
-      waargenomen resultaten zijn vergelijkbaar, vaak met een makkelijkere ontvangst, aangezien de
-      gevangenisomgeving een extra laag wantrouwen toevoegt tegenover elk educatief initiatief.
-  - question: "Kun je schaken gebruiken om aan empathie te werken?"
+      Met de hier onderzochte documenten kun je zo'n effect van het spel zelf niet vaststellen. Resultaten van onderzoek
+      naar onderwijs in detentie in brede zin meten niet hoe doeltreffend een schaakworkshop is.
+  - question: "Ontwikkel je empathie door op een tegenstander te anticiperen?"
     answer: >-
-      Dat is een van de interessantste dimensies. De zet van je tegenstander anticiperen impliceert
-      dat je je in zijn plaats stelt, zijn kijk op het bord modelleert, zijn angsten, zijn intenties.
-      Dat is een concrete, meetbare en herhaalde vorm van oefening in theory of mind, die de
-      gedragswetenschappen beschouwen als een van de fundamenten van empathie.
+      Een antwoord van de tegenstander berekenen is een speltaak. Het toont geen algemene verbetering aan van empathie, van
+      theory of mind of van relaties buiten de workshop.
 ---
 
-Het is 14 uur in een penitentiaire inrichting aan de rand van Londen. De zaal is klein, het meubilair gehavend. Twee gedetineerden zitten tegenover een schaakbord op een tafel van formica. Er is geen nabij toezicht: de bewaker staat op de gang.
+Een tafel, een schaakbord, een partij die tot het einde wordt gespeeld: een workshop in detentie kan tijd bieden om te spelen en te leren. Om dat waardevol te vinden hoef je geen gevangenisscène te verzinnen en niet te beloven dat een combinatie een levensloop verandert.
 
-Geen telefoon. Geen televisie. De stilte is vanzelf ingetreden, wat in deze instelling zeldzaam genoeg is dat andere gedetineerden die langs de deur lopen even blijven staan, geïntrigeerd.
+De programma's bestaan. Wil je erover praten, houd dan drie vragen uit elkaar: is er een activiteit georganiseerd? Wat vertellen de deelnemers en begeleiders? Kun je op grond van een evaluatie een blijvende verandering aan het spel toeschrijven? Een aankondiging van een toernooi beantwoordt de eerste vraag, niet vanzelf de andere twee.
 
-De een zet een paard vooruit. De ander denkt twee minuten na voor hij antwoordt.
+## Pedagogische doelen, geen profiel van gedetineerden
 
-Wat er in deze ruimte gebeurt, is niet symbolisch. Het is geen recreatie. Het is berekend. Sinds 2014 werkt de Britse organisatie [Change Through Chess](https://www.changethroughchess.com/) in penitentiaire inrichtingen in het Verenigd Koninkrijk met een precies doel: schaken gebruiken niet als tijdverdrijf, maar als middel om cognitieve functies te ontwikkelen die rechtstreeks verband houden met recidive.
+Je kunt een speler vragen een keuze uit te leggen, een dreiging te controleren en na een fout een stelling opnieuw te bekijken. Dat zijn concrete taken die je in de workshop kunt waarnemen. Je kunt er geen impulsiviteit, gebrek aan empathie of hersentekort mee vaststellen.
 
-Een gedetineerde die leert drie zetten vooruit te kijken op een schaakbord, leert misschien ook iets over de gevolgen van zijn beslissingen buiten de gevangenis. Deze hypothese is niet langer alleen intuïtief. Ze heeft een basis in de moderne criminologie.
+Dat iemand vastzit, volstaat niet om een manier van denken te beschrijven. Recidive is niet te herleiden tot een slecht berekende beslissing: een partij vertelt je op zichzelf niets over huisvesting, kansen op werk, sociale banden of behoefte aan begeleiding na de vrijlating.
 
-## Waarom recidive in het hoofd begint
+Een schaakbeslissing vergelijken met een alledaagse beslissing kan een gesprek openen. De stap van de ene naar de andere blijft een hypothese over transfer. Ze is niet gemeten, alleen omdat een speler een vork heeft leren zien.
 
-De hedendaagse criminologie heeft haar blik geleidelijk verlegd. Achter de goed gedocumenteerde sociale factoren, armoede, uitsluiting, gebroken gezinstrajecten, verschijnt een specifiek cognitief profiel in studies over recidive.
+![Onderscheid een taak die je in de workshop waarneemt, een pedagogisch doel en een algemeen effect dat om een evaluatie vraagt.](/images/nl/echecs-prison-01-deficits-cognitifs.svg)
 
-[Ross en Fabiano](https://www.researchgate.net/publication/284684876_Time_to_Think_A_Cognitive_Model_of_Delinquency_Prevention_and_Offender_Rehabilitation) hebben dit verband al in de jaren 1980 geformaliseerd met hun programma *Reasoning and Rehabilitation*: een groot deel van het terugkerende delinquente gedrag wordt geassocieerd met tekorten in drie precieze cognitieve domeinen.
+## Programma's en wedstrijden die je kunt nagaan
 
-**Kortetermijndenken.** Moeite om de verre gevolgen van een handeling te voorzien. De onmiddellijke daad telt. Wat er over drie weken of drie jaar gebeurt, is moeilijk te integreren als reële variabele in de beslissing. Dat is geen moreel onbewustzijn: het is een cognitieve grens in tijdsprojectie.
+### Chess for Freedom: een herkenbaar initiatief
 
-**Impulsiviteit.** Snelle reactie op prikkels zonder voldoende remmingsperiode. De ruimte tussen emotie en handeling is te kort of afwezig. Woede wordt in enkele seconden een beslissing, voordat de prefrontale cortex de tijd heeft gehad om de gevolgen te berekenen.
+De FIDE en het Cook County Sheriff's Office kondigden **in april 2021 de start van Chess for Freedom** aan. Het is een herkenbaar referentiepunt voor schaken in detentie. De doelen rond re-integratie die de organisatoren noemen, moet je onderscheiden van een onafhankelijke evaluatie. [Aankondiging van de start](https://chessforfreedom.fide.com/2021/04/13/chess-for-freedom-program-launched/)
 
-**Moeite om het standpunt van anderen in te nemen.** Zwakke [theory of mind](https://nl.wikipedia.org/wiki/Theory_of_mind): moeite om te modelleren wat de ander denkt, voelt, anticipeert. Daden die anderen schaden, worden vaak vergemakkelijkt door het onvermogen om die "ander" echt voor te stellen als een subject met een innerlijk leven.
+Een bond kan documenteren wat hij organiseert. De presentatie van een project vervangt geen protocol dat beschrijft wie is geëvalueerd, op welk moment en in vergelijking met welke groep. Een getuigenis kan waardevol zijn zonder een maat voor minder recidive te worden.
 
-Deze drie tekorten zijn precies de drie assen waaraan een schaakpartij, zet na zet, tijdens elke sessie werkt. Wanneer opvoeders activiteiten zoeken om aan remming, planning en theory of mind te werken, komen ze uiteindelijk bij een schaakbord uit. De overeenkomst is te precies om te negeren.
+### Spelen tegen andere inrichtingen
 
-## De programma's die hun resultaten documenteren
+In mei 2026 doet de FIDE verslag van continentale kampioenschappen die werkelijk door teams van gedetineerden zijn gespeeld. Dat documenteert een georganiseerde wedstrijd, zonder een effect na de vrijlating te meten. [Verslag van de organisatoren](https://www.fide.com/2nd-continental-championships-for-prisoners-conclude-with-a-record-number-of-countries-teams-participating/)
 
-### Change Through Chess (Verenigd Koninkrijk, sinds 2014)
+De aankondiging van de wedstrijden van 2025 noemde teams van vier spelers, het platform Chess.com en een tempo van tien minuten plus vijf seconden per zet. Dat zijn de voorwaarden van die editie, geen algemene toestemming voor internet in de gevangenis. [Beschrijving van de opzet](https://www.fide.com/first-continental-online-chess-championships-for-prisoners-announced/)
 
-Opgericht door opvoeders en een voormalige toernooispeler, werkt Change Through Chess in gevangenissen, jeugddetentiecentra en sociale re-integratiecentra in het Verenigd Koninkrijk.
+Bereid je een workshop voor, bekijk dan dus de omstandigheden van de inrichting: ruimte, materiaal, aanwezigheid van begeleiders, toegestane toegang en planning. Wedstrijdniveau is niet het enige mogelijke doel; je kunt ook voor een kennismaking kiezen omwille van de kennismaking zelf.
 
-Hun aanpak is expliciet cognitief, niet ontspannend. Ze structureert de sessies rond drie doelen die rechtstreeks verbonden zijn met de door Ross en Fabiano geïdentificeerde tekorten:
+![Een workshop steunt op uitdrukkelijke doelen, deelnamevoorwaarden en waarnemingen; er volgt niet vanzelf een effect daarbuiten uit.](/images/nl/echecs-prison-02-objectifs-ctc.svg)
 
-**Langetermijnplanning**: leren de positie drie of vier zetten vooruit te zien, niet alleen de volgende zet. Begrijpen dat elke actie een nieuwe realiteit creëert met haar eigen beperkingen.
+### In Frankrijk: ga initiatieven na in plaats van te zeggen dat ze er niet zijn
 
-**Frustratiebeheer**: een stuk verliezen, in een moeilijke positie terechtkomen, blijven zitten en nadenken in plaats van op te staan. Het bord dwingt je om tegenslag kalm te doorstaan en een uitweg te zoeken in plaats van te vluchten of uit te barsten.
+De Franse schaakbond (FFE) meldt een overleg met de directie van het gevangeniswezen in september 2018 over de doelstellingenovereenkomst voor 2019. De bond noemt Chess for Freedom ook in een bericht van zijn commissie voor gezondheid, sociale zaken en handicap in januari 2023. [Overleg met het gevangeniswezen](https://www.echecs.asso.fr/Actu.aspx?Ref=11278), [bericht van de commissie](https://www.echecs.asso.fr/Actu.aspx?Ref=14284)
 
-**Modelleren van de tegenstander**: anticiperen wat de ander gaat spelen, dat wil zeggen mentaal zijn perspectief innemen. *Wat ziet hij op het bord? Wat wil hij? Waar is hij bang voor?* Dat is precies de oefening in theory of mind die re-integratieprogramma's proberen te ontwikkelen.
+Deze sporen vormen geen actueel overzicht per inrichting en bewijzen niet dat alle inrichtingen hetzelfde programma hebben. Ze maken het wel onmogelijk om het ontbreken van een nationaal initiatief als vaststaand feit te presenteren.
 
-De rapporten gepubliceerd tussen 2017 en 2023 vermelden effecten waargenomen door penitentiaire opvoeders: minder disciplinaire incidenten in de weken na de sessies, verbeterd gedrag in de gevangenisklas, en in sommige gevallen minder sociale isolatie van deelnemers.
+Voor Nederland en België hebben we hier geen bronnen onderzocht. Lees dit artikel dus niet als een overzicht van wat daar wel of niet bestaat. Heb je een concreet project, vraag de situatie dan na bij de inrichting en bij de schaakbond.
 
-Deze gegevens zijn interne rapporten, geen gerandomiseerde studies met controlegroep. Daar moet rekening mee gehouden worden bij de interpretatie. Maar hun consistentie met de voorspellingen van cognitieve modellen van recidive is opvallend.
+## Het cijfer van RAND: van onderwijs naar schaken is een te grote sprong
 
-### Van Rikers Island tot San Quentin
+Davis en collega's (RAND, 2013, tabel 3.1) rapporteren voor onderzoeken van methodologische kwaliteit 4-5 een odds ratio voor recidive van **0,57**, met een betrouwbaarheidsinterval van 95 % van **0,47 tot 0,70**, in samenhang met onderwijs in detentie. Dit overzicht meet geen effect van schaken. [Volledig rapport](https://www.rand.org/content/dam/rand/pubs/research_reports/RR200/RR266/RAND_RR266.pdf)
 
-In de Verenigde Staten hebben schaakprogramma's in de gevangenis een oudere geschiedenis. De schaakclub van [San Quentin State Prison](https://nl.wikipedia.org/wiki/San_Quentin_State_Prison) in Californië is een van de best gedocumenteerde. Actief sinds meerdere decennia, heeft ze meerdere spelers van regionaal competitief niveau voortgebracht en is ze onderwerp geweest van reportages in Amerikaanse nationale media.
+Odds en kans zijn niet dezelfde grootheid: bij een kans p zijn de odds p/(1−p). Het vaak geciteerde cijfer van 43 % betekent dus geen daling met 43 procentpunten en geen garantie voor een persoon. Het aan een schaakclub toeschrijven zonder onderzoek dat daarover gaat, is nog minder gerechtvaardigd.
 
-Wat opmerkelijk is in de getuigenissen van deelnemers, is niet hun speelniveau. Het is de herhaling van bepaalde formuleringen: *"Ik heb geleerd na te denken voordat ik handel." "Ik heb begrepen dat een slechte beslissing gevolgen heeft die je niet kunt uitwissen." "Schaken heeft me geleerd me in de plaats van iemand anders te stellen."*
+**Een rekenvoorbeeld met verzonnen getallen.** Stel dat in een vergelijkingsgroep 50 van de 100 mensen recidiveren. De odds zijn dan 50/50, ofwel 1. Een odds ratio van 0,57 geeft odds van 0,57 in de andere groep, en dat is een kans van 0,57/1,57, ongeveer 36 %. Het verschil is in dit voorbeeld zo'n 14 procentpunten, geen 43. Begin je met een andere kans, dan krijg je een ander verschil. De getallen dienen alleen om de grootheid uit te leggen; het zijn geen uitkomsten uit het rapport.
 
-Deze formuleringen zijn geen anekdotes. Ze brengen precies de drie tekorten in kaart die Ross en Fabiano hebben geïdentificeerd.
+Onderzoek naar algemeen onderwijs of beroepsonderwijs stelt niet vast welk onderdeel in een ander programma het resultaat oplevert. Voor schaken heb je een eigen vraag, eigen metingen en een passende vergelijkingsgroep nodig.
 
-Op [Rikers Island](https://nl.wikipedia.org/wiki/Rikers_Island), de gevangenis van New York, maken vergelijkbare programma's deel uit van bredere educatieve initiatieven. Studies naar de algemene impact van onderwijs in de gevangenis, waarvan cognitieve programma's een onderdeel zijn, tonen regelmatig lagere recidivecijfers bij deelnemers. RAND Corporation publiceerde in 2013 een referentie-meta-analyse.
+![Verwar het resultaat van onderzoek naar onderwijs, een odds ratio en het eigen effect van een schaakworkshop niet met elkaar.](/images/nl/echecs-prison-03-rand-recidive.svg)
 
-> **Davis LM, et al.** (2013). *Evaluating the Effectiveness of Correctional Education.* RAND Corporation.
+## Wat je met een schaakbord kunt voorstellen
 
-Deze studie, over tientallen educatieve programma's in Amerikaanse gevangenissen, schatte dat gedetineerden die aan educatieve programma's hadden deelgenomen **43% minder kans hadden om opnieuw te worden opgesloten** binnen de drie jaar na hun vrijlating. Ze gaat over onderwijs in brede zin, niet specifiek over schaken. Maar ze plaatst cognitieve programma's in een kader waarin het effect van intellectuele stimulatie op recidive nu goed gedocumenteerd is.
+**Op een beslissing terugkomen.** Met een genoteerde stelling kun je een keuze en haar alternatieven naspelen. Je ziet de zetten, niet alles wat de speler dacht. Vragen wat hij of zij had overwogen is preciezer dan aannemen dat het bord "alles onthult".
 
-### Nederland en België: lokale initiatieven, geen nationaal programma
+**Een tegenstander ontmoeten binnen gedeelde regels.** Een workshop kan ruimte maken voor uitleg van de regels, manieren om hulp te vragen en een gesprek na de partij. Respect ontstaat niet vanzelf doordat er een schaakbord staat; de begeleiding telt mee in wat je aanbiedt.
 
-De vraag die vaak terugkeert: bestaan er vergelijkbare programma's dichtbij? Het antwoord is genuanceerd.
+**De moeilijkheid aanpassen.** De ene deelnemer oefent een elementair mat, een ander analyseert een partij. Deelnemers komen niet met dezelfde kennis, ervaring of beperkingen binnen. Een gedeelde regel betekent niet dat iedereen vooraf over dezelfde middelen beschikt.
 
-Er bestaan losse initiatieven, gedragen door lokale clubs, vrijwilligers en soms met steun van nationale schaakbonden. Partijen zijn georganiseerd in penitentiaire inrichtingen, vaak op initiatief van een opvoeder of een spelende gedetineerde die de administratie heeft overtuigd.
+**Ruimte geven aan plezier.** Een spel leren, een oefening oplossen of samen een sessie beleven kan een uitdrukkelijk doel zijn. Je hoeft deze vrijetijdsbesteding geen "therapie" te noemen om er waarde aan toe te kennen.
 
-Er bestaat vandaag geen landelijk gestructureerd programma vergelijkbaar met Change Through Chess in het Verenigd Koninkrijk. Dat blijft een open werkterrein.
+![Pedagogische mogelijkheden: een beslissing terugzien, regels delen en oefeningen aanpassen; geen garantie op persoonlijke verandering.](/images/nl/echecs-prison-04-specificite-echecs.svg)
 
-## Wat schaken biedt dat andere activiteiten niet bieden
+## Empathie, aandacht en andere omgevingen
 
-De vraag verdient het om rechtstreeks gesteld te worden: waarom schaken in plaats van beeldende kunst, sport, muziek of theater, andere activiteiten die ook aanwezig zijn in re-integratieprogramma's?
+Het beste antwoord van de andere kant berekenen toont niet aan dat je iemands emoties beter begrijpt. Een strategische analyse, een respectvol gesprek en een verandering in empathie zijn verschillende uitkomsten.
 
-Elke activiteit werkt aan verschillende dimensies. Wat specifiek is aan schaken:
+Zo is een sessie die de aandacht vasthoudt ook geen behandeling van ADHD. Uit detentie kun je die diagnose niet afleiden, en je kunt er evenmin een ongecontroleerd percentage bij noemen. Individuele behoeften en beslissingen over zorg volgen niet uit een puzzelscore.
 
-**De fout is onmiddellijk, zichtbaar en onomkeerbaar.** Bij voetbal kan een slecht schot gevolgd worden door een defensief herstel. Bij schaken blijft een gespeelde zet gespeeld. De resulterende positie is het directe en onomkeerbare gevolg van jouw beslissing. Dat is een leerervaring in causaliteit, in persoonlijke verantwoordelijkheid voor elke handeling, met een duidelijkheid die weinig activiteiten bieden.
+Over de grenzen van algemene cognitieve effecten lees je [schaken en het brein](/nl/blog/schaken-en-het-brein/). Projecten voor jongeren buiten detentie vragen om een eigen evaluatie; hun effecten zijn niet noodzakelijk gelijk aan die van een workshop in de gevangenis.
 
-**De tegenstander wordt altijd gerespecteerd, nooit fysiek gedomineerd.** In een gevangeniscontext waar fysieke machtsverhoudingen een dagelijkse realiteit zijn, legt het schaakbord een omgekeerd protocol op: je wint door beter te denken, niet door sterker te zijn. Intellectuele dominantie is niet alleen toegestaan: het is de enige mogelijke weg. Deze omkering is symbolisch krachtig in omgevingen waar fysieke hiërarchie alles structureert.
+## Evalueer een workshop zonder er de hele re-integratie van te verwachten
 
-**Het spel is universeel en respecteert bestaande hiërarchieën niet.** Een gedetineerde zonder diploma kan iemand met een diploma verslaan. Deze gelijkheid van startpunt is een sterk signaal voor mensen wier sociale ervaring vaak gekenmerkt is door hiërarchieën die als ontoegankelijk of oneerlijk werden ervaren. Op een schaakbord heeft niemand een startvoordeel. Alles wordt zet na zet opgebouwd.
+Kies eerst wat je wilt waarnemen: aanwezigheid, toegang tot materiaal, begrip van een regel, een variant kunnen uitleggen of gerapporteerde tevredenheid. Deze indicatoren beantwoorden verschillende vragen. Geen ervan meet op zichzelf recidive.
 
-**Het denken wordt zichtbaar.** Bij schaken kun je niet frauderen over de kwaliteit van je redenering: de positie op het bord zegt alles. Dit transparante karakter van het denken, wat ik heb gespeeld onthult hoe ik heb geredeneerd, kan een krachtige pedagogische hefboom zijn om iemand naar zijn eigen beslissingspatronen te laten kijken.
+Noteer ook wie mocht deelnemen, wie instemde, welke sessies uitvielen en wie is gestopt. Zijn de deelnemers vrijwilligers, dan kan een vergelijking met alle anderen hun motivatie vooraf en het effect van de activiteit door elkaar halen. Een verschil tussen voor en na sluit niet alle andere verklaringen uit.
 
-## Dezelfde mechanismen, andere contexten
+Een evaluatie na de vrijlating zou ook nog moeten bepalen welke gebeurtenis je onderzoekt, hoelang je mensen volgt, welke gegevens er zijn en met wie je vergelijkt. Opnieuw gearresteerd, opnieuw veroordeeld en opnieuw opgesloten worden zijn geen synoniemen. Het volgen moet de regels voor toegang tot gegevens en de vertrouwelijkheid respecteren.
 
-De cognitieve tekorten waaraan schaken werkt in de gevangeniscontext, impulsiviteit, gebrekkige planning, moeite om de ander te modelleren, vind je terug bij andere profielen die vaak geassocieerd worden met trajecten van sociale kwetsbaarheid. Het artikel over [schaken en ADHD](/nl/blog/schaken-en-adhd/) verkent dezelfde mechanismen voor een neuro-ontwikkelingsprofiel dat opvallend oververtegenwoordigd is in gevangenispopulaties: men schat dat 25 tot 40% van de gedetineerden een niet-gediagnosticeerde ADHD heeft.
+Organisatie en aanpassingen zijn de taak van de verantwoordelijken van de inrichting en de betrokken professionals. Met een lijst diagnoses kun je hier niet beslissen wie "ongeschikt" zou zijn voor het spel. Het doel is een toegankelijke activiteit in haar werkelijke kader te beschrijven, zonder een begeleider een medische of criminologische belofte op te leggen.
 
-Dat is geen detail. Als een significant deel van het impulsieve gedrag dat tot opsluiting leidt, eerder neurologische dan morele oorsprong heeft, krijgt de aanpak via training van cognitieve functies, waarvan schaken een middel is, een nog duidelijker dimensie.
+### Samenvatting in een tabel
 
-## De grenzen: geen romantiek, geen naïviteit
+| Vraag | Wat je kunt onthouden |
+| --- | --- |
+| Bestaan er programma's? | Bronnen van de FIDE en de FFE wijzen initiatieven en evenementen aan. |
+| Wat kan een workshop beogen? | Het spel leren, keuzes uitleggen en samen een begeleide activiteit doen. |
+| Wordt recidive hier voor schaken gemeten? | Nee; het resultaat van RAND gaat over een andere groep interventies. |
+| Is empathie gegarandeerd? | Nee; een zet voorzien meet geen algemene transfer. |
+| Wat controleer je voordat je begint? | Plaatselijke omstandigheden, doelen, deelname en manier van evalueren. |
 
-Meerdere voorbehouden zijn nodig voordat je concludeert dat schaken gedetineerden "redt".
+**Na het lezen:** ondersteun je een workshop, kies dan een beperkt doel en bepaal hoe je het gaat waarnemen. "De oppositie in een eindspel begrijpen" is beter te controleren dan "het gedrag buiten de gevangenis veranderen". Stel het project daarna bij op grond van je waarnemingen, ook van de moeilijkheden.
 
-**De selectie van deelnemers vertekent de resultaten.** Gedetineerden die vrijwillig aan een schaakprogramma deelnemen, hebben waarschijnlijk al een motivatie om te veranderen, of om zich te onderscheiden, om hun tijd anders in te vullen, die degenen die niet deelnemen niet hebben. Alleen de impact op deelnemers meten komt gedeeltelijk neer op het meten van het effect van motivatie, niet noodzakelijk van schaken.
+## Een workshop ontwerpen: een kader waarin je echt kunt spelen
 
-**De effecten verdwijnen zonder opvolging.** De meest effectieve programma's combineren schaken met bredere educatieve begeleiding en opvolging na vrijlating. Het schaakbord alleen, zonder context of opvolging, produceert weinig blijvende effecten. Het is geen vaccin: het is een training. De training moet doorgaan.
+Een project in detentie hangt af van concrete beperkingen: beschikbare ruimtes, toegestane verplaatsingen, tijden, materiaal, vaste begeleiders en sterk uiteenlopende niveaus. Die benoemen maakt het project niet minder ambitieus; zo begrijp je waarom een goed idee op problemen kan stuiten zonder dat de deelnemers daar schuld aan hebben.
 
-**Robuuste studies ontbreken nog.** De meeste beschikbare gegevens zijn observationeel, afkomstig van rapporten van organisaties die er belang bij hebben hun eigen resultaten te promoten. Gerandomiseerde gecontroleerde onderzoeken over dit precieze onderwerp zijn zeldzaam. Het veld verdient meer rigoureus en onafhankelijk onderzoek.
+De presentatie van [Chess for Freedom door de sociale commissie van de FIDE](https://soc.fide.com/chess-for-freedom) beschrijft een netwerk en opleidingsactiviteiten. Het is een nuttige institutionele bron om betrokkenen en hun doelen te vinden. Ze stelt op zichzelf niet vast wat één bepaalde workshop met de levensloop van elke deelnemer doet.
 
-**Sommige gevangenisprofielen zijn niet geschikt voor deze aanpak.** Mensen met ernstige persoonlijkheidsstoornissen, dissociatieve stoornissen of een voorgeschiedenis van ernstig geweld in competitieve contexten zijn niet noodzakelijk goede kandidaten voor een groepsschaakprogramma. Voorafgaande evaluatie door een professional is belangrijk.
+Hier volgt een pedagogisch voorstel voor de organisatie: zorg voor een toegankelijke leerweg zonder verplichte competitie, bied een aanpasbare moeilijkheid en maak de sessie ook begrijpelijk voor wie de vorige miste. Een beginner zou geen weken moeten wachten voordat hij of zij aan een volledige activiteit kan meedoen.
 
-Deze grenzen diskwalificeren de aanpak niet. Ze bepalen het eerlijke kader om haar in te interpreteren.
+## Een voorbeeldsessie zonder iemand te laten falen
 
----
+**Fictief scenario.** Twee deelnemers kennen de zetten maar vergeten dreigingen tegen hun koning te controleren. De begeleider stelt een stelling voor na de zetten 1.e4 e5 2.Lc4 Pc6 3.Dh5 Pf6. De groep zoekt de dreiging op f7 en controleert dan 4.Dxf7 mat: de dame valt de koning op e8 aan en de loper op c4 dekt de dame. De koning kan haar dus niet slaan.
 
-Het schaakbord leert iets dat weinig activiteiten zo duidelijk leren: elke beslissing heeft een zichtbaar en onomkeerbaar gevolg, en de tegenstander tegenover je heeft een perspectief dat je er baat bij hebt te begrijpen. Programma's die **standhouden** combineren spel, **stabiele menselijke begeleiding** en **opvolging na vrijlating**; het schaakbord alleen herschrijft geen levensloop. Voor de cognitieve effecten gemeten buiten de gevangenis, zie [schaken en het brein](/nl/blog/schaken-en-het-brein/).
+Het gaat er niet om aan te wijzen wie het "had moeten zien". Ieder beschrijft wat het mat mogelijk maakt. Daarna ga je terug naar het moment voor 3...Pf6 en onderzoek je hoe zwart de dreiging kan pareren. De begeleider legt uit dat de variant dient om dreigingen te leren controleren, zonder te beweren dat ze de hele openingstheorie laat zien.
 
-**Na het lezen:** als je een workshop leidt of ondersteunt, stel **een** meetbaar doel in de instelling (tijdsbeheer, formulering van de gespeelde zet) gedurende zes sessies voordat je iets over recidive beoordeelt.
+Vervolgens kun je de stelling veranderen en de deelnemers een controlevraag voor hun partner laten bedenken. Door van speler uitlegger te worden krijg je een waarneembaar doel: een dreiging kunnen beschrijven en naar een antwoord luisteren. Het meet geen algemene gedragsverandering buiten het lokaal.
 
----
+Competitie kan later komen, met duidelijk aangekondigde regels en ruimte om partijen te analyseren. Ze hoort niet de enige manier te worden om mee te doen. Sommige mensen zoeken eerder een gestructureerde activiteit, een gesprek of iets om te leren dan een ranglijst.
 
-## Meer lezen
+## Evalueer zonder alleen de successen uit te kiezen
 
-- [Schaken en ADHD: waarom het schaakbord aandacht vasthoudt waar al het andere faalt](/nl/blog/schaken-en-adhd/)
-- [Schaken en het brein: wat de wetenschap echt onthult](/nl/blog/schaken-en-het-brein/)
+De eerste indicator is of mensen werkelijk kunnen deelnemen: aantal gehouden sessies, aanwezigheid, bekende redenen om te stoppen en toegang tot materiaal. Iemand kan ontbreken door een overplaatsing of een andere afspraak; wie dat vanzelf als gebrek aan motivatie uitlegt, vertekent de balans.
+
+Het tweede niveau is pedagogisch: een regel uitleggen, een dreiging zien, een partij binnen de afspraken afmaken, een analyse bespreken. Omschrijf deze waarnemingen vooraf en verzamel ze ook bij mensen die weinig vooruitgaan. Publiceer je alleen de enthousiaste getuigenissen, dan geef je een onvolledig beeld.
+
+Het derde niveau gaat over het leven buiten de workshop. Dat vraagt om passende metingen, een termijn en vergelijkingen. Een verbetering die je ziet, kan samenvallen met andere activiteiten, een veranderde situatie of een selectie van deelnemers. Juist hier moeten uitspraken over re-integratie bijzonder precies zijn.
+
+Voorzichtigheid verbiedt je niet een workshop te steunen. Echte toegang tot een culturele activiteit en iets leren wat mensen waarderen, kunnen op zichzelf verdedigbare doelen zijn. Beschrijf ze liever met eigen maatstaven dan ze te laten afhangen van een onbewezen belofte over recidive.
+
+## Denk aan continuïteit zonder een ideaal traject te beloven
+
+Een vervolg kan bestaan uit toegestane oefeningen op papier, een mogelijkheid om na een onderbreking weer in te stappen en, als de omstandigheden het toelaten, informatie over clubs of activiteiten die later bereikbaar zijn. Het zijn organisatorische opties die je ter plaatse moet laten goedkeuren; deze tekst gaat niet uit van algemene toegang tot platforms of van dezelfde toestemming in elke inrichting.
+
+Respecteer ook de keuze om niet door te gaan. Je meet het succes van een workshop niet alleen aan het aantal toekomstige wedstrijdspelers. Iemand kan iets hebben geleerd, een spelmoment hebben gedeeld en daarna iets anders willen.
+
+Deelnemers alleen via hun schaakvooruitgang voorstellen zou ook te beperkt zijn. Geef hun woorden weer met context en passende toestemming; een anekdote mag geen psychologisch portret van alle gedetineerden worden. Een serieus project laat zowel de geboden kansen als de ondervonden beperkingen zien, en wat er nog geëvalueerd moet worden.
+
+## Bronnen
+
+- FIDE en Cook County Sheriff's Office (2021), *Chess for Freedom program launched*, [presentatie van de start](https://chessforfreedom.fide.com/2021/04/13/chess-for-freedom-program-launched/).
+- FIDE (2025), *First Continental Online Chess Championships for Prisoners announced*, [wedstrijdvoorwaarden](https://www.fide.com/first-continental-online-chess-championships-for-prisoners-announced/).
+- FIDE (2026), *2nd Continental Championships for Prisoners conclude*, [verslag](https://www.fide.com/2nd-continental-championships-for-prisoners-conclude-with-a-record-number-of-countries-teams-participating/).
+- Fédération française des échecs (2018), *Réunion de travail à la Direction de l'administration pénitentiaire*, [publicatie](https://www.echecs.asso.fr/Actu.aspx?Ref=11278).
+- Fédération française des échecs (2023), *Découvrez le site web de la Commission Santé Social Handicap*, [publicatie](https://www.echecs.asso.fr/Actu.aspx?Ref=14284).
+- Davis, L. M., Bozick, R., Steele, J. L., Saunders, J. en Miles, J. N. V. (2013), *Evaluating the Effectiveness of Correctional Education*, RAND, RR-266-BJA, [rapport en tabel 3.1](https://www.rand.org/content/dam/rand/pubs/research_reports/RR200/RR266/RAND_RR266.pdf).
+
+## Om verder te gaan
+
+- [Schaken en ADHD: een hobby om aan te passen, klinische voordelen nog niet aangetoond](/nl/blog/schaken-en-adhd/)
+- [Schaken en het brein: wat onderzoek bij spelers laat zien](/nl/blog/schaken-en-het-brein/)

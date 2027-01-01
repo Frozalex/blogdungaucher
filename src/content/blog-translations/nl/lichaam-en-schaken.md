@@ -1,140 +1,130 @@
 ---
 title: "Schaken en het lichaam: wat een zittend spel werkelijk met je organisme doet"
 excerpt: >-
-  Een speler zit urenlang roerloos en eindigt toch uitgeput, met een razend hart, soms enkele kilo's lichter.
-  Achter het beeld van een cerebraal en sedentair spel schuilt een echte fysiologische belasting, lang
-  gekarikaturiseerd door de mythe van de "6.000 calorieën".
-seoTitle: "Schaken en het lichaam: calorieën, hartslag en fysieke vermoeidheid van de speler"
-seoDescription: "Verbranden schakers echt calorieën? Hartslag, gewichtsverlies van Karpov, mythe van 6000 calorieën: wat de fysiologie onthult over het lichaam van de schaakspeler."
+  Je zit tijdens de partij en toch kun je moe eindigen. Wat je op basis van metingen van hartslag en energieverbruik kunt
+  zeggen, zonder stress, denkwerk en afvallen door elkaar te halen.
+seoTitle: "Schaken en het lichaam: calorieën, hartslag en moeheid"
+seoDescription: >-
+  Wat meet je tijdens een schaakpartij? Hartslag, energieverbruik en vermoeidheid: de resultaten van Troubat en de grenzen
+  van de cijfers die rondgaan.
 frSlug: echecs-et-le-corps
 draft: false
+heroImageAlt: Een lege stoel van opzij, met versleten en gemarkeerde vloer precies eronder.
 faq:
-  - question: "Val je echt af van schaken?"
+  - question: "Val je af van een schaakpartij?"
     answer: >-
-      Op het hoogste niveau en over lange competities is gewichtsverlies gedocumenteerd. Maar het komt niet van
-      een spierinspanning. Het wordt verklaard door een reeks mechanismen: hoge hartslag gedurende uren,
-      stresshormonen (cortisol, adrenaline), verstoorde slaap tijdens toernooien en een door spanning
-      onderdrukte eetlust. De speler eet minder, slaapt slecht en blijft dagenlang onder fysiologische spanning.
-      Voor een vriendschappelijke partij op zondag is het effect uiteraard verwaarloosbaar.
-  - question: "Verbrandt een schaakspeler 6.000 calorieën per dag?"
+      Op basis van de aangehaalde onderzoeken kun je het spel niet als afslankmethode voorstellen. Vermoeidheid, hartslag en
+      energiebalans zijn verschillende metingen.
+  - question: "Verbrandt een speler in een toernooi 6.000 calorieën per dag?"
     answer: >-
-      Dit is een beroemd cijfer, onder meer naar voren gebracht door neuro-endocrinoloog Robert Sapolsky voor
-      grootmeesters in volle competitie, maar het moet met voorzichtigheid worden gelezen. De hersenen
-      verbruiken in rust ongeveer 20% van de energie, en intens nadenken verhoogt deze uitgave slechts met
-      enkele procenten. De duizenden extra calorieën, wanneer ze bestaan, komen van de stressreactie van het
-      hele lichaam gedurende een volledige dag, niet van het "werk" van de neuronen alleen. Dit als een
-      zuivere hersenuitgave zien is misleidend.
-  - question: "Waarom slaat het hart zo snel tijdens een schaakpartij?"
+      De rechtstreekse metingen die we hier bespreken, stellen dat cijfer niet vast. Schrijf het niet aan rekenwerk in de
+      hersenen toe en zoek achteraf geen verklaring voor een verbruik waarvan de meting niet is gecontroleerd.
+  - question: "Wat laat het onderzoek van Troubat zien?"
     answer: >-
-      Omdat de hersenen een fysiek gevaar en een symbolisch gevaar niet goed van elkaar onderscheiden. Een
-      kritieke positie, een aflopende klok, de angst om gezichtsverlies te lijden: ze triggeren dezelfde
-      cascade als bij een echte dreiging: adrenaline, versnelde hartslag, korte ademhaling, spierspanning.
-      Metingen tonen hartslagen van spelers die in beslissende momenten stijgen tot niveaus die bij een matige
-      sportinspanning horen, terwijl ze roerloos zitten.
-  - question: "Doen grootmeesters aan sport?"
+      Bij 20 mannen die tegen een programma speelden, vonden de auteurs een hogere hartslag en een gemiddeld totaalverbruik
+      van 138 kcal over de partij. Daar zit de energie bij die het lichaam hoe dan ook had gebruikt.
+  - question: "Wat kun je voor je eigen comfort doen?"
     answer: >-
-      Steeds vaker, ja, en dat is een culturele breuk. Magnus Carlsen speelt voetbal, basketbal, tennis en ski
-      en besteedt veel aandacht aan zijn fysieke conditie. Fabiano Caruana heeft duurzaamheidstraining in zijn
-      voorbereiding geïntegreerd. De logica is eenvoudig: een klassieke partij duurt vijf tot zes uur, soms
-      over twee weken toernooi. Een uithoudzaam lichaam weerstaat vermoeidheid beter, kan de stressreactie
-      opvangen en houdt het hoofd helder wanneer de tegenstander begint te wankelen.
-  - question: "Is schaken officieel een sport?"
-    answer: >-
-      Op institutioneel niveau, ja: het Internationaal Olympisch Comité erkent de internationale
-      schaakfederatie (FIDE) sinds 1999, waarmee schaken wordt gerangschikt onder de erkende sporten, zonder
-      dat het een olympische discipline wordt. Het debat "sport of spel" blijft levendig, maar de werkelijke
-      fysiologische belasting van een competitiepartij is een van de ernstigste argumenten voor de sportstatus.
+      Zorg voor een prettige opstelling en momenten om tussen de partijen van houding te veranderen. Deze voorstellen
+      garanderen geen Elo-winst en vervangen geen lichaamsbeweging.
 ---
 
-In de winter van 1984 staan Anatoli Karpov en een 21-jarige Garry Kasparov tegenover elkaar in het wereldkampioenschap. De regel schrijft voor dat de wedstrijd doorgaat tot zes overwinningen. Die sleept zich voort: 48 partijen, bijna vijf maanden. En naarmate de weken verstrijken, slinkt de titelhouder. Karpov, al slank, zou bijna tien kilo zijn verloren. In februari 1985 onderbreekt de FIDE de wedstrijd, waarbij onder meer de uitputting van de spelers wordt aangehaald. Ongezien.
+De partij is voorbij. Je hebt gezeten en voelt je toch leeg. Je hart ging soms sneller, je schouders spanden zich en je hield lange tijd varianten in je hoofd.
 
-Een schaakspeler rent niet, springt niet, tilt niets. Hij zit. Hoe kan een roerloze man fysiek instorten?
-
-## De paradox van de zittende sport
-
-Het klassieke beeld van schaken is dat van een puur cerebraal spel, de antipode van sport. Men ziet twee mensen aan een tafel zitten in stilte, de kin op de vuisten. Niets erop wijst op inspanning.
-
-Toch zijn schaken institutioneel erkend als een sport: het Internationaal Olympisch Comité erkende de internationale federatie (FIDE) in 1999. De rechtvaardiging is niet anekdotisch. Ze berust op een contraintuitief maar solide idee: schaakcompetitie belaagt het organisme ver voorbij wat de onbeweeglijkheid doet vermoeden.
-
-Het lichaam van een speler in een klassieke partij is niet in rust. Het is waakzaam. En deze waakzaamheid, die urenlang wordt gehandhaafd, heeft een meetbare prijs.
-
-## Wat de sensoren zeggen: hart, bloeddruk, calorieën
-
-Sinds spelers worden uitgerust met hartslagmeters, is het beeld preciezer geworden. In de beslissende momenten van een partij stijgt de hartslag tot niveaus die men associeert met matige lichamelijke inspanning, terwijl de speler niets anders doet dan zitten. De ademhaling wordt korter, de bloeddruk stijgt, de spieren trekken onmerkbaar samen.
-
-Een vaak geciteerde meting, gerapporteerd in 2018, betreft grootmeester Mikhail Antipov: ongeveer 560 calorieën verbrand in twee uur spelen. Voor een inspanning waarbij niets beweegt, is dat verrassend. Het wordt niet verklaard door de spieren maar door de **[stressreactie](/nl/blog/stress-toernooi-schaken/#de-fysiologie-van-competitiestress)** van het hele organisme.
-
-Het mechanisme is bekend bij fysiologen. Een kritieke positie, een tikkende klok, het vooruitzicht van een vernederende nederlaag: de hersenen behandelen deze symbolische dreigingen bijna als fysieke dreigingen. Ze triggeren dezelfde cascade: adrenaline, cortisol, versneld hartritme, mobilisatie van glucose. Het is de oude "vecht of vlucht"-reactie, behalve dat er noch gevochten noch gevlucht moet worden. De energie wordt vrijgegeven en ter plaatse verbrand, in een lichaam dat aan zijn stoel gekluisterd blijft.
-
-## De mythe van de 6.000 calorieën
-
-Hier moet men nauwkeurig zijn, want er circuleert een legende. Men leest regelmatig dat een grootmeester tijdens een toernooi tot 6.000 calorieën per dag zou verbranden, uitsluitend door het nadenken. Neuro-endocrinoloog Robert Sapolsky wordt vaak ter ondersteuning geciteerd. Het cijfer is spectaculair. Het is ook misleidend als het verkeerd wordt begrepen.
-
-De hersenen zijn een veelzijdig orgaan: ze vertegenwoordigen ongeveer 2% van de lichaamsomvang maar verbruiken bijna 20% van de energie in rust. Men zou kunnen denken dat een intense berekeningsinspanning deze rekening doet exploderen. Dat is onjuist, of bijna. Heel intensief nadenken verhoogt de hersenutgave slechts met **enkele procenten**. De hersenen van een grootmeester in volle combinatie verbruiken niet radicaal meer dan die van iemand die televisie kijkt. De energieverbruik van zenuwweefsel is opmerkelijk stabiel.
-
-Waar komen dan de verloren calorieën vandaan, aangezien gewichtsverlies wel degelijk echt is? Niet van berekening, maar van alles wat haar omringt:
-
-- het **versnelde hart** dat uren achter elkaar werkt, dag na dag, wat op zichzelf al de uitgave verhoogt;
-- de **stresshormonen** die het organisme in overspanning houden;
-- de **verstoorde slaap** tijdens het toernooi, die het metabolisme en de eetlust ontregelt;
-- de **onderdrukte eetlust** door de spanning, waardoor de speler minder eet terwijl hij meer uitgeeft.
-
-Met andere woorden, de vermagering van de speler is niet het bewijs dat "nadenken calorieën verbrandt." Het is de signatuur van een lichaam dat blootstaat aan langdurige stress, slecht slaapt, weinig eet en onder zenuwspanning blijft. De nuance is niet onbelangrijk: ze verschuift de oorzaak van de hersenen naar de gehele fysiologie van stress.
-
-## Karpov, of het lichaam dat het begeeft
-
-Het kampioenschap van 1984-1985 blijft het klassieke geval. Het partijloze formaat transformeerde een intellectueel duel in een uithoudings­proef. Naarmate Kasparov weigerde toe te geven, raakte Karpov uitgeput. Het gewichtsverlies van de kampioen, geschat op bijna tien kilo, werd het symbool van wat schaakcompetitie aan het lichaam kan toebrengen.
-
-De onderbreking van de wedstrijd door de FIDE-president Florencio Campomanes veroorzaakte opschudding en voedde talloze theorieën. Maar het officiële argument, de uitputting van beide spelers, was niet onredelijk in het licht van wat men tegenwoordig begrijpt. Een organisme kan niet maandenlang in staat van paraatheid blijven zonder een tol te betalen. Het zenuwstelsel put zich uit, de immuunafweer verzwakt, de slaap fragmenteert.
-
-Karpov was geen geïsoleerd geval, slechts het meest zichtbare. Veel professionals rapporteren dat ze een belangrijk toernooi verlaten als vermager, uitgeput, soms ziek. Het meest roerloze spel laat heel materiële sporen na.
-
-## De beslissingsvermoeidheid: wanneer uitputting zich op het bord inscrijft
-
-De fysiologische belasting blijft niet beperkt tot het lichaam. Ze stijgt terug naar het spel zelf.
-
-Men observeert dat de kwaliteit van de zetten de neiging heeft te verslechteren aan het einde van een partij en aan het einde van een toernooi, wanneer vermoeidheid zich opstapelt. De tijdnood, die laatste minuten waarbij snel gespeeld moet worden op straffe van tijdsverlies, versterkt het fenomeen: grove fouten zijn statistisch geconcentreerd in deze vensters van maximale spanning. Dit is geen temperamentskwestie: het is een fysiologie die het laat afweten.
-
-Aanhoudende concentratie heeft een kostprijs die zich opstapelt. Een hoog aandachtsniveau gedurende vijf uur volhouden put bronnen uit die het lichaam daarna moet aanvullen. Dat is precies wat [tijdbeheer aan de klok](/nl/blog/) beoogt: niet alleen minuten besparen, maar ook mentale energie voor de momenten waarop ze het meest telt. De vermoeide speler ziet niet minder zetten uit luiheid; hij ziet er minder omdat de biologische machine die ze berekent in tekort staat.
-
-## Waarom kampioenen nu fysiek trainen
-
-Dit begrijpen heeft de voorbereiding van de elite veranderd. Waar men de schaakmeester beschouwde als een puur intellect, zorgen de beste huidige spelers voor hun lichaam als atleten.
-
-Magnus Carlsen is het meest sprekende voorbeeld: voetbal, basketbal, tennis, ski, en voortdurende aandacht voor zijn fysieke conditie. Fabiano Caruana, zijn rivaal, heeft duurzaamheid in zijn training geïntegreerd. Deze wending is geen kapsoon. Ze beantwoordt aan een onverbiddelijke logica: als fysiologische vermoeidheid het spel aan het einde van een partij degradeert, dan is een betere conditie direct de resultaten verbeteren.
-
-Een goede cardiovasculaire conditie dempt de stressreactie, stabiliseert de hartslag, vertraagt de uitputting. De getrainde speler houdt zijn hoofd helder in het vijfde uur, wanneer de tegenstander begint te vertroebelen. In een sport waar één enkele fout een partij kan keren, zijn die extra uithoudingsvermogen punten Elo waard. Het lichaam is een prestatievariabele op zich geworden.
-
-## En voor de zondagsspeler?
-
-Al het voorgaande beschrijft de elite in competitie. Voor de overgrote meerderheid van spelers triggeren een vriendschappelijke partij of enkele online blitzpartijen niets vergelijkbaars. De stressreactie bestaat, maar is bescheiden, kort, en zonder merkbare metabolische gevolgen. Niemand vermagert van een rustige zondagmiddagpartij.
-
-De paradox is dat voor de amateur het werkelijke lichamelijke risico precies omgekeerd is: niet een teveel aan spanning, maar een **teveel aan onbeweeglijkheid**. Uren gebogen over een scherm om snelle partijen aan elkaar te rijgen is pure sedentariteit, met zijn gewone nasleep: gespannen rug, stijve nek, vermoeide ogen, trage bloedsomloop. Het gevaar is niet te veel calorieën te verbranden, maar helemaal geen te verbranden, terwijl de houding bevroren blijft en de blik op het scherm gericht.
-
-De praktische les is dus spiegelbeeldig aan die van de professionals. De kampioen voegt sport toe om stress op te vangen; de amateur zou er vooral van profiteren op te staan, te wandelen tussen twee partijen en zijn houding te verzorgen. In beide gevallen is het lichaam niet de vijand van het spel: het is de drager ervan, die om tegengestelde redenen onderhouden moet worden.
-
-## Wat het lichaam ons leert over het spel
-
-Het verhaal van de vermagerde schaakspeler is dus geen curiositeit. Het zegt iets profonds over de aard van het spel.
-
-Schaken is geen puur abstract oefening, zwevend boven het vlees. Het mobiliseert het hele organisme via de kanalen van stress, aanhoudende aandacht en competitieve emotie. De hersenen verbranden geen duizenden calorieën door na te denken, maar het lichaam betaalt de prijs van de angst, de waakzaamheid en de duur.
-
-Dat is waarom fysieke voorbereiding als een serieuze component van training behandelen niets gimmick-achtigs heeft. Het is de erkenning dat de geest nooit alleen speelt: hij speelt met, en soms tegen, het lichaam dat hem draagt. De meest roerloze sport ter wereld is op zijn manier ook een uithoudings­proef.
-
-Probeer bij een oefenpartij ook de stoel van de toernooizaal uit. Kun je de verste pion pakken en daarna de klok indrukken terwijl je overzicht houdt op beide vleugels? Schuif de stoel een handbreedte op en vergelijk.
-
-## Bronnen
-
-- Kumar, A. (2019). Why grandmasters like Magnus Carlsen lose weight playing chess. *ESPN*.
-- Sapolsky, R. (2004). *Why Zebras Don't Get Ulcers* (3e ed.). Henry Holt.
-- Raichle, M. E., & Gusnard, D. A. (2002). Appraising the brain's energy budget. *PNAS*, 99(16).
-- Kasparov, G. (2008). *Modern Chess, Part Two: Kasparov vs Karpov 1975-1985*. Everyman Chess.
-- Internationaal Olympisch Comité (1999). *Erkenning van de FIDE*. IOC.
+Dat gevoel verdient het om serieus te worden genomen. Het zegt alleen niet hoeveel calorieën je hebt verbrand. Precies daar nemen spectaculaire verhalen over schaken vaak een te korte bocht.
 
 ## Kernpunten
 
-- Een competitiepartij is geen rust: **hart, bloeddruk en stresshormonen** stijgen urenlang en verbranden honderden calorieën zonder te bewegen
-- Het cijfer van **6.000 calorieën** is een halve mythe: nadenken verhoogt de hersenenuitgave slechts met enkele procenten; vermagering komt van stress, slechte slaap en onderdrukte eetlust
-- Het **gewichtsverlies van Karpov** (bijna 10 kg) tijdens de marathonwedstrijd van 1984-1985, onderbroken door de FIDE, blijft het symbool van de lichamelijke tol van het spel
-- **Vermoeidheid degradeert zetten**: fouten concentreren zich aan het einde van een partij en onder tijdnood, wanneer de fysiologie het laat afweten
-- Kampioenen **trainen fysiek** (Carlsen, Caruana): conditie dempt stress en is, concreet, Elo-punten waard
+- Troubat en collega's (2009) maten een versnelde hartslag bij 20 spelers tegen een programma; hun onderzoek toont geen energieverbruik dat met een marathon te vergelijken is.
+- Het gemiddelde totaalverbruik over de partij was in dit protocol 138 kcal, niet 138 kcal extra door het rekenen.
+- Aan een hoge hartslag alleen kun je niet aflezen hoeveel calorieën je verbruikt: methode en omstandigheden tellen mee.
+- Je moe voelen is geen meting van verbrande calorieën en geen bewijs van gewichtsverlies.
+
+## Wat onderzoekers meten
+
+Troubat, Fargeas-Gluck, Tulppo en Dugué (2009) volgden 20 mannen die tegen een programma speelden. Ze registreerden onder meer de hartslag en de gaswisseling bij het ademen, waarmee ze het energieverbruik schatten via indirecte calorimetrie.
+
+Het hart gaat tijdens het spel sneller slaan. Het gerapporteerde gemiddelde totaalverbruik is 138 kcal over de hele partij, met waarden tussen 102 en 198 kcal. Dat totaal omvat de basisstofwisseling; het zijn geen extra calorieën die je alleen aan het rekenen kunt toeschrijven. Tussen de vergeleken momenten vonden de auteurs geen significante verandering van het energieverbruik.
+
+Dit protocol geeft een meting in een bepaalde situatie. Het beschrijft niet alle spelers en geen volledige dag van een wereldkampioenschap. Je kunt het dus niet rechtstreeks doortrekken naar een toernooiweek.
+
+## Hartslag en calorieën: twee verschillende gegevens
+
+Een hartslagmeter meet in de eerste plaats het ritme van je hart. Een calorieschatting op basis van dat signaal hangt ook van het gebruikte model af. Stel haar niet vanzelf gelijk aan een meting van de gaswisseling.
+
+Je kunt dus een versnelde hartslag zien zonder er een verbruik uit af te leiden dat op dat van hardlopen lijkt. Dat er stress is, volstaat niet om elk calorieëncijfer te bevestigen.
+
+## De hersenen verbruiken al energie in rust
+
+Raichle en Gusnard (2002) herinneren eraan dat de hersenen ook in rust een belangrijk deel van de energie van het lichaam gebruiken. Plaatselijke veranderingen door een taak komen boven op die achtergrondactiviteit. Dat je een intense inspanning ervaart, betekent niet dat het totale verbruik in gelijke mate omhoogschiet.
+
+De fout zou deze redenering zijn: ik ben na de partij uitgeput, dus mijn hersenen hebben duizenden extra calorieën verbruikt. Wil je zo'n verbruik aantonen, dan moet je het met een geschikte methode meten en de duur, de omstandigheden en het vergelijkingspunt vermelden.
+
+## Het cijfer van 6.000 calorieën
+
+Het onderzoek van Troubat stelt dit cijfer niet vast. Je redt een ongecontroleerde schatting niet door haar achteraf met hart, cortisol of slaap te verklaren. Zulke mechanismen vervangen geen meting.
+
+Ook een gemeld gewichtsverlies tijdens een wedstrijd volstaat niet om de oorzaak aan te wijzen. Het is op zichzelf geen energiebalans en geen maat voor denkwerk. Dat geldt ook voor de bekende verhalen over de match tussen Karpov en Kasparov in 1984-1985: een lichter geworden kampioen vertelt je niet hoeveel hij at, sliep of verbruikte. Stel het spel niet als afslankmethode voor.
+
+## De vermoeidheid is wel echt
+
+Haal je de spectaculaire cijfers weg, dan wordt je gevoel niet ingebeeld. Je kunt moeite hebben om aandachtig te blijven, spanning voelen of van het bord weg willen. Noteer wanneer dat gebeurt en wat erbij hoort: resterende tijd, moeilijke stelling, geen pauze, ongemak.
+
+Deze persoonlijke notitie meet geen hormoon. Ze kan je wel helpen de speelomstandigheden te regelen waar je zelf invloed op hebt.
+
+## Bereid je lichaam voor zonder Elo-belofte
+
+Denk bij je volgende toernooi ook aan de opstelling: een stoel die je past, materiaal dat klaarligt en een ritme dat ruimte laat voor herstel. Tussen twee partijen kun je van houding veranderen en wat lopen als je dat prettig vindt.
+
+Je hoeft het trainingsprogramma van een kampioen niet te kopiëren. De waarde van beweging buiten het bord hangt niet af van een aantal gewonnen Elo-punten. Schaken kan een belangrijke plaats in je leven hebben zonder andere vormen van beweging te vervangen.
+
+Probeer bij een oefenpartij ook de stoel van de toernooizaal uit. Kun je de verste pion pakken en daarna de klok indrukken terwijl je overzicht houdt op beide vleugels? Schuif de stoel een handbreedte op en vergelijk.
+
+Lees verder over [tijdbeheer met de klok](/nl/blog/tijdbeheer-schaakklok/) en [stress in een toernooi](/nl/blog/stress-toernooi-schaken/).
+
+## Vier dingen die het woord "inspanning" door elkaar haalt
+
+Met inspanning kan een speler een moeilijke berekening bedoelen, emotionele spanning, lichamelijk ongemak of energieverbruik. Deze kanten kunnen samen voorkomen, maar je beoordeelt ze niet met hetzelfde instrument. Een vragenlijst geeft een beleving; een klok een duur; een sensor volgt je hartslag; indirecte calorimetrie schat een verbruik op grond van de gaswisseling.
+
+**Fictief voorbeeld:** twee spelers zitten even lang. De een heeft een vertrouwde stelling, de ander moet onder druk een eindspel verdedigen. Ze kunnen een verschillende vermoeidheid melden zonder dat je uit hun verhaal hun calorieën kunt afleiden. Omgekeerd kan hetzelfde gevoel van vermoeidheid bij verschillende lichamelijke situaties horen. Hoe goed een verklaring is, hangt af van hoe goed vraag en meting bij elkaar passen.
+
+## Waarom de omstandigheden van het onderzoek tellen
+
+In de [volledige tekst van Troubat en collega's](https://gwern.net/doc/psychology/chess/2009-troubat.pdf) zijn de omstandigheden geregeld: een gestandaardiseerde maaltijd, een rustige ruimte, een gecontroleerde temperatuur en een partij tegen een programma, waarvan een assistent de zetten uitvoert. Het niveau van de software is iets boven de rating van de deelnemer ingesteld. Zo zoekt het protocol een veeleisende situatie waarin je de lichamelijke variabelen toch kunt volgen.
+
+Voor de meting is die organisatie een voordeel, maar ze bootst niet het hele toernooileven na. Het ontbreekt onder meer aan opeenvolgende dagen, reizen en de sterk wisselende omstandigheden van een speelzaal. Door de kleine, uitsluitend mannelijke steekproef kun je ook niet alle reacties naar elke leeftijd en elk profiel doortrekken. Het nuttige resultaat is een waarneming in een bepaalde situatie, geen universeel equivalent van een sportinspanning.
+
+## Totaal en extra: een berekening die de uitleg verandert
+
+Neem een **fictief rekenvoorbeeld**, los van de gegevens van Troubat. Stel dat je in 90 minuten een totaal van 150 kcal meet, en dat een vergelijkingssituatie in dezelfde tijd 120 kcal had gekost. Het verschil is 30 kcal. Het is geen 150 kcal: je lichaam had ook zonder de taak energie verbruikt.
+
+Om dat verschil als effect van de activiteit uit te leggen, zou je nog moeten nagaan of de omstandigheden vergelijkbaar zijn en of de meting nauwkeurig genoeg is. Met een aftreksom verdwijnen de vertekeningen van een protocol niet. Dit voorbeeld legt alleen uit waarom je een vergelijking nodig hebt.
+
+Let ook op de eenheid. Een verbruik per minuut vergelijk je niet rechtstreeks met een dagtotaal; een verbruik tijdens een partij is geen verbruik "per zet". Zoek voordat je een cijfer deelt de duur, de methode, de onderzochte groep en of het om een totaal of een extra verbruik gaat. Ontbreekt een van die gegevens, dan blijft de schatting moeilijk bruikbaar.
+
+## Bereid je speelomstandigheden voor met realistische doelen
+
+Hier volgt een **praktisch voorstel**, zonder belofte van Elo-winst. Ga vóór een wedstrijd na hoe laat je speelt, waar je water vindt, waar je kunt eten en hoelang je er waarschijnlijk bent. Probeer te voorkomen dat een eenvoudig organisatieprobleem boven op de moeilijkheid van de partij komt. Bijzondere keuzes over voeding of medische zaken horen bij jouw situatie, niet bij een model dat je van een kampioen overneemt.
+
+Ter plaatse kun je voor een prettige opstelling met de organisatie de stoel, de afstand tot het bord of de verlichting aanpassen. Tussen de rondes kun je van houding veranderen of lopen als je dat prettig vindt. Het doel is je comfort en zelfstandigheid te behouden, niet elke beweging in een becijferd wedstrijdvoordeel om te zetten.
+
+Draag je een horloge, behandel de schattingen dan als die van een apparaat, met een eigen methode en grenzen. Besluit niet op grond van een calorieëncijfer dat je een partij als een lange duurloop moet compenseren. Een spectaculair gegeven wordt niet betrouwbaarder doordat het op een persoonlijk scherm verschijnt.
+
+## Maak de balans van een toernooi op zonder alles aan je hersenen toe te schrijven
+
+Noteer na een zware dag wat er werkelijk gebeurde: hoelang je zat, onderbrekingen, maaltijden, reis, hoe je vond dat je sliep en momenten van ongemak. De lijst kan een organisatorisch punt laten zien dat je kunt veranderen. Ze geeft geen diagnose en geen enkele oorzaak van je vermoeidheid.
+
+Een slecht slot van een partij kan door te weinig kennis, te weinig tijd of een moeilijk antwoord van je tegenstander komen, ook als je moe was. Omgekeerd betekent een overwinning niet dat alle omstandigheden geschikt waren. Houd je schaakbalans en je comfortbalans dus apart. Je kunt elk bijstellen zonder te vertellen dat vermoeidheid een buitengewoon verbruik bewijst.
+
+Houdt een klacht aan of maak je je zorgen, dan kun je die niet uit een partijuitslag verklaren. Algemene gegevens over spelers vervangen geen beoordeling van jouw situatie. Het nut van een fysiologische benadering is juist dat je meetbare vragen stelt, in plaats van van elke gewaarwording een verhaal over calorieën of hormonen te maken.
+
+### Een toernooi bekeken vanaf een urenstaat
+
+Maak twee kolommen voor dezelfde dag. Zet in de eerste de uren die je aan het bord zat, de wandelingen tussen de zalen en de pauzes. Zet in de tweede wanneer je merkte dat je hart snel sloeg of dat je geen zin meer had om te rekenen. De zet waarbij je een vork miste en de drie trappen naar de speelzaal kunnen er allebei op staan, om verschillende redenen. De staat wordt misleidend zodra je hun effecten door elkaar haalt.
+
+Neem nu de kop "een dag schaken verbrandt zoveel calorieën". Wat zou je moeten weten om het aandeel van het schaken zelf te bepalen? De duur van de activiteiten, het verbruik dat er zonder partij ook was geweest en de meetmethode zijn drie aparte gegevens. Vermeldt het artikel alleen de duur van het toernooi en een verhaal over vermoeidheid, dan kun je de andere twee met geen enkele rekensom terughalen.
+
+## Bronnen
+
+- Troubat, N., Fargeas-Gluck, M.-A., Tulppo, M. en Dugué, B. (2009). *The stress of chess players as a model to study the effects of psychological stimuli on physiological responses: an example of substrate oxidation and heart rate variability in man*. European Journal of Applied Physiology, 105, 343-349. [Artikel](https://gwern.net/doc/psychology/chess/2009-troubat.pdf).
+- Raichle, M. E. en Gusnard, D. A. (2002). *Appraising the brain's energy budget*. PNAS, 99(16), 10237-10239. [Artikel](https://brendans-island.com/blogsource/20151212ff-Documents/PNAS-2002-Raichle-10237-9.pdf).

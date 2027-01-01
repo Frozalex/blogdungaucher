@@ -7,9 +7,20 @@ seoDescription: "Een ragequit is uit boosheid een spel verlaten. Herken het vers
 frSlug: echecs-et-colere-ragequit
 draft: false
 heroImageAlt: Een elektrische vonk springt tussen twee donkere geleiders.
+faq:
+  - question: "Duurt woede precies negentig seconden?"
+    answer: >-
+      Er is hier geen universele termijn vastgesteld. Een pauze kan helpen, zonder garantie dat de emotie verdwijnt als een
+      timer afloopt.
+  - question: "Bewijst opgeven dat iemand uit woede vertrok?"
+    answer: >-
+      Nee. Het kan een schaaktechnische keuze of een verbindingsprobleem zijn. De uitslag onthult op zichzelf niet hoe de
+      speler zich voelde.
 ---
 
 Een ragequit is een spel uit boosheid plotseling verlaten. Sluit je na een blunder het venster terwijl je partij nog loopt, dan is dat een voorbeeld. Gewoon opgeven in een verloren stelling zegt op zichzelf niets over je stemming.
+
+Je hebt net een stuk laten instaan. Je hand gaat naar de revancheknop of naar de chat. Wat nu telt is heel concreet: voorkomen dat een teleurstelling een belediging, een agressief gebaar of een nieuwe partij wordt die je eigenlijk niet wilde spelen.
 
 ## Hoe herken je het verschil met gewoon opgeven?
 
@@ -17,89 +28,67 @@ Bij online schaken kan je tegenstander in beide gevallen van het scherm verdwijn
 
 Als speler kun je de aanleiding bij jezelf beter nagaan. Wilde je de partij beëindigen omdat je geen uitweg meer zag op het bord? Of wilde je meteen weg toen je ontdekte dat je een stuk had laten instaan? Het tweede komt dichter bij wat spelers een [ragequit](https://nl.wikipedia.org/wiki/Rage_quitting) noemen. Boos doorspelen en een overhaaste zet doen is weer iets anders: de frustratie beïnvloedt dan je keuzes terwijl de partij doorgaat. Een praktische vraag voor na afloop is wanneer je wilde stoppen. Was dat al vóór de fout, of precies op het moment dat je zag welk stuk je verloor? Dat onderscheid kun je in je partijnotities vastleggen.
 
-## De amygdala en het woedecircuit
+## Woede is geen schakelaar in de hersenen
 
-Om de ragequit te begrijpen, moet je het woedecircuit in het brein begrijpen. De centrale structuur is de [amygdala](https://nl.wikipedia.org/wiki/Amygdala_(hersenen)), een kleine amandelvormige structuur in de mediale temporale kwab, onderdeel van het limbische systeem.
+Je kunt spanning voelen, steeds dezelfde gedachten hebben of snel iets willen doen. Daarmee kun je niet meten hoe actief je amygdala is, en ook niet besluiten dat je prefrontale schors is uitgeschakeld.
 
-De amygdala is het alarmsysteem van het brein. Ze verwerkt emotionele informatie, vooral bedreigingen en aversieve prikkels, en ze doet dit extreem snel, nog voordat de prefrontale cortex (de zetel van bewust redeneren) de informatie heeft verwerkt.
+Dat er hersencircuits bij emoties betrokken zijn, rechtvaardigt geen universeel scenario van eerst twaalf en dan veertig milliseconden na een schaakzet. We hebben hier geen meting die zulke tijden bij schakers ondersteunt.
 
-Wanneer je een blunder of een gepercipieerde onrechtvaardigheid aan het bord ondergaat, bereikt het signaal de amygdala via twee wegen:
+De regel van negentig seconden is evenmin een vastgestelde biologische aftelklok voor elke woede. Wachten kan nuttig zijn; de emotie hoeft niet te verdwijnen als een timer afloopt.
 
-**De korte weg**: thalamus rechtstreeks naar de amygdala. Snel (ongeveer 12 ms), grof, emotioneel intens. Deze veroorzaakt de onmiddellijke fysieke reactie: spierspanning, versnelde hartslag, adrenalinestoot.
+## Anders kijken of je reactie verbergen
 
-**De lange weg**: thalamus naar sensorische cortex naar amygdala. Trager (ongeveer 40 ms), maar preciezer. Deze maakt een genuanceerdere contextuele evaluatie mogelijk.
+Gross (1998) vergeleek bij 120 deelnemers die naar een film keken die walging opwekte, twee dingen: de situatie anders beoordelen en de uiting van de emotie onderdrukken. De strategieën hadden verschillende gevolgen voor het gevoel en voor de lichamelijke reacties.
 
-Dit tijdsverschil verklaart waarom de emotionele reactie altijd de rationele reactie voorafgaat. Je "voelt" de woede voordat je "denkt" aan wat er net gebeurd is.
+Dit onderzoek gaat niet over ragequits en niet over schaken. Het helpt twee doelen te onderscheiden: een emotie niet laten zien en veranderen hoe je de gebeurtenis begrijpt. Het bewijst niet dat een zinnetje je woede onmiddellijk stopt.
 
-### De emotionele kaping
+## Als je partij nog loopt
 
-[Daniel Goleman](https://nl.wikipedia.org/wiki/Daniel_Goleman) populariseerde het concept van de "amygdala hijacking" (kaping door de amygdala): situaties waarin de amygdala de controle over het gedrag overneemt ten koste van de prefrontale cortex. In deze momenten wordt logisch redeneren kortgesloten, en wordt gedrag impulsief, onevenredig aan de werkelijke dreiging.
+Ga eerst terug naar iets wat je kunt doen. Welke dreiging moet je aanpakken? Hoeveel tijd is er nog? Is de stelling echt verloren? Ook na een grote fout moet je kijken wat er nog mogelijk is.
 
-Bij schaken doet de amygdala-kaping zich precies voor tijdens de ragequit. Het verlies van een stuk of een dreigende nederlaag activeert de amygdala als een "bedreiging". De prefrontale cortex, die zou kunnen rationaliseren ("het is maar een spel", "deze nederlaag kan me iets leren"), wordt buiten werking gesteld. Het resulterende gedrag, de woedende klik, het agressieve bericht in de chat, is een limbische reactie op een gepercipieerde bedreiging, geen rationele beslissing.
+Je kunt even je schouders ontspannen en rustig ademhalen. Stem dat moment af op de klok. Je hoeft geen ritme te volgen dat je hindert en niet vóór elke beslissing een vaste tijd te wachten.
 
-## Waarom schaken bijzonder vatbaar is voor woede
+Woede verklaart soms een impuls; ze maakt beledigingen of agressieve gebaren niet onvermijdelijk. Online sluit je de chat als die je in een conflict trekt. In een toernooi leg je een reglementsprobleem voor aan de wedstrijdleider.
 
-Verschillende specifieke kenmerken van schaken versterken de emotionele reactie op een nederlaag.
+## Na de partij
 
-### De afwezigheid van toeval en de volledige verantwoordelijkheid
+Wil je opnieuw spelen, vraag je dan af of je echt voor deze nieuwe partij kiest of alleen de uitslag wilt uitwissen. Een pauze kan je tijd geven om te beslissen. Hoelang die duurt hangt van jou af, zonder algemeen voorschrift van vijf minuten.
 
-In veel competitieve spellen kan een nederlaag aan het toeval worden toegeschreven. Bij schaken is er geen excuus. Elke zet is een bewuste beslissing. Een nederlaag betekent dat je minder goed hebt gespeeld, punt. Deze afwezigheid van een externe zondebok maakt een nederlaag bijzonder moeilijk te accepteren voor persoonlijkheden die ego-bescherming nodig hebben.
+Noteer als je weer gaat analyseren de aanleiding en de reactie, zonder een diagnose te stellen. "Ik speelde te snel nadat ik een stuk verloor" is een waarneming; "mijn brein kan niet tegen onrecht" is een veel ruimere interpretatie.
 
-Woede wordt dan een beschermingsmechanisme: "De stelling was oneerlijk", "Hij speelde een geluksschot", "De opening is waardeloos" zijn allemaal verhalen die de verantwoordelijkheid externaliseren. Ze komen niet overeen met de werkelijkheid, maar ze beschermen het zelfbeeld tijdelijk.
+Kies dan één beperkte verandering: stoppen na een opkomende woede, de analyse uitstellen of werken aan de stelling die je niet begreep. [Pauzes](/nl/blog/voordelen-van-pauzes-bij-schaken/) en [tijdbeheer](/nl/blog/tijdbeheer-schaakklok/) kunnen helpen om weer te beginnen.
 
-### Verspilde inspanning en de frustratie van de voorbereiding
+Gaan je reacties regelmatig ten koste van je relaties of je dagelijks leven, behandel ze dan niet alleen als een zwakte in je schaakspel. Ze verdienen een gesprek en passende begeleiding.
 
-Een nederlaag na 40 zetten goed te hebben gespeeld, verpest door een onverklaarbare blunder op zet 41, is bijzonder pijnlijk. Het brein heeft een kostbare hulpbron geïnvesteerd (de cognitieve inspanning) en ervaart het resultaat als diefstal: al die inspanning voor niets.
+## Beschrijf wat er gebeurde in plaats van jezelf een etiket te geven
 
-[Frustratie](https://nl.wikipedia.org/wiki/Frustratie), gedefinieerd in de psychologie als de emotionele reactie op de blokkering van een gewaardeerd doel, is een krachtige trigger voor woede volgens de frustratie-agressietheorie van Dollard en Miller. Hoe meer het doel gewaardeerd wordt (deze partij winnen, je rangschikking behouden, deze specifieke tegenstander verslaan), hoe intenser de frustratie om het niet te bereiken.
+Wil je **je eigen ervaring** begrijpen, houd dan vier dingen uit elkaar: wat er gebeurde, wat je eruit besloot, wat je voelde en wat je deed. **Fictief voorbeeld:** je verliest een paard; je denkt "ik ben belachelijk"; je voelt woede; je valt meteen aan zonder naar de dreiging van je tegenstander te kijken. Het verloren paard is een feit uit de partij. Het oordeel over jezelf is een interpretatie. De overhaaste zet is gedrag waar je op kunt terugkomen.
 
-### Het gevoel van onrechtvaardigheid
+Door dit te scheiden verdwijnt de emotie niet. Je ziet wel meerdere dingen waaraan je kunt werken: de fout beter begrijpen, het oordeel herzien, gedrag vermijden waar je spijt van krijgt. Dezelfde nederlaag kan ook verdriet, opluchting of nauwelijks een reactie oproepen. Je hoeft je niet in alle voorbeelden te herkennen om een serieuze speler te zijn.
 
-"Slechte zetten die werken" zijn een bijzondere bron van woede bij schaken. De tegenstander speelt een theoretisch slechte zet, maar je bestraft hem niet correct en hij wint. Je brein registreert dit als diepe onrechtvaardigheid: goed spel had beloond moeten worden.
+## Wat anders beoordelen aan het bord kan betekenen
 
-Onderzoek in de sociale neurowetenschappen heeft aangetoond dat het gevoel van onrechtvaardigheid hetzelfde circuit activeert als fysieke pijn: de anterieure insula en de anterieure cingulate cortex. De pijn van onrecht is neuraal reëel.
+In het [oorspronkelijke experiment van Gross](https://sanlab.psych.ucla.edu/wp-content/uploads/sites/31/2016/03/Gross_JPSP_1998.pdf) krijgen deelnemers verschillende instructies bij een film die walging opwekt. Herbeoordelen verandert hoe je de inhoud bekijkt; onderdrukken is er vooral op gericht de reactie niet te laten zien. De resultaten gelden voor die experimentele situatie en voor meerdere kanten van de emotionele reactie.
 
-## Het venster van 90 seconden
+Voor een partij kan een herbeoordeling zijn: "deze zet heeft mijn stelling verslechterd; ik kan nog bekijken wat er overblijft". Dat is geloofwaardiger dan "deze blunder is geweldig". Je erkent het probleem zonder er een vonnis over je waarde van te maken. Het is een **praktisch voorstel**, geen zin waarvan is aangetoond dat hij bij alle spelers werkt.
 
-[Jill Bolte Taylor](https://nl.wikipedia.org/wiki/Jill_Bolte_Taylor), neurowetenschapper en auteur van *My Stroke of Insight*, populariseerde een belangrijk resultaat over de duur van de emotionele reactie. Eenmaal getriggerd, duurt de neurochemische golf van woede (adrenaline, cortisol, noradrenaline) ongeveer 90 seconden in het lichaam. Na deze periode, als je de reactie niet voedt met je gedachten, neemt de emotionele intensiteit op natuurlijke wijze af.
+Er zijn ook situaties waarin het probleem niet je interpretatie is: je wordt beledigd, iemand gedraagt zich respectloos of er is een reglementskwestie. Jezelf beheersen betekent niet dat je alles accepteert. Misbruik melden bij het platform of de wedstrijdleider roepen kan het juiste antwoord zijn. Maak onderscheid tussen een tegenstander die volgens de regels van je fout profiteert en gedrag dat echt niet kan.
 
-Dit venster van 90 seconden is cruciaal voor de schaker. Na een blunder zijn de eerste 90 seconden de gevarenzone van de ragequit. Het is het venster waarin de amygdala de controle heeft en waarin de genomen beslissingen het minst rationeel zijn.
+## Een korte aanpak als de partij doorgaat
 
-De praktische strategie is eenvoudig: geen belangrijke beslissing nemen binnen deze 90 seconden. Het tabblad niet sluiten, geen bericht in de chat sturen, de volgende zet niet zonder na te denken spelen. De neurochemische golf laten voorbijgaan voordat je de cognitieve controle hervat.
+Je eerste taak is een reglementaire, gecontroleerde beslissing binnen de beschikbare tijd. Een voorgestelde routine past in drie vragen: "wat is er het laatst veranderd?", "wat dreigt er onmiddellijk?" en "welke zetten zijn nog verdedigbaar?". Houd haar kort genoeg voor je speeltempo. Een lang pauzeritueel met drie seconden op de klok werkt tegen je.
 
-## Het profiel van de speler met ragequit-risico
+Zoek na het verlies van een stuk niet alleen naar een spectaculaire aanval om de fout uit te wissen. Er kan een actieve verdediging, een gunstige ruil of een matdreiging zijn; je moet die wel in de stelling aantonen. Omgekeerd bewijst het geen vechtlust als je werktuiglijk alle resterende zetten speelt. Je kunt een objectief hopeloze partij opgeven zonder dat het een ragequit is.
 
-Onderzoek in de sportpsychologie heeft persoonlijke factoren geïdentificeerd die het risico op woede-reacties in competitie verhogen:
+Het doel is dus niet tot elke prijs doorgaan en ook niet stoppen bij de eerste emotie. Je wilt je gedrag kunnen kiezen. Bij een heftige lichamelijke reactie kun je gewoon weer op je omgeving letten en rustig ademhalen, zonder opgelegde oefening en zonder belofte van een onmiddellijke biologische verandering.
 
-**Ego-oriëntatie** in plaats van meesterschapsoriëntatie. Spelers wiens hoofddoel is "de anderen te verslaan" en hun rangschikking te beschermen, reageren heftiger op nederlagen dan degenen wier doel is "leren en vorderen".
+## Beslis of je verdergaat
 
-**Identiteitsrigiditeit rond de Elo-rangschikking**. Zoals elders op deze blog besproken, wanneer [de Elo een identiteit wordt](/nl/blog/elo-zelfbeeld-schaken/), is elk verlies een existentiële bedreiging in plaats van informatie. De existentiële bedreiging activeert de amygdala sterker.
+Na de partij helpt deze vraag: "als de punten niet veranderden, zou ik dan nu nog willen spelen?" Het is geen gevalideerde test. Ze helpt onderscheid te maken tussen zin in een nieuwe partij en alleen de wens om de vorige uitslag ongedaan te maken.
 
-**Perfectionisme** gecombineerd met een lage tolerantie voor fouten. Perfectionisten lijden bijzonder onder blunders, omdat elke fout een schending van hun interne standaard vormt.
+Je kunt ook nagaan of je nog een nederlaag zou kunnen aanvaarden zonder je plan meteen om te gooien. Wil je alleen nog je rating terug, stop dan of doe iets anders, al naargelang wat je helpt. Na hoeveel nederlagen je stopt blijft een persoonlijke keuze, geen psychologische constante.
 
-**Slaaptekort en vermoeidheid**. De prefrontale cortex, verantwoordelijk voor [emotionele regulatie](/nl/blog/emotionele-intelligentie-bij-schaken/), is bijzonder gevoelig voor vermoeidheid. Een vermoeide speler is neuraal minder in staat zijn emoties te reguleren, zelfs met dezelfde bewuste motivatie om dat te doen.
-
-## Concrete regulatietechnieken
-
-Woederegulatie bij schaken is geen aangeboren talent. Het is een vaardigheid die je leert en traint, precies zoals tactiek of openingstheorie.
-
-**Gecontroleerde ademhaling.** Technieken van langzame ademhaling (4 seconden inademen, 6 seconden uitademen) activeren het parasympathische zenuwstelsel en verminderen de activering van de amygdala binnen enkele seconden. Ze worden gebruikt door topatleten in veel sporten om momenten van intense druk te beheersen.
-
-**Cognitieve herkadering.** Bewust de betekenis veranderen die aan de gebeurtenis wordt toegekend: in plaats van "ik heb een belangrijke partij verloren door een domme blunder", kies je "ik heb waardevolle informatie over de omstandigheden waarin ik blunder". Deze verandering in kadering is geen naïef positief denken: ze is gebaseerd op cognitieve gedragstherapie en heeft meetbare effecten op de emotionele reactie.
-
-**De regel van 5 minuten.** Analyseer de partij niet en bekijk de evaluatie van de engine niet binnen de 5 minuten na een frustrerende nederlaag. Laat de emotionele toestand stabiliseren voordat je het analytische redeneren aangaat. Analyseren in een staat van woede is bevooroordeeld en weinig productief.
-
-**Persoonlijke triggers identificeren.** Elke speler heeft specifieke "triggers" die zijn woede gemakkelijker opwekken. Ze documenteren (na koele analyse) maakt het mogelijk ze te anticiperen en een andere reactie voor te bereiden.
-
-## De ragequit als signaal: wat het over jou onthult
-
-Woede bij schaken is niet alleen een probleem om te beheersen. Het is ook informatie. Het onthult nauwkeurig de wrijvingspunten tussen je verwachtingen en de realiteit van het spel.
-
-Als je systematisch ragequit na blunders in tijdnood, is de informatie: je hebt een tijdbeheersprobleem gekoppeld aan angst, niet alleen aan berekening. Als je ragequit na nederlagen tegen "zwakkere" spelers dan jij, is de informatie: je ego is op ongezonde wijze geïnvesteerd in de relatieve rangschikking. Als je ragequit na "incorrecte" offers van de tegenstander die werken, is de informatie: je hebt moeite met onzekerheid en onvoorspelbaarheid.
-
-[Mark Dvoretsky](https://nl.wikipedia.org/wiki/Mark_Dvoretski) zei dat de analyse na de partij de emotionele toestand op het moment van elke fout moest omvatten. Woede is een emotionele toestand die karakteristieke fouten produceert. Ze identificeren betekent jezelf een concreet trainingsplan geven.
-
-**Na het lezen:** wacht na je volgende frustrerende nederlaag **vijf minuten** voor de engine; noteer **één** trigger ("tijdnood", "vreemde zet", "zwakkere tegenstander") voor je persoonlijke protocol.
+Bewaar als je bent afgekoeld één situatie om opnieuw te bekijken: de fout waarmee het begon of de eerste impulsieve zet daarna. Controleer haar met varianten. Je kunt boos zijn geweest en toch goede zetten hebben gevonden; je kunt rustig zijn geweest en je hebben vergist. Zo vervang je je schaakanalyse niet door een moreel oordeel over je emoties.
 
 ## Wat een tegenstander van je vertrek merkt
 
@@ -107,4 +96,18 @@ Stel je twee verloren stellingen voor. Op het eerste bord geef je op, sluit je h
 
 Gebruik daarna de zettenlijst als geheugensteun. Welke zet ging direct vooraf aan de neiging om weg te klikken? Had je de fout zelf al gezien of zag je hem pas toen de tegenstander reageerde? Twee ogenschijnlijk identieke nederlagen kunnen zo verschillende aanleidingen hebben. Je kunt de volgende dag één daarvan opzetten en het alternatief rustig uitspelen. Daar heb je meer aan dan aan een geforceerde revanche vijf seconden na het verlies.
 
----
+## Een revanche die je kunt weigeren zonder te verdwijnen
+
+Een onbekende tegenstander neemt het stuk dat je weggeeft en wint zonder moeite. Het eindscherm toont tegelijk de uitslag, de verandering van je rating, de analyseknop en een verzoek om revanche. Je kunt je ergeren aan de uitslag en nieuwsgierig zijn naar het verlies van je stuk. Wil je dat tweede voorrang geven, dan is één eenvoudige handeling genoeg: bewaar de stelling of de link naar de partij voordat je een nieuwe ontmoeting kiest.
+
+Stel dat dit met een vriend van de club gebeurt. Je sluit het venster zonder te antwoorden en slaat daarna de volgende clubavond over omdat het contact ongemakkelijk is geworden. Een bericht van twee regels kan het misverstand voorkomen: "Ik stop voor vanavond. Morgen wil ik graag de zet terugzien waarbij ik mijn paard liet instaan." Je zegt dat de avond voorbij is en wat de ander later kan doen. Zo houd je de relatie goed, ook al ben je nog niet tevreden over je partij.
+
+Onderscheid de volgende dag de twee momenten die je kunt analyseren. Stond het paard al aangevallen toen je het verplaatste, of verloor je het door een tussenschaak? Dat zijn twee verschillende oefeningen. Kijk pas daarna naar wat er op het eindscherm gebeurde. Had je al een tweede partij gepland voordat je aan de eerste begon? Zou je er na een overwinning ook om hebben gevraagd? Wilde je alleen opnieuw spelen om de laatst getoonde uitslag te veranderen, dan kon een revanche dat niet waarmaken: de nederlaag blijft in je geschiedenis staan.
+
+Je hoeft niet na elke sessie een schriftelijke balans te maken. Voor deze partij kan het genoeg zijn het bestand "paard, tussenschaak controleren" te noemen. De volgende avond begint dan met een vraag die je zelf hebt gekozen. Je partner weet dat de oplossing morgen welkom is, of kan wachten tot jullie aan hetzelfde bord zitten. Van haast een concrete afspraak maken kun je zelf, hoe sterk het gevoel die avond ook is.
+
+Zet het stuk eerst terug op zijn beginveld als je het bestand weer opent, zodat je opnieuw ervaart wat er moeilijk was aan de zet.
+
+## Bronnen
+
+- Gross, J. J. (1998), "Antecedent- and response-focused emotion regulation: divergent consequences for experience, expression, and physiology", *Journal of Personality and Social Psychology*, 74(1), 224-237. [Oorspronkelijke samenvatting](https://pubmed.ncbi.nlm.nih.gov/9457784/?dopt=Abstract), DOI: 10.1037/0022-3514.74.1.224.
