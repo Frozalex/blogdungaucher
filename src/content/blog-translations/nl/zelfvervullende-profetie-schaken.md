@@ -110,7 +110,7 @@ Pas Raudenbush's moderator toe op jouw geval.
 
 Welke onafhankelijke informatie heb je over je werkelijke niveau in eindspelen?
 
-Bijna geen. Je hebt herinneringen, en we zagen in ons artikel over [valse herinneringen bij schaken](/nl/blog/valse-herinneringen-schaken/) wat die waard zijn. Je hebt een paar opvallende nederlagen, geselecteerd om hun memorabele karakter in plaats van representativiteit, wat neerkomt op [survivorship bias](/nl/blog/survivorship-bias-schaken/) toegepast op je eigen geheugen.
+Bijna geen. Je hebt herinneringen, en we zagen in ons artikel over [valse herinneringen bij schaken](/nl/blog/valse-herinneringen-schaken/) wat die waard zijn. Je hebt een paar opvallende nederlagen, geselecteerd om hun memorabele karakter in plaats van representativiteit, wat neerkomt op [survivorship bias](/nl/blog/overlevendenvooroordeel-schaken/) toegepast op je eigen geheugen.
 
 Wat je niet hebt, is het cijfer.
 
@@ -140,7 +140,7 @@ De meest verraderlijke, omdat ze geen enkel gedrag verandert, alleen de lezing v
 
 Je verliest een eindspel: dat bevestigt. Je wint een eindspel: de tegenstander speelde slecht, of je had geluk. Geen enkel gegeven kan de overtuiging tegenspreken, want de selectie gebeurt al bij binnenkomst.
 
-Dat is [bevestigingsbias](/nl/blog/bevestigingsbias-schaken/) toegepast op jezelf, en dat maakt de beleefde ervaring zo weinig informatief.
+Dat is [bevestigingsbias](/nl/blog/bevestigingsvooroordeel-schaken/) toegepast op jezelf, en dat maakt de beleefde ervaring zo weinig informatief.
 
 ## De omgekeerde versie bestaat ook
 
@@ -186,7 +186,7 @@ Een overtuiging geformuleerd als identiteit is onaantastbaar. Geformuleerd als m
 
 ### 5. Dwing jezelf het vermeden gebied op
 
-Dertig partijen waarin je de structuur die je vreest niet ontvlucht. Het doel is niet winnen, het is **gegevens produceren** in een zone waarin je er nooit hebt geproduceerd. Hetzelfde principe als het leren van controle beschreven in ons artikel over [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-schaken/).
+Dertig partijen waarin je de structuur die je vreest niet ontvlucht. Het doel is niet winnen, het is **gegevens produceren** in een zone waarin je er nooit hebt geproduceerd. Hetzelfde principe als het leren van controle beschreven in ons artikel over [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-bij-schaken/).
 
 ## Wat je moet onthouden
 
@@ -202,7 +202,7 @@ Dat is precies de situatie van je overtuigingen over je eigen spel. Ze houden ni
 
 ---
 
-*Dit artikel maakt deel uit van een serie over toegepaste psychologie bij schaken. Zie ook [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-schaken/), [het Barnum-effect bij schaken](/nl/blog/barnum-effect-schaken/) en [het placebo-effect bij schaken](/nl/blog/placebo-effect-schaken/).*
+*Dit artikel maakt deel uit van een serie over toegepaste psychologie bij schaken. Zie ook [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-bij-schaken/), [het Barnum-effect bij schaken](/nl/blog/barnum-effect-schaken/) en [het placebo-effect bij schaken](/nl/blog/placebo-effect-schaken/).*
 
 ## Bronnen en referenties
 

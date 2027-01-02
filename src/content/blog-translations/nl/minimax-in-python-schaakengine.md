@@ -49,7 +49,7 @@ Het probleem is niet zijn evaluatie. Het probleem is dat hij niet kijkt naar wat
 
 ## De aanname die alles verandert
 
-Het idee achter [minimax](/nl/blog/minimax-in-het-schaken/) past in één zin: de beste zet is die welke, **ervan uitgaande dat de tegenstander zo goed mogelijk antwoordt**, leidt naar de beste bereikbare stelling.
+Het idee achter [minimax](/nl/blog/minimax-schaken/) past in één zin: de beste zet is die welke, **ervan uitgaande dat de tegenstander zo goed mogelijk antwoordt**, leidt naar de beste bereikbare stelling.
 
 Deze aanname is niet onschuldig. Ze is zelfs onjuist in de praktijk, aangezien de tegenstander zelden perfect speelt. Maar het is de enige veilige aanname: een engine die uitgaat van een zwakke tegenstander bouwt vallen die alleen werken als de tegenstander erin trapt, en wordt afgestraft zodra hij tegen iemand correct speelt.
 

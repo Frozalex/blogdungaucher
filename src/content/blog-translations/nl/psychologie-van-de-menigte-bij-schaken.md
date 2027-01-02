@@ -53,7 +53,7 @@ En dat is precies het tegenovergestelde van alles wat de psychologie van de meni
 
 Een anti-menigte. Die toch op je inwerkt, en meetbaar.
 
-Drie artikelen in deze reeks hebben al aspecten hiervan verkend: [conformisme](/nl/blog/conformisme-bij-schaken/), [gehoorzaamheid aan autoriteit](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/) en [het omstandereffect](/nl/blog/omstandereffect-bij-schaken/). Het gaat hier om het algemene kader neer te zetten, en te tonen dat het beroemdste kader het verkeerde is.
+Drie artikelen in deze reeks hebben al aspecten hiervan verkend: [conformisme](/nl/blog/conformisme-schaken/), [gehoorzaamheid aan autoriteit](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/) en [het omstandereffect](/nl/blog/omstandereffect-schaken/). Het gaat hier om het algemene kader neer te zetten, en te tonen dat het beroemdste kader het verkeerde is.
 
 ## Le Bon, 1895
 
@@ -223,7 +223,7 @@ De meest voorkomende verwarring bestaat erin een gehoorzaamheidsprobleem te beha
 
 **Automatiseer wat bestand moet zijn tegen het publiek.** Dit is het directe gevolg van het model van Zajonc, en het meest bruikbare. Aangezien de aanwezigheid van anderen de dominante reacties bevordert, is de enige bescherming ervoor te zorgen dat je dominante reacties goed zijn. De eindspeltechnieken, de tactische motieven en de eerste zetten van je repertoire moeten zo overleerd worden dat ze automatisch zijn. Wat automatisch is, verbetert onder publiek; wat wankel is, stort in.
 
-**Train in de omstandigheden van de prestatie.** Een speler die alleen online werkt, alleen, bereidt zijn reacties voor in een context zonder activatie. Regelmatig in fysieke aanwezigheid spelen is niet alleen een kwestie van plezier: het is wat je repertoire beschikbaar maakt in de omstandigheden waarin het van dienst zal zijn. Het fenomeen van contextafhankelijkheid, beschreven in ons artikel over [klassieke conditionering bij schaken](/nl/blog/klassieke-conditionering-bij-schaken/), gaat in dezelfde richting.
+**Train in de omstandigheden van de prestatie.** Een speler die alleen online werkt, alleen, bereidt zijn reacties voor in een context zonder activatie. Regelmatig in fysieke aanwezigheid spelen is niet alleen een kwestie van plezier: het is wat je repertoire beschikbaar maakt in de omstandigheden waarin het van dienst zal zijn. Het fenomeen van contextafhankelijkheid, beschreven in ons artikel over [klassieke conditionering bij schaken](/nl/blog/klassieke-conditionering-schaken/), gaat in dezelfde richting.
 
 **Vertraag bewust in nieuwe stellingen.** Activatie versnelt en duwt naar de meest beschikbare reactie. Dat is nuttig in het bekende en gevaarlijk in het onbekende. Een mechanische regel, zoals een pauze inlassen zodra de stelling het vertrouwde terrein verlaat, werkt tegen dit effect zonder koelbloedigheid te vereisen.
 
@@ -243,7 +243,7 @@ Vandaar de paradox van de toernooizaal, een systeem ontworpen om elk menigte-eff
 
 ---
 
-*Dit artikel maakt deel uit van een reeks gewijd aan toegepaste psychologie bij schaken. Zie [conformisme bij schaken](/nl/blog/conformisme-bij-schaken/), [gehoorzaamheid aan autoriteit bij schaken](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/) en [het omstandereffect bij schaken](/nl/blog/omstandereffect-bij-schaken/). Zie [de volledige index van de reeks](/nl/series/psychologie/).*
+*Dit artikel maakt deel uit van een reeks gewijd aan toegepaste psychologie bij schaken. Zie [conformisme bij schaken](/nl/blog/conformisme-schaken/), [gehoorzaamheid aan autoriteit bij schaken](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/) en [het omstandereffect bij schaken](/nl/blog/omstandereffect-schaken/).*
 
 ## Bronnen
 

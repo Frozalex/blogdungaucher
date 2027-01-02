@@ -89,7 +89,7 @@ Pas nu dit raster toe op de Elo-rating, en het resultaat is genuanceerder dan ve
 
 **Ze is eendimensionaal.** In een professionele omgeving kan je een lagere rang hebben maar meer gewaardeerd worden, technisch competenter zijn, langer in dienst zijn. Bij schaken is er maar één as.
 
-**Ze is permanent.** Geen tussenseizoen, zoals beschreven in ons artikel over [sociale vergelijking bij schaken](/nl/blog/sociale-vergelijking-bij-schaken/).
+**Ze is permanent.** Geen tussenseizoen, zoals beschreven in ons artikel over [sociale vergelijking bij schaken](/nl/blog/sociale-vergelijking-schaken/).
 
 **En ze is instabiel in de zin van Sapolsky.** De rang beweegt elke week, wat precies de voorwaarde is waarbij hiërarchische stress het hoogst is, ook voor degenen die bovenaan staan.
 
@@ -115,7 +115,7 @@ De Elo-rating verbiedt deze uitweg. Hij is **berekend, transparant, verdiend en 
 
 Het is een opmerkelijk rechtvaardige hiërarchie. En precies daarom weegt ze.
 
-Een onrechtvaardige rang wijst naar het systeem. Een rechtvaardige rang wijst volledig naar jezelf. Dat maakt de glijbaan van het getal naar de identiteit zo gemakkelijk, een mechanisme behandeld in ons artikel over [Elo en zelfvertrouwen](/nl/blog/schaken-zelfvertrouwen-elo/).
+Een onrechtvaardige rang wijst naar het systeem. Een rechtvaardige rang wijst volledig naar jezelf. Dat maakt de glijbaan van het getal naar de identiteit zo gemakkelijk, een mechanisme behandeld in ons artikel over [Elo en zelfvertrouwen](/nl/blog/elo-zelfbeeld-schaken/).
 
 ## Status in de werkelijke wereld van schaken
 
@@ -135,7 +135,7 @@ Drie observaties die het raster verheldert.
 
 **Cultiveer een tweede as.** Arbitreren, coachen, organiseren, animeren. Deze rollen produceren een status die niet afhangt van het getal, wat de afhankelijkheid van één enkele instabiele as vermindert.
 
-**Wees voorzichtig in periodes van instabiliteit.** Het resultaat van Sapolsky verdient serieus genomen te worden: het is wanneer de rang op het spel staat dat de last maximaal is, ook bovenaan. Een periode van sterke ratingschommeling is een moment waarop het verminderen van de competitieve last zin heeft, zoals ons artikel over [chronische stress bij schaken](/nl/blog/chronische-stress-bij-schaken/) uitlegt.
+**Wees voorzichtig in periodes van instabiliteit.** Het resultaat van Sapolsky verdient serieus genomen te worden: het is wanneer de rang op het spel staat dat de last maximaal is, ook bovenaan. Een periode van sterke ratingschommeling is een moment waarop het verminderen van de competitieve last zin heeft, zoals ons artikel over [chronische stress bij schaken](/nl/blog/chronische-stress-schaken/) uitlegt.
 
 ## Wat te onthouden
 
@@ -151,7 +151,7 @@ Er blijft een last die eigen is aan haar, en die de prijs is van haar kwaliteit.
 
 ---
 
-*Dit artikel maakt deel uit van een reeks over toegepaste psychologie bij schaken. Zie ook [Elo en zelfvertrouwen](/nl/blog/schaken-zelfvertrouwen-elo/), [sociale vergelijking bij schaken](/nl/blog/sociale-vergelijking-bij-schaken/) en [chronische stress bij schaken](/nl/blog/chronische-stress-bij-schaken/).*
+*Dit artikel maakt deel uit van een reeks over toegepaste psychologie bij schaken. Zie ook [Elo en zelfvertrouwen](/nl/blog/elo-zelfbeeld-schaken/), [sociale vergelijking bij schaken](/nl/blog/sociale-vergelijking-schaken/) en [chronische stress bij schaken](/nl/blog/chronische-stress-schaken/).*
 
 Een oefening voor een teamleider: leg twee anonieme partijen op tafel en laat het team per partij één sterke beslissing aanwijzen. Geef pas daarna bordnummer en rating van de spelers. Verandert het oordeel, vraag dan welke concrete zet dat verschil rechtvaardigt. De reactie maakt zichtbaar wanneer een rangorde helpt om achtergrond te geven en wanneer ze de inhoudelijke bespreking voortijdig afsluit. Het mooie is dat ook een invaller aan bord acht met deze methode een beslissend idee kan hebben ingebracht.
 

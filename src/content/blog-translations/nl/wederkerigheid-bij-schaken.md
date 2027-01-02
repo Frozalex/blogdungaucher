@@ -103,7 +103,7 @@ Meestal geeft de sterkere speler meer: hij ziet meer dingen, hij legt uit, hij c
 
 Dat creëert een **diffuse verplichting**, nooit uitgesproken, en die reële effecten produceert in clubs.
 
-**Sommige spelers vragen nooit om analyse.** Niet uit verlegenheid, maar omdat ze de schuld waarnemen en niet zien hoe ze die kunnen terugbetalen. Dit is een aanzienlijk verlies, aangezien analyse door een sterkere speler verreweg de rijkste beschikbare feedback is, zoals ons artikel over [je partijen analyseren](/nl/blog/je-partijen-analyseren/) in herinnering brengt.
+**Sommige spelers vragen nooit om analyse.** Niet uit verlegenheid, maar omdat ze de schuld waarnemen en niet zien hoe ze die kunnen terugbetalen. Dit is een aanzienlijk verlies, aangezien analyse door een sterkere speler verreweg de rijkste beschikbare feedback is, zoals ons artikel over [je partijen analyseren](/nl/blog/schaakpartijen-analyseren/) in herinnering brengt.
 
 **Anderen betalen terug in sociale munt.** Bewondering, eerbetoon, systematische acceptatie van meningen. Wat een probleem oplevert: de schuld wordt dan terugbetaald door **af te zien van tegenspreken**, wat een deel van de waarde van de analyse leegzuigt en de weg bereidt voor de mechanismen beschreven in ons artikel over [gehoorzaamheid aan autoriteit bij schaken](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/).
 
@@ -115,7 +115,7 @@ Ze bestaan, en ze zijn reëel.
 
 Een per ongeluk gespeelde zet teruggeven wanneer het reglement het niet verplicht. Een remise uit hoffelijkheid accepteren nadat je er zelf een hebt gekregen onder dezelfde omstandigheden. Een verkeerd ingedrukte klok toegeven.
 
-Deze gebaren creëren een verwachting van wederkerigheid. Wat perfect gezond is tussen spelers van goede wil, en manipuleerbaar in het tegenovergestelde geval, zoals beschreven in ons artikel over [emotionele manipulatie bij schaken](/nl/blog/emotionele-manipulatie-bij-schaken/).
+Deze gebaren creëren een verwachting van wederkerigheid. Wat perfect gezond is tussen spelers van goede wil, en manipuleerbaar in het tegenovergestelde geval, zoals beschreven in ons artikel over [emotionele manipulatie bij schaken](/nl/blog/emotionele-manipulatie-schaken/).
 
 Het duidelijkste geval blijft het remise-aanbod: een remise accepteren die je niet zou moeten accepteren omdat de tegenstander toeschietelijk was op iets anders, is een verkapte schuldaflossing vermomd als schaakbeslissing.
 

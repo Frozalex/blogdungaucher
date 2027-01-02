@@ -71,7 +71,7 @@ Het is dus niet het niveau van beschikbaarheid dat telt. Het is **de richting va
 
 Dit resultaat koppelt schaarste direct aan een mechanisme dat al eerder in deze reeks behandeld is.
 
-Een mogelijkheid die verdwijnt, is niet simpelweg een onbeschikbare optie: het is een **verlies**. En de asymmetrie tussen verliezen en winsten, beschreven in ons artikel over [verliesaversie bij schaken](/nl/blog/verliesaversie-bij-schaken/), doet de rest.
+Een mogelijkheid die verdwijnt, is niet simpelweg een onbeschikbare optie: het is een **verlies**. En de asymmetrie tussen verliezen en winsten, beschreven in ons artikel over [verliesaversie bij schaken](/nl/blog/verliesaversie-schaken/), doet de rest.
 
 Vandaar een onmiddellijk praktisch gevolg: een aftelklok is effectiever dan een vermelding van beperkte voorraad, omdat hij het verdwijnen in beweging zet voor de ogen van de koper.
 
@@ -113,7 +113,7 @@ Het is dezelfde verwarring als die beschreven voor materiaal in ons artikel over
 
 En de kosten zijn dubbel. De slecht verdeelde tijd, maar ook de aandacht verbruikt door het bewaken van de hulpbron, onttrokken aan de berekening zelf.
 
-Ons artikel over [tijdbeheer bij schaken](/nl/blog/schaken-tijdbeheer/) behandelt de technische kant van deze kwestie. Wat ons hier bezighoudt, is het psychologische mechanisme dat eraan ten grondslag ligt, en het is identiek aan dat van de potten.
+Ons artikel over [tijdbeheer bij schaken](/nl/blog/tijdbeheer-schaakklok/) behandelt de technische kant van deze kwestie. Wat ons hier bezighoudt, is het psychologische mechanisme dat eraan ten grondslag ligt, en het is identiek aan dat van de potten.
 
 ### Schaarste als wapen
 
@@ -121,7 +121,7 @@ Een direct gevolg, en het wordt bewust gebruikt door veel spelers.
 
 Snel spelen wanneer de tegenstander in tijdnood zit, verandert de stelling niet. Het versnelt het schaarser worden van een hulpbron waarvan de waargenomen waarde al aan het stijgen is. Dit is volkomen legitiem psychologisch spel, aangezien de klok deel uitmaakt van het spel, en het is verschrikkelijk effectief.
 
-Te onderscheiden van wat er buiten het bord gebeurt, behandeld in ons artikel over [emotionele manipulatie bij schaken](/nl/blog/emotionele-manipulatie-bij-schaken/).
+Te onderscheiden van wat er buiten het bord gebeurt, behandeld in ons artikel over [emotionele manipulatie bij schaken](/nl/blog/emotionele-manipulatie-schaken/).
 
 ## Het derde terrein: de schaarste van openingen
 

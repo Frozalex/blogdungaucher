@@ -85,7 +85,7 @@ Bij schaken draait deze machine op twee momenten, met twee verschillende kosten.
 
 ### Tijdens de partij: een elders bepaalde zet rechtvaardigen
 
-Een ervaren speler kiest zijn zetten niet door uitputtende berekening. Hij neemt waar. Patroonherkenning, beschreven in ons artikel over [partijen uit het hoofd leren bij schaken](/nl/blog/partijen-uit-het-hoofd-leren-schaken/), stelt een klein aantal kandidaatzetten voor **vóór** enige redenering.
+Een ervaren speler kiest zijn zetten niet door uitputtende berekening. Hij neemt waar. Patroonherkenning, beschreven in ons artikel over [partijen uit het hoofd leren bij schaken](/nl/blog/schaakpartijen-memoriseren/), stelt een klein aantal kandidaatzetten voor **vóór** enige redenering.
 
 De berekening volgt daarna, en de werkelijke rol ervan is dubbelzinnig. Controleert ze de zet, of rechtvaardigt ze hem?
 

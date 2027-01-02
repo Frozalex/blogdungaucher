@@ -108,7 +108,7 @@ De normale schommelingen van een rangschikking, bij een gebruikelijk aantal part
 
 De dagelijkse weergave nodigt echter uit om elke schommeling te interpreteren. Een speler die zijn rangschikking na elke partij raadpleegt, besteedt het grootste deel van zijn tijd aan het interpreteren van ruis, met de bijbehorende emotionele effecten.
 
-Dit maakt de rangschikking ook onbruikbaar als leersignaal, om de redenen die worden uitgewerkt in ons artikel over [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-schaken/): te traag, te ruizig, niet toe te schrijven. De schaakomgeving verschilt hierin duidelijk van de meeste omgevingen waar de vergelijking zich langzaam opbouwt in plaats van continu te worden weergegeven.
+Dit maakt de rangschikking ook onbruikbaar als leersignaal, om de redenen die worden uitgewerkt in ons artikel over [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-bij-schaken/): te traag, te ruizig, niet toe te schrijven. De schaakomgeving verschilt hierin duidelijk van de meeste omgevingen waar de vergelijking zich langzaam opbouwt in plaats van continu te worden weergegeven.
 
 ### De laterale vergelijking, de pijnlijkste
 
@@ -164,7 +164,7 @@ De uitweg is niet de rangschikking negeren, wat zou neerkomen op het opgeven van
 
 ---
 
-*Dit artikel maakt deel uit van een reeks over toegepaste psychologie bij schaken. Zie ook [Elo en zelfbeeld](/nl/blog/elo-zelfbeeld-schaken/), [het Dunning-Kruger-effect bij schaken](/nl/blog/dunning-kruger-effect-schaken/) en [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-schaken/).*
+*Dit artikel maakt deel uit van een reeks over toegepaste psychologie bij schaken. Zie ook [Elo en zelfbeeld](/nl/blog/elo-zelfbeeld-schaken/), [het Dunning-Kruger-effect bij schaken](/nl/blog/dunning-kruger-effect-schaken/) en [aangeleerde hulpeloosheid bij schaken](/nl/blog/aangeleerde-hulpeloosheid-bij-schaken/).*
 
 ## Bronnen en referenties
 

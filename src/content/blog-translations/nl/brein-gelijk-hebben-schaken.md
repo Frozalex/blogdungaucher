@@ -125,7 +125,7 @@ Hier moet worden herinnerd dat dit model fragiel is: de DSM-5 heeft de schaal va
 
 Het laatste mechanisme is het traagste en waarschijnlijk het beslissendste.
 
-Het [reconstructieve geheugen](/nl/blog/reconstructief-geheugen-schaken/) leest geen opname af: het herbouwt. En Bartlett heeft aangetoond dat deze reconstructie niet willekeurig is: ze normaliseert zich naar het schema van degene die zich herinnert.
+Het [reconstructieve geheugen](/nl/blog/reconstructief-geheugen-bij-schaken/) leest geen opname af: het herbouwt. En Bartlett heeft aangetoond dat deze reconstructie niet willekeurig is: ze normaliseert zich naar het schema van degene die zich herinnert.
 
 Jouw schema is hier het beeld dat je van je spel hebt. Elke keer dat je je een partij herinnert, vervagen de elementen die er niet in passen een beetje. Na enkele jaren beschik je over een opmerkelijk coherent corpus van herinneringen, dat een speler beschrijft die niet bestaat.
 
@@ -143,7 +143,7 @@ Met andere woorden, dit spel produceert voortdurend bewijs dat het beeld dat je 
 
 Dat maakt het een moeilijke activiteit. Dat maakt het ook een instrument. Er zijn maar weinig plekken in een leven waar men zo zuivere informatie over zichzelf ontvangt, en zo vaak.
 
-En daar bevindt zich het echte motief om te spelen, dat deze reeks uiteindelijk heeft vastgesteld zonder ernaar te hebben gezocht: schaken maken je niet intelligenter, zoals onze tekst over [maken schaken je intelligenter](/nl/blog/maken-schaken-je-intelligenter/) laat zien. Ze bereiken iets anders, en zeldzamer. Ze maken zichtbaar hoe je omgaat met wat je tegenspreekt.
+En daar bevindt zich het echte motief om te spelen, dat deze reeks uiteindelijk heeft vastgesteld zonder ernaar te hebben gezocht: schaken maken je niet intelligenter, zoals onze tekst over [maken schaken je intelligenter](/nl/blog/maken-schaken-echt-slimmer/) laat zien. Ze bereiken iets anders, en zeldzamer. Ze maken zichtbaar hoe je omgaat met wat je tegenspreekt.
 
 ## Wat vanzelf naar voren kwam
 
@@ -153,7 +153,7 @@ Elke tekst is onafhankelijk geschreven, met eigen bronnen en eigen terrein. En a
 
 **Schrijf het vooraf.**
 
-Je evaluatie van de stelling voordat je de engine aanzet, tegenover [ankering](/nl/blog/ankervooroordeel-schaken/) en [gehoorzaamheid aan autoriteit](/nl/blog/gehoorzaamheid-aan-autoriteit-schaken/).
+Je evaluatie van de stelling voordat je de engine aanzet, tegenover [ankering](/nl/blog/ankervooroordeel-schaken/) en [gehoorzaamheid aan autoriteit](/nl/blog/gehoorzaamheid-aan-autoriteit-bij-schaken/).
 
 De zetten die je echt hebt overwogen voordat je de analyse start, als antwoord op [valse herinneringen](/nl/blog/valse-herinneringen-schaken/).
 
@@ -163,9 +163,9 @@ Je opgeefcriterium voordat je in een repertoire investeert, als bolwerk tegen re
 
 Je stopregel voordat je begint te spelen, als bolwerk tegen de variabele-ratio-bekrachtiging van [operante conditionering](/nl/blog/operante-conditionering-schaken/).
 
-Wat je denkt dat je zwakte is voordat je je statistieken raadpleegt, als bolwerk tegen de [zelfvervullende voorspelling](/nl/blog/zelfvervullende-voorspelling-schaken/) en het [Barnum-effect](/nl/blog/barnum-effect-schaken/).
+Wat je denkt dat je zwakte is voordat je je statistieken raadpleegt, als bolwerk tegen de [zelfvervullende voorspelling](/nl/blog/zelfvervullende-profetie-schaken/) en het [Barnum-effect](/nl/blog/barnum-effect-schaken/).
 
-De rating die je verwacht voordat je een cursus betaalt, als bolwerk tegen de zeven hefbomen van [overtuiging](/nl/blog/psychologie-overtuiging-schaken/).
+De rating die je verwacht voordat je een cursus betaalt, als bolwerk tegen de zeven hefbomen van [overtuiging](/nl/blog/psychologie-van-overtuiging-bij-schaken/).
 
 Zeven verschillende mechanismen, zeven verschillende literaturen, één enkel tegenmiddel.
 

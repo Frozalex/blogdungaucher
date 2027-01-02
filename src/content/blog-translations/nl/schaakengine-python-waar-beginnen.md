@@ -93,7 +93,7 @@ Een schaakengine, welke dan ook, doet vier dingen. Niets meer.
 
 **3. Een stelling evalueren.** Antwoord geven op de vraag "wie staat beter, en met hoeveel?" zonder ook maar één zet verder te spelen. Het is een heuristiek, nooit een waarheid: de engine telt het materiaal, kijkt waar de stukken staan, en geeft een getal terug.
 
-**4. Zoeken.** De boom van mogelijke zetten verkennen, ervan uitgaande dat de tegenstander goed speelt, om de zet te kiezen die leidt naar de beste bereikbare stelling. Dit is het [minimax](/nl/blog/minimax-in-het-schaken/)-algoritme, en alles wat sindsdien is uitgevonden, bestaat eruit er een minuscuul deel van te verkennen zonder de goede zet onderweg te verliezen.
+**4. Zoeken.** De boom van mogelijke zetten verkennen, ervan uitgaande dat de tegenstander goed speelt, om de zet te kiezen die leidt naar de beste bereikbare stelling. Dit is het [minimax](/nl/blog/minimax-schaken/)-algoritme, en alles wat sindsdien is uitgevonden, bestaat eruit er een minuscuul deel van te verkennen zonder de goede zet onderweg te verliezen.
 
 Aan deze vier organen voegt zich een loodgieterswerk toe: het UCI-protocol, dat ze verbindt met de buitenwereld. Een dertigtal regels, als laatste.
 
@@ -106,7 +106,7 @@ De opdeling van de reeks volgt precies deze volgorde.
 | 3 | 9 tot 11 | De snelheid: dieper zoeken in dezelfde tijd |
 | 4 | 12 | UCI, en de eerlijke meting van de behaalde sterkte |
 
-Het volledige plan, artikel per artikel, staat op de [pagina van de reeks](/nl/series/moteur-python/).
+Het volledige plan, artikel per artikel, staat op de [pagina van de reeks](/fr/series/moteur-python/) (in het Frans).
 
 ## Waarom Python de slechtste keuze is, en waarom we hem toch nemen
 
