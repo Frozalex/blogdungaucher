@@ -65,9 +65,9 @@ Hors métadonnées, adresses et descriptions d'images. Aucune baisse.
 - Contrôle des langues : réussi, avec des chemins normalisés pour Windows.
 - `npm test` : 114 réussites et 12 échecs, les douze échecs Windows déjà connus. Lancé avant le raccourcissement de deux descriptions SEO ; le build et le contrôle des langues ont été relancés après.
 
-## Reste à faire
+## Liens des onze autres traductions programmées, réparés ensuite
 
-- Onze autres traductions programmées contiennent des liens néerlandais sans cible et bloqueraient le build à leur parution :
+Les lots 1 à 5 ont été publiés sur `main` avec l'accord du propriétaire (fusion `901b998`). Les adresses inexistantes ci-dessous ont ensuite été remplacées par l'adresse réelle de la même traduction, sans autre changement de texte :
 
 | Traduction | Parution | Adresses inexistantes |
 | --- | --- | --- |
@@ -82,6 +82,12 @@ Hors métadonnées, adresses et descriptions d'images. Aucune baisse.
 | brein-gelijk-hebben-schaken | 25 mai | gehoorzaamheid-aan-autoriteit-schaken, maken-schaken-je-intelligenter, psychologie-overtuiging-schaken, reconstructief-geheugen-schaken, zelfvervullende-voorspelling-schaken |
 | schaakengine-python-waar-beginnen | 1er juin | minimax-in-het-schaken |
 | minimax-in-python-schaakengine | 13 juillet | minimax-in-het-schaken |
+
+Deux liens visaient aussi des pages de série absentes en néerlandais. Dans `psychologie-van-de-menigte-bij-schaken`, la phrase de renvoi est retirée ; dans `schaakengine-python-waar-beginnen`, le lien mène à la page française, signalée comme telle.
+
+Contrôles : build réel réussi ; build simulé au 31 décembre 2027, après la dernière parution prévue : 922 pages, 54 028 liens internes, aucun lien mort, toutes langues confondues. Le fond de ces onze textes n'a pas été comparé au français.
+
+## Reste à faire
 
 - Les autres traductions du groupe D restent à comparer sur le fond avant parution, et 16 articles publiés du groupe B restent à reprendre.
 - Le français de `conformisme-aux-echecs` affirme que les moteurs « ne se trompent pas ». À nuancer à la source, puis dans les traductions.
